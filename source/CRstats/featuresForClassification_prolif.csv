@@ -1,0 +1,250 @@
+"compound";"endpoint";"renormalization";"curve_model";"renormalized_curve_model";"unit";"bmc";"bmcu";"bmcl";"bmr";"curve_trend";"unspecific_endpt";"conf_int_relation";"unspec_interval";"spec_interval";"classification";"classification_value"
+"(-)-Nicotine#EX000416";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"EXD.3()";"EXD.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"(S)-1-Anilino-4-methyl-2-methylthio-4-phenylimidazolin-5-one#EPAPLT0167E02";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.3()";"LL2.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"1,1-Dimethylpiperidinium chloride#EPAPLT0167D03";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"21.1615553262848";NA;"13.4158094305631";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(13.4158094305631, 21.1615553262848)";"specific hit";4
+"1-Naphthalenol, 1-(N-methylcarbamate)#EPAPLT0167D01";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"EXD.3()";"LL2.4()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"2,2',4,4'-Tetrabromodiphenyl ether#EX000461";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(16.3827777296521, 27.8518980463356)";"(NA, NA)";"no hit";1
+"4,5-Dihydro-2-mercaptoimidazole#EPAPLT0167C11";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"L.3()";"EXD.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"5,5-Diphenylhydantoin#EX000381";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"27.1546438884453";"48.2411894142535";"13.7687065680666";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(13.7687065680666, 48.2411894142535)";"specific hit";4
+"5-Azacytidine#EPAPLT0167A06";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"W2.4()";"W2.4()";"uM";"1.30158116239278";"2.25227156596988";"0.609591138335295";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-45.0587381692383;"(1.4028389270465, 2.94891306262047)";"(0.609591138335295, 2.25227156596988)";"unspecific hit";3
+"6-aminopyridine-3-carboxamide#EX000424";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"31.7990326946589";"59.3837967493308";"17.0872599496391";15;-1;"CCTE_Mundy_HCI_hNP1_CellTiter";0;"(20.2434309578679, 36.552465151604)";"(17.0872599496391, 59.3837967493308)";"unspecific hit";3
+"Acephate#EPAPLT0167A01";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"26.0846679090846";NA;"13.0987475942012";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(13.0987475942012, 26.0846679090846)";"specific hit";4
+"Acephate#TT0000177A04";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Acetaminophen#EX000404";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"52.3252467682456";NA;"24.5459366446063";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(24.5459366446063, 52.3252467682456)";"specific hit";4
+"Acetamiprid#EPAPLT0167B10";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Acibenzolar-S-methyl#EPAPLT0167A05";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Acrylamide#EX000427";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Aldicarb#EX000429";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"28.8109637351767";"50.4170249830053";"15.571743861793";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(15.571743861793, 50.4170249830053)";"specific hit";4
+"Allethrin#EPAPLT0167B05";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.3()";"LL2.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Amoxicillin#EX000399";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Ampicillin#EPAPLT0167C02";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"EXD.3()";"EXD.3()";"uM";"0.0442392094571127";NA;"0.00619045847230318";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(0.00619045847230318, 0.0442392094571127)";"specific hit";4
+"Aspartame#EPAPLT0167D08";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.3()";"LL2.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Aspirin#EPAPLT0167G04";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.3()";"LL2.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Azinphos-methyl#EPAPLT0167C10";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";NA;NA;NA;15;-1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Benomyl#EPAPLT0167E06";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"L.3()";"L.3()";"uM";"2.02126617984442";"2.66857797459103";"1.48855852327367";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-171.28611709299;"(4.69526103573952, 7.53828734127496)";"(1.48855852327367, 2.66857797459103)";"specific hit";4
+"Bisphenol A#EX000420";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"10.8400196369823";"31.0692031996452";NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(10.8400196369823, 31.0692031996452)";"specific hit";4
+"Boscalid#EPAPLT0167D05";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Buspirone#EPAPLT0167A09";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.3()";"lm";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(0.00156754080564644, 0.00598147594739441)";"(NA, NA)";"no hit";1
+"Butylated hydroxyanisole#EPAPLT0167B11";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.4()";"LL2.4()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(8.65713311575111, 16.0286615476845)";"(NA, NA)";"no hit";1
+"Cadmium chloride#EPAPLT0167B04";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"EXD.2()";"EXD.2()";"uM";"18.2743872893371";"25.4417010662864";"14.0739699257044";15;-1;"CCTE_Mundy_HCI_hNP1_CellTiter";-39.2120539229923;"(21.1621766268351, 28.2022638737868)";"(14.0739699257044, 25.4417010662864)";"unspecific hit";3
+"Caffeine#EX000396";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Captopril#EX000456";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.5()";"LL2.4()";"uM";NA;NA;NA;15;-1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Carbamazepine#EX000470";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Chloramben#EX000460";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Chlorpheniramine maleate#EPAPLT0167C07";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.3()";"LL2.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(0.00367558465296846, 0.00669299673084129)";"(NA, NA)";"no hit";1
+"Chlorpromazine hydrochloride#EX000469";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(11.1462972699563, 14.2401526719871)";"(NA, NA)";"no hit";1
+"Chlorpyrifos oxon#EX000378";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"10.4689801973721";"19.5732354287255";"0.789910949593283";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(0.789910949593283, 19.5732354287255)";"specific hit";4
+"Chlorpyrifos oxon#TT0000177G02";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Chlorpyrifos#EX000384";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"17.0476314183169";"31.6884750580656";"4.17917286578672";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(4.17917286578672, 31.6884750580656)";"specific hit";4
+"Chlorpyrifos#TT0000177E02";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"BC.4()";"BC.4()";"uM";"0.0222947817017599";"0.120585483740469";NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-327.34286298478;"(15.7901962489346, 22.6826979793466)";"(0.0222947817017599, 0.120585483740469)";"specific hit";4
+"Chlorpyrifos-methyl#EPAPLT0167E05";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"30.019555740724";NA;"20.1944098456883";15;-1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(20.1944098456883, 30.019555740724)";"specific hit";4
+"Clothianidin#EPAPLT0167C09";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"W2.4()";"W2.4()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(0.00102526158794756, 0.00229405318745041)";"(NA, NA)";"no hit";1
+"Cotinine#EX000459";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Cyclophosphamide monohydrate#EX000472";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Cyfluthrin#EPAPLT0167F10";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"23.6733689829384";NA;"14.5277881866237";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";0;"(16.264523475794, 23.3049781435602)";"(14.5277881866237, 23.6733689829384)";"unspecific hit";3
+"Cymoxanil#EPAPLT0167D07";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.3()";"LL2.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Cypermethrin#EPAPLT0167G05";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"EXD.3()";"EXD.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(11.6707738164014, 19.4932686483506)";"(NA, NA)";"no hit";1
+"Cytarabine hydrochloride#EPAPLT0167E09";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"EXD.3()";"EXD.3()";"uM";"0.0581037633807079";"0.0788151963000558";"0.0412171909220742";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(0.0412171909220742, 0.0788151963000558)";"specific hit";4
+"Cytarabine#EX000413";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"EXD.3()";"EXD.3()";"uM";"0.0221657421007931";"0.0414901215492726";NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(0.0221657421007931, 0.0414901215492726)";"specific hit";4
+"D-Glucitol#EX000400";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"D-Mannitol#EPAPLT0167F06";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.3()";"W1.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Deltamethrin#EX000423";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"26.8278901704265";NA;"14.2506080993687";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(14.2506080993687, 26.8278901704265)";"specific hit";4
+"Dexamethasone#EX000395";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Diazinon#TT0000177H01";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"17.5293010437853";"62.7869036275764";NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(17.5293010437853, 62.7869036275764)";"specific hit";4
+"Diethylene glycol#EX000457";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Dimethoate#EPAPLT0167G06";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"BC.4()";"BC.4()";"uM";"31.6037307993266";NA;"26.7012201345965";15;-1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(26.7012201345965, 31.6037307993266)";"specific hit";4
+"Dimethoate#TT0000177H02";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Dinotefuran#EPAPLT0167H01";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"BC.5()";"lm.1";"uM";NA;NA;NA;15;-1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Disulfoton#EPAPLT0167C04";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.3()";"LL2.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Doxylamine succinate#EPAPLT0167E08";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.3()";"LL2.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Emamectin benzoate#EPAPLT0167H10";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"26.7999894551121";NA;"13.6554380689605";15;-1;"CCTE_Mundy_HCI_hNP1_CellTiter";4744.89265651745;"(0.74827678564969, 1.0202989833612)";"(13.6554380689605, 26.7999894551121)";"unspecific hit";3
+"Endosulfan#EPAPLT0167G10";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"12.3575464255506";"13.9428724493577";"10.9981549324016";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";117.181671336376;"(9.14816813710201, 10.7269020587143)";"(10.9981549324016, 13.9428724493577)";"unspecific hit";3
+"Erythromycin#EPAPLT0167F01";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"W2.3()";"LL2.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Etofenprox#EPAPLT0167B09";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Famotidine#EPAPLT0167C01";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.3()";"LL2.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Fipronil#EPAPLT0167B08";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.3()";"LL2.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Flubendiamide#EPAPLT0167F09";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"EXD.3()";"EXD.3()";"uM";"4.10716202167435";"7.04816662115693";"2.53960172763841";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-167.143756028299;"(10.9112053051381, 16.6645901505629)";"(2.53960172763841, 7.04816662115693)";"specific hit";4
+"Flufenacet#EPAPLT0167E04";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"EXD.3()";"EXD.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Fluoxetine hydrochloride#EX000468";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"L.3()";"L.3()";"uM";"2.19159786797101";"3.55637844177019";"0.898551946425679";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-391.403696894082;"(10.2287033749881, 12.5184220725663)";"(0.898551946425679, 3.55637844177019)";"specific hit";4
+"Galactosamine hydrochloride#EPAPLT0167B01";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Glycerol#EPAPLT0167A07";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.3()";"LL2.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Haloperidol#EX000410";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"6.7346076149447";"9.83282104527959";"3.48687793463484";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(3.48687793463484, 9.83282104527959)";"specific hit";4
+"Hexachlorophene#EX000392";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"L.3()";"L.3()";"uM";"7.5988526748148";"10.8148796169332";"5.24700543751065";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";97.5531087751116;"(5.22269609774683, 6.21617466011847)";"(5.24700543751065, 10.8148796169332)";"unspecific hit";3
+"Ibuprofen#EPAPLT0167B06";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"W2.3()";"LL2.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Imidacloprid#EPAPLT0167G03";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Indoxacarb#EPAPLT0167E10";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.3()";"LL2.3()";"uM";"0.0403682997770514";NA;"0.00276953434619187";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(0.00276953434619187, 0.0403682997770514)";"specific hit";4
+"Kepone#EPAPLT0167D06";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"W2.4()";"W2.4()";"uM";"7.09697937434599";"12.8292922712909";"3.93412522986215";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";0;"(6.88602416024359, 9.07237800050306)";"(3.93412522986215, 12.8292922712909)";"unspecific hit";3
+"L-Ascorbic acid#EPAPLT0167E01";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"BC.5()";"BC.5()";"uM";"0.0221000031886996";NA;"0.00403639183200624";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(0.00403639183200624, 0.0221000031886996)";"specific hit";4
+"Lead(II) acetate trihydrate#EX000385";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.3()";"EXD.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Malaoxon#TT0000177B03";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Malathion#EPAPLT0167G08";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(14.9810582359253, 21.9934344308712)";"(NA, NA)";"no hit";1
+"Malathion#TT0000177D02";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"32.8496858379755";"45.2571888473994";"23.9825752141506";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";0;"(25.7126712057684, 31.213816595224)";"(23.9825752141506, 45.2571888473994)";"unspecific hit";3
+"Mancozeb#EPAPLT0167A10";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"EXD.2()";"EXD.2()";"uM";"14.2005157177829";NA;"9.73342433201387";15;-1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(9.73342433201387, 14.2005157177829)";"specific hit";4
+"Maneb#EX000418";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Manganese dichloride#EX000467";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"W1.4()";"LL2.4()";"uM";NA;NA;NA;15;-1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Metaflumizone#EPAPLT0167A03";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Metformin#EPAPLT0167A02";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Methamidophos#EPAPLT0167A08";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Methamidophos#TT0000177B02";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";NA;NA;NA;15;-1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Methimazole#EPAPLT0167E03";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Methotrexate#EX000445";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Methyl parathion#EPAPLT0167H08";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"EXD.2()";"EXD.2()";"uM";"25.9222156063412";NA;"20.1307218763074";15;-1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(20.1307218763074, 25.9222156063412)";"specific hit";4
+"Methylmercuric(II) chloride#EX000383";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Metoprolol#EPAPLT0167A04";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.4()";"LL2.4()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Mifepristone#EPAPLT0167D09";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"L.3()";"L.3()";"uM";"5.33078448836153";"6.6603491162757";"3.94222235250038";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-121.451174725161;"(7.44474674752713, 11.1014119013071)";"(3.94222235250038, 6.6603491162757)";"specific hit";4
+"Octamethylcyclotetrasiloxane#EPAPLT0167H03";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"EXD.3()";"LL2.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Omethoate#TT0000177C04";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"EXD.3()";"EXD.3()";"uM";NA;NA;NA;15;-1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Paraquat dichloride#EX000464";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";NA;NA;NA;15;-1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Penicillin VK#EPAPLT0167C03";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Phenol#EX000455";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Potassium perfluorooctanesulfonate#1210314397";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"22.0382987186169";NA;"14.6871793359392";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(14.6871793359392, 22.0382987186169)";"specific hit";4
+"Potassium perfluorooctanesulfonate#EPAPLT0167H09";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.3()";"EXD.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Pymetrozine#EPAPLT0167F07";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Retinoic acid#EX000386";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"BC.4()";"BC.4()";"uM";"25.3884390912489";NA;"18.1603954348591";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(18.1603954348591, 25.3884390912489)";"specific hit";4
+"S-Bioallethrin#EPAPLT0167H05";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"BC.4()";"BC.4()";"uM";NA;NA;NA;15;-1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(0.663877042215816, 1.72196738342381)";"(NA, NA)";"no hit";1
+"Selegiline hydrochloride#EPAPLT0167E07";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.3()";"W1.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Sodium L-glutamate hydrate#EPAPLT0167D11";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"EXD.3()";"L.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Sodium arsenite#EX000465";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"W2.4()";"L.3()";"uM";"2.33338881840079";"6.75026272868235";NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";0;"(2.7103637618763, 4.26247220663643)";"(2.33338881840079, 6.75026272868235)";"unspecific hit";3
+"Sodium benzoate#EX000458";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Sodium chlorite#EPAPLT0167B07";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"BC.5()";"BC.5()";"uM";"29.1866082231149";NA;"0.0696350278532291";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(0.0696350278532291, 29.1866082231149)";"specific hit";4
+"Sodium fluoride#EX000466";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.4()";"LL2.4()";"uM";NA;NA;NA;15;-1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Sodium valproate#EX000439";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"92.2564451582898";"266.625536497077";NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-247.910840979951;"(1123.15018087013, 1702.23190246561)";"(92.2564451582898, 266.625536497077)";"specific hit";4
+"Spirodiclofen#EPAPLT0167D04";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"EXD.3()";"EXD.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Sulfisoxazole#EPAPLT0167C06";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Tebuconazole#EX000389";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"5.40152333290296";"17.3269731608785";NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-213.464278108229;"(44.0647399462113, 67.6296603168576)";"(5.40152333290296, 17.3269731608785)";"specific hit";4
+"Tembotrione#EPAPLT0167H07";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Terbutaline hemisulfate#EX000393";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Tetracycline#EPAPLT0167F04";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.3()";"LL2.4()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Thiacloprid#EPAPLT0167B03";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"EXD.3()";"EXD.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(16.1626617249274, 23.1428694165733)";"(NA, NA)";"no hit";1
+"Thiamethoxam#EPAPLT0167F03";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"EXD.3()";"L.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Topramezone#EPAPLT0167D10";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"11.5159755665831";NA;"7.2252198315191";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-Inf;"(NA, NA)";"(7.2252198315191, 11.5159755665831)";"specific hit";4
+"Tri-allate#EPAPLT0167F05";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Tri-o-cresyl phosphate#EPAPLT0167B02";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"3.23168385511855";"4.22686314950437";"2.20588477090291";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-183.082658883115;"(5.68011092428972, 7.42926988756972)";"(2.20588477090291, 4.22686314950437)";"specific hit";4
+"Triamcinolone#EPAPLT0167F08";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"3.05833365604822";"4.0927565051123";"1.98792354896888";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-145.944987910896;"(5.20479966846763, 7.62517937454566)";"(1.98792354896888, 4.0927565051123)";"specific hit";4
+"Tributyltin chloride#EPAPLT0167G09";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"EXD.3()";"uM";"8.24417279046624";"14.14757773213";"4.22696490842854";15;-1;"CCTE_Mundy_HCI_hNP1_CellTiter";6882.37106154714;"(0.112035824841758, 0.171825235304927)";"(4.22696490842854, 14.14757773213)";"unspecific hit";3
+"Tributyltin methacrylate#EPAPLT0167H04";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"W2.3()";"EXD.3()";"uM";"2.36023066593319";"4.55568304834736";"1.28944301862524";15;-1;"CCTE_Mundy_HCI_hNP1_CellTiter";2171.50996214062;"(0.11937494330177, 0.17325763763535)";"(1.28944301862524, 4.55568304834736)";"unspecific hit";3
+"Trichlorfon#TT0000177F01";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"BC.4()";"BC.4()";"uM";"0.415199715357403";"3.31708490289422";"0.0837489687588955";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-592.10192773831;"(46.9156194112469, 55.7752747084189)";"(0.0837489687588955, 3.31708490289422)";"specific hit";4
+"Triethyltin bromide#EX000473";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"BC.5()";"BC.5()";"uM";"9.93887204240636";"10.239313716395";"9.65622838703591";15;-1;"CCTE_Mundy_HCI_hNP1_CellTiter";4918.01443713966;"(0.250266234684575, 0.441521512044474)";"(9.65622838703591, 10.239313716395)";"unspecific hit";3
+"Tris(1,3-dichloro-2-propyl) phosphate#EPAPLT0167H02";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"EXD.3()";"EXD.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Tris(2-chloroisopropyl)phosphate#EPAPLT0167C08";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.3()";"LL2.3()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"Warfarin#EPAPLT0167D02";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"LL2.4()";"LL2.4()";"uM";NA;NA;NA;15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(0.00208684832281007, 0.0114258864123981)";"(NA, NA)";"no hit";1
+"alpha-Cypermethrin#EPAPLT0167F02";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"20.7692091677815";NA;"9.79829761758846";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-20.8020928378655;"(11.9153604451143, 23.0947577801241)";"(9.79829761758846, 20.7692091677815)";"unspecific hit";3
+"beta-Cyfluthrin#EPAPLT0167A11";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm";"lm";"uM";"18.639004597509";"25.0995039454966";"14.7330983358158";15;1;"CCTE_Mundy_HCI_hNP1_CellTiter";-4.03138506438357;"(16.331717134562, 25.4678152399861)";"(14.7330983358158, 25.0995039454966)";"unspecific hit";3
+"lambda-Cyhalothrin#EPAPLT0167H06";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"BC.4()";"BC.4()";"uM";NA;NA;NA;15;-1;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(NA, NA)";"(NA, NA)";"no hit";1
+"tau-Fluvalinate#EPAPLT0167G07";"CCTE_Mundy_HCI_hNP1_Casp3_7";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;15;0;"CCTE_Mundy_HCI_hNP1_CellTiter";NA;"(15.0910167337521, 21.5859380060487)";"(NA, NA)";"no hit";1
+"(S)-1-Anilino-4-methyl-2-methylthio-4-phenylimidazolin-5-one#EPAPLT0167E02";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"LL2.3()";"LL2.4()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"1,1-Dimethylpiperidinium chloride#EPAPLT0167D03";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"1-Naphthalenol, 1-(N-methylcarbamate)#EPAPLT0167D01";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"BC.4()";"BC.4()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"2,2',4,4'-Tetrabromodiphenyl ether#EX000461";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"L.3()";"L.3()";"uM";"24.1264302394802";"27.8518980463356";"16.3827777296521";10;-1;"";NA;"";"";"";NA
+"4,5-Dihydro-2-mercaptoimidazole#EPAPLT0167C11";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.2()";"EXD.2()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"5-Azacytidine#EPAPLT0167A06";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"W2.3()";"W2.3()";"uM";"2.08318821639329";"2.94891306262047";"1.4028389270465";10;-1;"";NA;"";"";"";NA
+"6-aminopyridine-3-carboxamide#EX000424";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.2()";"EXD.2()";"uM";"27.0916672228449";"36.552465151604";"20.2434309578679";10;-1;"";NA;"";"";"";NA
+"Acephate#EPAPLT0167A01";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"LL2.3()";"LL2.3()";"uM";NA;NA;NA;10;1;"";NA;"";"";"";NA
+"Acephate#TT0000177A04";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.2()";"EXD.2()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Acetamiprid#EPAPLT0167B10";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.3()";"EXD.3()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Acibenzolar-S-methyl#EPAPLT0167A05";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.2()";"EXD.2()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Acrylamide#EX000427";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Aldicarb#EX000429";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"EXD.2()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Allethrin#EPAPLT0167B05";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Ampicillin#EPAPLT0167C02";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Aspartame#EPAPLT0167D08";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"LL2.3()";"LL2.3()";"uM";NA;NA;NA;10;1;"";NA;"";"";"";NA
+"Aspirin#EPAPLT0167G04";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"LL2.3()";"LL2.3()";"uM";NA;NA;NA;10;1;"";NA;"";"";"";NA
+"Azinphos-methyl#EPAPLT0167C10";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"lm";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Benomyl#EPAPLT0167E06";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"BC.4()";"BC.4()";"uM";"6.0021567881741";"7.53828734127496";"4.69526103573952";10;-1;"";NA;"";"";"";NA
+"Boscalid#EPAPLT0167D05";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.2()";"lm";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Buspirone#EPAPLT0167A09";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"LL2.3()";"LL2.3()";"uM";"0.00156754080564644";"0.00598147594739441";NA;10;1;"";NA;"";"";"";NA
+"Butylated hydroxyanisole#EPAPLT0167B11";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"lm";"uM";"11.633567398493";"16.0286615476845";"8.65713311575111";10;-1;"";NA;"";"";"";NA
+"Cadmium chloride#EPAPLT0167B04";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"lm";"uM";"28.2022638737868";NA;"21.1621766268351";10;-1;"";NA;"";"";"";NA
+"Caffeine#EX000396";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"lm";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Captopril#EX000456";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.3()";"LL2.3()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Carbamazepine#EX000470";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Chloramben#EX000460";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.3()";"EXD.3()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Chlorpheniramine maleate#EPAPLT0167C07";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"LL2.4()";"LL2.4()";"uM";"0.00367558465296846";"0.00669299673084129";NA;10;1;"";NA;"";"";"";NA
+"Chlorpromazine hydrochloride#EX000469";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"LL2.3()";"LL2.3()";"uM";"12.6059252724371";"14.2401526719871";"11.1462972699563";10;-1;"";NA;"";"";"";NA
+"Chlorpyrifos oxon#TT0000177G02";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.3()";"EXD.3()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Chlorpyrifos#TT0000177E02";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"W2.3()";"W2.3()";"uM";"19.0133165025141";"22.6826979793466";"15.7901962489346";10;-1;"";NA;"";"";"";NA
+"Chlorpyrifos-methyl#EPAPLT0167E05";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"LL2.3()";"LL2.3()";"uM";NA;NA;NA;10;1;"";NA;"";"";"";NA
+"Clothianidin#EPAPLT0167C09";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"LL2.4()";"LL2.3()";"uM";"0.00102526158794756";"0.00229405318745041";NA;10;1;"";NA;"";"";"";NA
+"Cotinine#EX000459";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"LL2.3()";"LL2.3()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Cyclophosphamide monohydrate#EX000472";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Cyfluthrin#EPAPLT0167F10";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"lm";"uM";"19.1861460316663";"23.3049781435602";"16.264523475794";10;-1;"";NA;"";"";"";NA
+"Cymoxanil#EPAPLT0167D07";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Cypermethrin#EPAPLT0167G05";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"lm";"uM";"19.4932686483506";NA;"11.6707738164014";10;-1;"";NA;"";"";"";NA
+"Cytarabine hydrochloride#EPAPLT0167E09";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.3()";"EXD.3()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"D-Mannitol#EPAPLT0167F06";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Diazinon#TT0000177H01";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Diethylene glycol#EX000457";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.3()";"EXD.3()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Dimethoate#EPAPLT0167G06";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Dimethoate#TT0000177H02";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Dinotefuran#EPAPLT0167H01";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.2()";"lm.1";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Disulfoton#EPAPLT0167C04";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Doxylamine succinate#EPAPLT0167E08";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"LL2.4()";"LL2.3()";"uM";NA;NA;NA;10;1;"";NA;"";"";"";NA
+"Emamectin benzoate#EPAPLT0167H10";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"LL2.3()";"LL2.3()";"uM";"0.877409736264039";"1.0202989833612";"0.74827678564969";10;-1;"";NA;"";"";"";NA
+"Endosulfan#EPAPLT0167G10";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"W2.3()";"W2.3()";"uM";"9.91128980365185";"10.7269020587143";"9.14816813710201";10;-1;"";NA;"";"";"";NA
+"Erythromycin#EPAPLT0167F01";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.2()";"EXD.2()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Etofenprox#EPAPLT0167B09";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.2()";"EXD.2()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Famotidine#EPAPLT0167C01";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Fipronil#EPAPLT0167B08";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"lm";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Flubendiamide#EPAPLT0167F09";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.2()";"EXD.2()";"uM";"13.2549284779817";"16.6645901505629";"10.9112053051381";10;-1;"";NA;"";"";"";NA
+"Flufenacet#EPAPLT0167E04";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.2()";"EXD.2()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Fluoxetine hydrochloride#EX000468";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"LL2.3()";"LL2.3()";"uM";"11.3026660921013";"12.5184220725663";"10.2287033749881";10;-1;"";NA;"";"";"";NA
+"Galactosamine hydrochloride#EPAPLT0167B01";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.2()";"EXD.2()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Glycerol#EPAPLT0167A07";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Hexachlorophene#EX000392";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.2()";"EXD.2()";"uM";"5.69121237775599";"6.21617466011847";"5.22269609774683";10;-1;"";NA;"";"";"";NA
+"Ibuprofen#EPAPLT0167B06";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.2()";"EXD.2()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Imidacloprid#EPAPLT0167G03";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Indoxacarb#EPAPLT0167E10";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.2()";"EXD.2()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Kepone#EPAPLT0167D06";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"lm";"uM";"7.93279949624826";"9.07237800050306";"6.88602416024359";10;-1;"";NA;"";"";"";NA
+"L-Ascorbic acid#EPAPLT0167E01";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.2()";"lm.1";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Malaoxon#TT0000177B03";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Malathion#EPAPLT0167G08";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"lm";"uM";"21.9934344308712";NA;"14.9810582359253";10;-1;"";NA;"";"";"";NA
+"Malathion#TT0000177D02";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"lm";"uM";"28.3464795612857";"31.213816595224";"25.7126712057684";10;-1;"";NA;"";"";"";NA
+"Mancozeb#EPAPLT0167A10";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Manganese dichloride#EX000467";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Metaflumizone#EPAPLT0167A03";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Metformin#EPAPLT0167A02";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Methamidophos#EPAPLT0167A08";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Methamidophos#TT0000177B02";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"W1.4()";"W1.4()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Methimazole#EPAPLT0167E03";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Methotrexate#EX000445";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"W2.3()";"W2.3()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Methyl parathion#EPAPLT0167H08";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"lm";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Metoprolol#EPAPLT0167A04";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"lm";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Mifepristone#EPAPLT0167D09";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"L.3()";"L.3()";"uM";"9.12896746057284";"11.1014119013071";"7.44474674752713";10;-1;"";NA;"";"";"";NA
+"Octamethylcyclotetrasiloxane#EPAPLT0167H03";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"lm";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Omethoate#TT0000177C04";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.2()";"EXD.2()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Paraquat dichloride#EX000464";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.3()";"EXD.3()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Penicillin VK#EPAPLT0167C03";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"BC.4()";"BC.4()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Phenol#EX000455";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Potassium perfluorooctanesulfonate#1210314397";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"lm";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Potassium perfluorooctanesulfonate#EPAPLT0167H09";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"BC.4()";"lm";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Pymetrozine#EPAPLT0167F07";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"BC.4()";"BC.5()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"S-Bioallethrin#EPAPLT0167H05";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"LL2.3()";"LL2.3()";"uM";"1.10309567857249";"1.72196738342381";"0.663877042215816";10;-1;"";NA;"";"";"";NA
+"Selegiline hydrochloride#EPAPLT0167E07";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.2()";"EXD.2()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Sodium L-glutamate hydrate#EPAPLT0167D11";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.3()";"EXD.3()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Sodium arsenite#EX000465";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"L.3()";"L.3()";"uM";"3.40684951406479";"4.26247220663643";"2.7103637618763";10;-1;"";NA;"";"";"";NA
+"Sodium benzoate#EX000458";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Sodium chlorite#EPAPLT0167B07";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"LL2.4()";"EXD.3()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Sodium fluoride#EX000466";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.2()";"EXD.2()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Sodium valproate#EX000439";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"lm";"uM";"1367.22157843915";"1702.23190246561";"1123.15018087013";10;-1;"";NA;"";"";"";NA
+"Spirodiclofen#EPAPLT0167D04";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.2()";"EXD.2()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Sulfisoxazole#EPAPLT0167C06";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.3()";"LL2.3()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Tebuconazole#EX000389";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"lm";"uM";"67.6296603168576";NA;"44.0647399462113";10;-1;"";NA;"";"";"";NA
+"Tembotrione#EPAPLT0167H07";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.2()";"EXD.2()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Tetracycline#EPAPLT0167F04";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.2()";"EXD.2()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Thiacloprid#EPAPLT0167B03";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"lm";"uM";"19.0706036554102";"23.1428694165733";"16.1626617249274";10;-1;"";NA;"";"";"";NA
+"Thiamethoxam#EPAPLT0167F03";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"lm";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Topramezone#EPAPLT0167D10";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.3()";"EXD.3()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Tri-allate#EPAPLT0167F05";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"EXD.2()";"EXD.2()";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"Tri-o-cresyl phosphate#EPAPLT0167B02";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"L.3()";"L.3()";"uM";"6.50961448533168";"7.42926988756972";"5.68011092428972";10;-1;"";NA;"";"";"";NA
+"Triamcinolone#EPAPLT0167F08";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"lm";"uM";"6.3822784607178";"7.62517937454566";"5.20479966846763";10;-1;"";NA;"";"";"";NA
+"Tributyltin chloride#EPAPLT0167G09";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"W1.4()";"W1.4()";"uM";"0.141296090190227";"0.171825235304927";"0.112035824841758";10;-1;"";NA;"";"";"";NA
+"Tributyltin methacrylate#EPAPLT0167H04";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"LL2.4()";"LL2.4()";"uM";"0.144865865036751";"0.17325763763535";"0.11937494330177";10;-1;"";NA;"";"";"";NA
+"Trichlorfon#TT0000177F01";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"lm";"uM";"51.0057469618853";"55.7752747084189";"46.9156194112469";10;-1;"";NA;"";"";"";NA
+"Triethyltin bromide#EX000473";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"BC.5()";"BC.5()";"uM";"0.339604312676765";"0.441521512044474";"0.250266234684575";10;-1;"";NA;"";"";"";NA
+"Tris(1,3-dichloro-2-propyl) phosphate#EPAPLT0167H02";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Tris(2-chloroisopropyl)phosphate#EPAPLT0167C08";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm.1";"lm.1";"uM";NA;NA;NA;10;0;"";NA;"";"";"";NA
+"Warfarin#EPAPLT0167D02";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"LL2.4()";"LL2.4()";"uM";"0.00208684832281007";"0.0114258864123981";NA;10;1;"";NA;"";"";"";NA
+"alpha-Cypermethrin#EPAPLT0167F02";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"W2.3()";"W2.3()";"uM";"17.6572917589376";"23.0947577801241";"11.9153604451143";10;-1;"";NA;"";"";"";NA
+"beta-Cyfluthrin#EPAPLT0167A11";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"lm";"uM";"19.9432527541853";"25.4678152399861";"16.331717134562";10;-1;"";NA;"";"";"";NA
+"lambda-Cyhalothrin#EPAPLT0167H06";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"lm";"lm";"uM";NA;NA;NA;10;-1;"";NA;"";"";"";NA
+"tau-Fluvalinate#EPAPLT0167G07";"CCTE_Mundy_HCI_hNP1_CellTiter";FALSE;"BC.5()";"BC.5()";"uM";"17.9923969223184";"21.5859380060487";"15.0910167337521";10;-1;"";NA;"";"";"";NA

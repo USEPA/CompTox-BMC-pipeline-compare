@@ -1,0 +1,475 @@
+﻿compound,endpoint,renormalization,curve_model,renormalized_curve_model,unit,bmc,bmcu,bmcl,bmr,curve_trend,unspecific_endpt,conf_int_relation,unspec_interval,spec_interval,classification,classification_value
+(-)-Nicotine,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+(S)-1-Anilino-4-methyl-2-methylthio-4-phenylimidazolin-5-one,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,BC.4(),BC.4(),uM,NA,NA,NA,35,1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+"1,1-Dimethylpiperidinium chloride",IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+1-Methyl-4-phenylpyridinium iodide,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,4.640516503,14.13027765,1.790516157,35,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(1.79051615705967, 14.1302776493028)",specific hit,4
+"1-Naphthalenol, 1-(N-methylcarbamate)",IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+1-Naphthol,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+"2,2',4,4',5-Pentabromodiphenyl ether",IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+"2,2',4,4'-Tetrabromodiphenyl ether",IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.3(),L.3(),uM,NA,NA,NA,35,1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+2-Ethylhexyl diphenyl phosphate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.3(),EXD.3(),uM,1.072037425,2.325630427,0.492523535,35,-1,IUF_NPC1_cytotoxicity_72hr,-225.5662982,"(9.14268089361437, 14.5717256016789)","(0.492523535107611, 2.32563042741147)",specific hit,4
+"3,3',5,5'-Tetrabromobisphenol A",IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+"4,5-Dihydro-2-mercaptoimidazole",IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(2.8461245580277, 9.56165596151038)","(NA, NA)",no hit,1
+"5,5-Diphenylhydantoin",IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Acephate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(11.7094569999828, 19.7675165169803)","(NA, NA)",no hit,1
+Acetaminophen,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Acibenzolar-S-methyl,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,W2.3(),LL2.3(),uM,14.89688756,NA,3.23174961,35,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(3.23174961021753, 14.8968875561858)",specific hit,4
+Acrylamide,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Aldicarb,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(1.01009144365514, 10.6771633995997)","(NA, NA)",no hit,1
+Amoxicillin,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Aspirin,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.3(),EXD.3(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Azinphos-methyl,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Bisindolylmaleimide I,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.3(),EXD.3(),uM,0.15497241,0.27233045,0.099137909,35,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(0.099137908882084, 0.272330450185462)",specific hit,4
+Bisphenol A,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,W2.3(),W2.3(),uM,7.176850444,NA,1.876329553,35,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(1.876329552734, 7.17685044363921)",specific hit,4
+Boscalid,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(0.0353954643827858, 1.53314424953732)","(NA, NA)",no hit,1
+Buspirone,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Cadmium chloride,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,7.490695176,16.44677751,4.073149154,35,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(4.07314915408597, 16.446777508893)",specific hit,4
+Captopril,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,14.87697583,NA,5.525498172,35,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(5.52549817231268, 14.8769758334339)",specific hit,4
+Chlorpheniramine maleate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,W2.4(),W2.4(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Chlorpromazine hydrochloride,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,2.311674761,7.561157756,0.897931206,35,-1,IUF_NPC1_cytotoxicity_72hr,-207.3042942,"(13.858872668048, 19.7278967892907)","(0.897931205589573, 7.56115775625809)",specific hit,4
+Chlorpyrifos,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Chlorpyrifos oxon,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,12.45252247,NA,7.229841026,35,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(7.22984102649362, 12.4525224714711)",specific hit,4
+Chlorpyrifos-methyl,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Clothianidin,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Cymoxanil,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.3(),EXD.3(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Cypermethrin,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+D-Glucitol,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,LL2.3(),LL2.3(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+D-Mannitol,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Deltamethrin,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(0.0277485290083273, 0.0480177315314478)","(NA, NA)",no hit,1
+Dexamethasone,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,LL2.3(),LL2.3(),uM,14.21558266,NA,1.414956177,35,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(1.41495617651116, 14.2155826626439)",specific hit,4
+Diazinon,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Diethylene glycol,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Dimethoate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Dinotefuran,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,W1.3(),W2.3(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Disulfoton,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Doxylamine succinate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,LL2.3(),LL2.3(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Emamectin benzoate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,1.103313451,1.51788651,0.826472434,35,-1,IUF_NPC1_cytotoxicity_72hr,-159.1359136,"(1.9066883124637, 2.56415985470704)","(0.826472433738972, 1.51788650958827)",specific hit,4
+Endosulfan,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(8.22590848421502, 8.22590848421502)","(NA, NA)",no hit,1
+Endosulfan I,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(12.5780683419067, 20.9657751629318)","(NA, NA)",no hit,1
+Endosulfan sulfate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Etofenprox,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,LL2.3(),W2.3(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Famotidine,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Fipronil,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Flubendiamide,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Flufenacet,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Glufosinate-ammonium,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,L.3(),L.3(),uM,NA,NA,NA,35,1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Glycerol,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Haloperidol,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,21.98529208,NA,11.01073164,35,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(11.0107316448189, 21.9852920827307)",specific hit,4
+Hexachlorophene,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm,lm,uM,12.88456701,19.33604086,9.536112129,35,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(9.53611212876387, 19.3360408626085)",specific hit,4
+Ibuprofen,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,LL2.4(),LL2.4(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Imidacloprid,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Indoxacarb,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,LL2.3(),LL2.3(),uM,0.72268164,5.409718022,0.17933615,35,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(0.179336149532698, 5.40971802164122)",specific hit,4
+Isodecyl diphenyl phosphate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Ketamine hydrochloride,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.3(),EXD.3(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+L-Domoic acid,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm,lm,uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Lead(II) acetate trihydrate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Malaoxon,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.3(),EXD.3(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Malathion,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Mancozeb,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Maneb,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Manganese dichloride,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,L.3(),uM,NA,NA,NA,35,1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Metaflumizone,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Metformin,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Methamidophos,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Methimazole,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Methyl parathion,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Methylazoxymethanol acetate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,NA,NA,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Methylmercuric(II) chloride,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,NA,NA,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Metoprolol,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+N-[(6-Chloro-3-pyridinyl)methyl]-N'-cyano-N-methylethanimidamide,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Narciclasine,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,W2.3(),W2.3(),uM,0.016051044,0.028357546,0.010233789,35,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(0.0102337890771633, 0.0283575460156703)",specific hit,4
+Octamethylcyclotetrasiloxane,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Omethoate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Paraquat dichloride,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm,lm,uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Penicillin VK,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,EXD.2(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Penthiopyrad,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Perfluorooctanoic acid,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,W2.3(),W2.3(),uM,3.180292899,16.14167012,0.873060902,35,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(0.873060902437867, 16.1416701175056)",specific hit,4
+Potassium perfluorooctanesulfonate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(7.47068388638533, 17.9646614828969)","(NA, NA)",no hit,1
+Pymetrozine,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Retinoic acid,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Rotenone,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Saccharin,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,NA,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Sodium L-glutamate hydrate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Sodium arsenite,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,1.827464108,3.798318558,0.961668586,35,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(0.961668586246053, 3.79831855812533)",specific hit,4
+Sodium benzoate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.3(),EXD.3(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Sodium chlorite,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,13.03188763,NA,6.940836959,35,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(6.94083695924399, 13.0318876313236)",specific hit,4
+Sodium fluoride,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,LL2.3(),LL2.3(),uM,1000.14875,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(1000.14874963542, 1000.14874963542)",specific hit,4
+Sodium perchlorate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,W2.4(),LL2.4(),uM,0.163161747,NA,0.085117565,35,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(0.0851175650209394, 0.163161747418338)",specific hit,4
+Sodium valproate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,510.178584,819.6811296,337.9173805,35,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(337.917380486453, 819.681129597026)",specific hit,4
+Spirodiclofen,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tebuconazole,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tembotrione,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Terbutaline hemisulfate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Thiacloprid,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Thiamethoxam,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Topramezone,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tri-allate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.3(),EXD.3(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tri-o-cresyl phosphate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.3(),EXD.3(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tributyltin chloride,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,0.108034632,0.229249922,0.058042118,35,-1,IUF_NPC1_cytotoxicity_72hr,-78.8723742,"(0.194213678053027, 0.36004510968773)","(0.0580421176104444, 0.22924992238715)",unspecific hit,3
+Trichlorfon,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm,lm,uM,21.89725084,NA,12.22151329,35,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(12.2215132877323, 21.8972508391646)",specific hit,4
+Triethyltin bromide,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,W2.3(),W1.3(),uM,0.611278966,0.724939767,0.394721693,35,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(0.39472169339131, 0.724939766871566)",specific hit,4
+Triphenyl phosphate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Triphenyl phosphates isopropylated,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,BC.5(),BC.5(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+"Tris(1,3-dichloro-2-propyl) phosphate",IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.3(),EXD.3(),uM,NA,NA,NA,35,1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tris(2-butoxyethyl) phosphate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tris(2-chloroethyl) phosphate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tris(2-chloroisopropyl)phosphate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tris(methylphenyl) phosphate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,21.13470629,NA,11.21885482,35,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(11.2188548182552, 21.1347062948018)",specific hit,4
+Warfarin,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.3(),EXD.3(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+beta-Cyfluthrin,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+beta-Cypermethrin,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+lambda-Cyhalothrin,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm,lm,uM,15.80789777,NA,8.230072076,35,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(8.23007207648936, 15.8078977653048)",specific hit,4
+tau-Fluvalinate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,35,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+tert-Butylphenyl diphenyl phosphate,IUF_NPC1a_proliferation_BrdU_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,35,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+(-)-Nicotine,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+(S)-1-Anilino-4-methyl-2-methylthio-4-phenylimidazolin-5-one,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+"1,1-Dimethylpiperidinium chloride",IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+1-Methyl-4-phenylpyridinium iodide,IUF_NPC1b_proliferation_area_72hr,TRUE,lm,lm,uM,7.450726057,11.31681618,4.763141935,20,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(4.76314193486382, 11.3168161825479)",specific hit,4
+"1-Naphthalenol, 1-(N-methylcarbamate)",IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+1-Naphthol,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+"2,2',4,4',5-Pentabromodiphenyl ether",IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+"2,2',4,4'-Tetrabromodiphenyl ether",IUF_NPC1b_proliferation_area_72hr,TRUE,lm,lm,uM,17.50216752,NA,11.40037438,20,1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(11.4003743798767, 17.5021675244942)",specific hit,4
+2-Ethylhexyl diphenyl phosphate,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(9.14268089361437, 14.5717256016789)","(NA, NA)",no hit,1
+"3,3',5,5'-Tetrabromobisphenol A",IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+"4,5-Dihydro-2-mercaptoimidazole",IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(2.8461245580277, 9.56165596151038)","(NA, NA)",no hit,1
+"5,5-Diphenylhydantoin",IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Acephate,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(11.7094569999828, 19.7675165169803)","(NA, NA)",no hit,1
+Acetaminophen,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Acibenzolar-S-methyl,IUF_NPC1b_proliferation_area_72hr,TRUE,lm,EXD.2(),uM,NA,NA,NA,20,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Acrylamide,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Aldicarb,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(1.01009144365514, 10.6771633995997)","(NA, NA)",no hit,1
+Amoxicillin,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Aspirin,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Azinphos-methyl,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Bisindolylmaleimide I,IUF_NPC1b_proliferation_area_72hr,TRUE,lm,lm,uM,7.450726057,11.06239765,4.882472912,20,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(4.88247291186141, 11.0623976482364)",specific hit,4
+Bisphenol A,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Boscalid,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(0.0353954643827858, 1.53314424953732)","(NA, NA)",no hit,1
+Buspirone,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Cadmium chloride,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Captopril,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Chlorpheniramine maleate,IUF_NPC1b_proliferation_area_72hr,TRUE,lm,lm,uM,NA,NA,NA,20,1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Chlorpromazine hydrochloride,IUF_NPC1b_proliferation_area_72hr,TRUE,lm,lm,uM,4.668531475,7.719549783,1.765545775,20,-1,IUF_NPC1_cytotoxicity_72hr,-204.6055146,"(13.858872668048, 19.7278967892907)","(1.76554577502471, 7.71954978342936)",specific hit,4
+Chlorpyrifos,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Chlorpyrifos oxon,IUF_NPC1b_proliferation_area_72hr,TRUE,W2.3(),W2.3(),uM,3.441431783,4.747241415,2.285542141,20,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(2.28554214068692, 4.74724141451273)",specific hit,4
+Chlorpyrifos-methyl,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Clothianidin,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Cymoxanil,IUF_NPC1b_proliferation_area_72hr,TRUE,LL2.4(),LL2.4(),uM,NA,NA,NA,20,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Cypermethrin,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+D-Glucitol,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,20,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+D-Mannitol,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.3(),EXD.3(),uM,NA,NA,NA,20,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Deltamethrin,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(0.0277485290083273, 0.0480177315314478)","(NA, NA)",no hit,1
+Dexamethasone,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.2(),EXD.2(),uM,20.03368919,NA,7.668096359,20,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(7.66809635874079, 20.0336891887167)",specific hit,4
+Diazinon,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Diethylene glycol,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,20,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Dimethoate,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Dinotefuran,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Disulfoton,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Doxylamine succinate,IUF_NPC1b_proliferation_area_72hr,TRUE,lm,lm,uM,NA,NA,NA,20,1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Emamectin benzoate,IUF_NPC1b_proliferation_area_72hr,TRUE,BC.4(),BC.4(),uM,1.433050086,1.963627526,0.039210104,20,-1,IUF_NPC1_cytotoxicity_72hr,-91.33966877,"(1.9066883124637, 2.56415985470704)","(0.0392101041881402, 1.96362752579498)",borderline,2
+Endosulfan,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(8.22590848421502, 8.22590848421502)","(NA, NA)",no hit,1
+Endosulfan I,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(12.5780683419067, 20.9657751629318)","(NA, NA)",no hit,1
+Endosulfan sulfate,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.2(),EXD.2(),uM,11.63140949,NA,5.507052722,20,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(5.50705272236803, 11.6314094867475)",specific hit,4
+Etofenprox,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Famotidine,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.2(),EXD.2(),uM,16.14167012,NA,NA,20,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(16.1416701175056, 16.1416701175056)",specific hit,4
+Fipronil,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Flubendiamide,IUF_NPC1b_proliferation_area_72hr,TRUE,lm,lm,uM,5.674417436,NA,1.080506637,20,1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(1.08050663732143, 5.67441743621134)",specific hit,4
+Flufenacet,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,20,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Glufosinate-ammonium,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.3(),LL2.3(),uM,NA,NA,NA,20,1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Glycerol,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Haloperidol,IUF_NPC1b_proliferation_area_72hr,TRUE,lm,lm,uM,8.597119904,20.75650881,3.965634381,20,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(3.96563438097315, 20.7565088097338)",specific hit,4
+Hexachlorophene,IUF_NPC1b_proliferation_area_72hr,TRUE,lm,lm,uM,6.249029799,12.5444662,2.038561467,20,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(2.03856146749827, 12.5444662048613)",specific hit,4
+Ibuprofen,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Imidacloprid,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Indoxacarb,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Isodecyl diphenyl phosphate,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Ketamine hydrochloride,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+L-Domoic acid,IUF_NPC1b_proliferation_area_72hr,TRUE,BC.5(),BC.5(),uM,NA,NA,NA,20,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Lead(II) acetate trihydrate,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,20,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Malaoxon,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.2(),EXD.2(),uM,20.2356681,NA,9.612949079,20,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(9.6129490786516, 20.235668101262)",specific hit,4
+Malathion,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,20,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Mancozeb,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Maneb,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Manganese dichloride,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.3(),L.3(),uM,NA,NA,NA,20,1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Metaflumizone,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Metformin,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Methamidophos,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Methimazole,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Methyl parathion,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Metoprolol,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.3(),EXD.3(),uM,NA,NA,NA,20,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+N-[(6-Chloro-3-pyridinyl)methyl]-N'-cyano-N-methylethanimidamide,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,20,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Narciclasine,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.3(),EXD.3(),uM,0.005135606,0.00658181,0.003854717,20,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(0.00385471706221924, 0.00658181026310873)",specific hit,4
+Octamethylcyclotetrasiloxane,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Omethoate,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.3(),lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Paraquat dichloride,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Penicillin VK,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.3(),EXD.3(),uM,NA,NA,NA,20,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Penthiopyrad,IUF_NPC1b_proliferation_area_72hr,TRUE,L.3(),L.3(),uM,6.762147527,NA,1.530116837,20,1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(1.53011683659131, 6.76214752705152)",specific hit,4
+Perfluorooctanoic acid,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.2(),lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Potassium perfluorooctanesulfonate,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(7.47068388638533, 17.9646614828969)","(NA, NA)",no hit,1
+Pymetrozine,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,20,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Retinoic acid,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.2(),EXD.2(),uM,8.568420637,16.69054511,5.137044921,20,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(5.1370449212484, 16.6905451063234)",specific hit,4
+Rotenone,IUF_NPC1b_proliferation_area_72hr,TRUE,lm,lm,uM,0.521684196,1.056386894,0.029946978,20,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(0.029946978296948, 1.05638689418161)",specific hit,4
+Sodium L-glutamate hydrate,IUF_NPC1b_proliferation_area_72hr,TRUE,BC.4(),BC.4(),uM,NA,NA,NA,20,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Sodium benzoate,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.3(),EXD.3(),uM,NA,NA,NA,20,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Sodium chlorite,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,20,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Sodium perchlorate,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.2(),EXD.2(),uM,12.39436401,NA,4.228584499,20,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(4.22858449874866, 12.394364006279)",specific hit,4
+Spirodiclofen,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tebuconazole,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tembotrione,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Terbutaline hemisulfate,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,20,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Thiacloprid,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Thiamethoxam,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Topramezone,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tri-allate,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tri-o-cresyl phosphate,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tributyltin chloride,IUF_NPC1b_proliferation_area_72hr,TRUE,lm,lm,uM,0.805467384,1.922701147,0.27096891,20,1,IUF_NPC1_cytotoxicity_72hr,53.7149075,"(0.194213678053027, 0.36004510968773)","(0.270968909583016, 1.92270114731147)",unspecific hit,3
+Trichlorfon,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.2(),EXD.2(),uM,19.36192071,NA,12.57806834,20,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(12.5780683419067, 19.361920711382)",specific hit,4
+Triethyltin bromide,IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.3(),EXD.3(),uM,0.437833876,0.917968164,0.241605743,20,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(0.241605742977848, 0.91796816440992)",specific hit,4
+Triphenyl phosphate,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Triphenyl phosphates isopropylated,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+"Tris(1,3-dichloro-2-propyl) phosphate",IUF_NPC1b_proliferation_area_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,20,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tris(2-butoxyethyl) phosphate,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tris(2-chloroethyl) phosphate,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tris(2-chloroisopropyl)phosphate,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tris(methylphenyl) phosphate,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Warfarin,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+beta-Cyfluthrin,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+beta-Cypermethrin,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+lambda-Cyhalothrin,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+tau-Fluvalinate,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+tert-Butylphenyl diphenyl phosphate,IUF_NPC1b_proliferation_area_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,20,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+(-)-Nicotine,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+(S)-1-Anilino-4-methyl-2-methylthio-4-phenylimidazolin-5-one,IUF_NPC1_viability_72hr,TRUE,EXD.3(),EXD.3(),uM,NA,NA,NA,25,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+"1,1-Dimethylpiperidinium chloride",IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+1-Methyl-4-phenylpyridinium iodide,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+"1-Naphthalenol, 1-(N-methylcarbamate)",IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+1-Naphthol,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+"2,2',4,4',5-Pentabromodiphenyl ether",IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+"2,2',4,4'-Tetrabromodiphenyl ether",IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+2-Ethylhexyl diphenyl phosphate,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(9.14268089361437, 14.5717256016789)","(NA, NA)",no hit,1
+"3,3',5,5'-Tetrabromobisphenol A",IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+"4,5-Dihydro-2-mercaptoimidazole",IUF_NPC1_viability_72hr,TRUE,EXD.3(),L.3(),uM,NA,NA,NA,25,1,IUF_NPC1_cytotoxicity_72hr,NA,"(2.8461245580277, 9.56165596151038)","(NA, NA)",no hit,1
+"5,5-Diphenylhydantoin",IUF_NPC1_viability_72hr,TRUE,lm,lm,uM,NA,NA,NA,25,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Acephate,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(11.7094569999828, 19.7675165169803)","(NA, NA)",no hit,1
+Acetaminophen,IUF_NPC1_viability_72hr,TRUE,EXD.3(),EXD.3(),uM,NA,NA,NA,25,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Acibenzolar-S-methyl,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Acrylamide,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Aldicarb,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(1.01009144365514, 10.6771633995997)","(NA, NA)",no hit,1
+Amoxicillin,IUF_NPC1_viability_72hr,TRUE,lm.1,L.3(),uM,21.31925139,NA,16.35902021,25,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(16.3590202058576, 21.3192513928625)",specific hit,4
+Aspirin,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Azinphos-methyl,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Bisindolylmaleimide I,IUF_NPC1_viability_72hr,TRUE,lm,lm,uM,16.0340804,NA,9.29060824,25,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(9.29060824045497, 16.0340803964676)",specific hit,4
+Bisphenol A,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Boscalid,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(0.0353954643827858, 1.53314424953732)","(NA, NA)",no hit,1
+Buspirone,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Cadmium chloride,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Captopril,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Chlorpheniramine maleate,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Chlorpromazine hydrochloride,IUF_NPC1_viability_72hr,TRUE,lm,lm,uM,5.915567691,8.58562868,3.654928296,25,-1,IUF_NPC1_cytotoxicity_72hr,-189.848736,"(13.858872668048, 19.7278967892907)","(3.65492829555413, 8.585628679763)",specific hit,4
+Chlorpyrifos,IUF_NPC1_viability_72hr,TRUE,lm,lm,uM,19.33604086,NA,10.37449399,25,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(10.3744939855937, 19.3360408626085)",specific hit,4
+Chlorpyrifos oxon,IUF_NPC1_viability_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,25,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Chlorpyrifos-methyl,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Clothianidin,IUF_NPC1_viability_72hr,TRUE,lm,lm,uM,NA,NA,NA,25,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Cymoxanil,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Cypermethrin,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+D-Glucitol,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+D-Mannitol,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Deltamethrin,IUF_NPC1_viability_72hr,TRUE,lm,lm,uM,21.43361766,NA,12.85874267,25,1,IUF_NPC1_cytotoxicity_72hr,63302.90561,"(0.0277485290083273, 0.0480177315314478)","(12.8587426695583, 21.4336176557211)",unspecific hit,3
+Dexamethasone,IUF_NPC1_viability_72hr,TRUE,lm,lm,uM,16.40284017,NA,10.50715898,25,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(10.5071589808783, 16.4028401683741)",specific hit,4
+Diazinon,IUF_NPC1_viability_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,25,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Diethylene glycol,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Dimethoate,IUF_NPC1_viability_72hr,TRUE,lm,lm,uM,21.4049687,NA,11.93078737,25,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(11.9307873737186, 21.4049687013189)",specific hit,4
+Dinotefuran,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Disulfoton,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Doxylamine succinate,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Emamectin benzoate,IUF_NPC1_viability_72hr,TRUE,L.3(),L.3(),uM,1.786927453,2.154916366,0.89913302,25,-1,IUF_NPC1_cytotoxicity_72hr,-62.24504983,"(1.9066883124637, 2.56415985470704)","(0.899133019548016, 2.15491636560913)",unspecific hit,3
+Endosulfan,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(8.22590848421502, 8.22590848421502)","(NA, NA)",no hit,1
+Endosulfan I,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(12.5780683419067, 20.9657751629318)","(NA, NA)",no hit,1
+Endosulfan sulfate,IUF_NPC1_viability_72hr,TRUE,L.3(),EXD.3(),uM,NA,NA,NA,25,1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Etofenprox,IUF_NPC1_viability_72hr,TRUE,lm,lm,uM,NA,NA,NA,25,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Famotidine,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Fipronil,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Flubendiamide,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Flufenacet,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Glufosinate-ammonium,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Glycerol,IUF_NPC1_viability_72hr,TRUE,lm,lm,uM,NA,NA,NA,25,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Haloperidol,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Hexachlorophene,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Ibuprofen,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Imidacloprid,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Indoxacarb,IUF_NPC1_viability_72hr,TRUE,lm,lm,uM,17.30818949,NA,11.15403136,25,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(11.1540313595133, 17.3081894888268)",specific hit,4
+Isodecyl diphenyl phosphate,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Ketamine hydrochloride,IUF_NPC1_viability_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,25,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+L-Domoic acid,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Lead(II) acetate trihydrate,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Malaoxon,IUF_NPC1_viability_72hr,TRUE,L.3(),L.3(),uM,0.897931206,NA,0.18086156,25,1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(0.180861559770837, 0.897931205589573)",specific hit,4
+Malathion,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Mancozeb,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Maneb,IUF_NPC1_viability_72hr,TRUE,lm,lm,uM,NA,NA,NA,25,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Manganese dichloride,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Metaflumizone,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Metformin,IUF_NPC1_viability_72hr,TRUE,lm,lm,uM,NA,NA,NA,25,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Methamidophos,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Methimazole,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Methyl parathion,IUF_NPC1_viability_72hr,TRUE,LL2.3(),LL2.3(),uM,NA,NA,NA,25,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Methylazoxymethanol acetate,IUF_NPC1_viability_72hr,TRUE,NA,NA,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Methylmercuric(II) chloride,IUF_NPC1_viability_72hr,TRUE,NA,NA,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Metoprolol,IUF_NPC1_viability_72hr,TRUE,BC.5(),BC.5(),uM,NA,NA,NA,25,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+N-[(6-Chloro-3-pyridinyl)methyl]-N'-cyano-N-methylethanimidamide,IUF_NPC1_viability_72hr,TRUE,lm,lm,uM,NA,NA,NA,25,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Narciclasine,IUF_NPC1_viability_72hr,TRUE,EXD.2(),EXD.2(),uM,0.022529778,0.031328844,0.016519324,25,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(0.0165193237469456, 0.0313288435706565)",specific hit,4
+Octamethylcyclotetrasiloxane,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Omethoate,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Paraquat dichloride,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Penicillin VK,IUF_NPC1_viability_72hr,TRUE,lm,lm,uM,17.96466148,NA,9.847194592,25,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(9.84719459151814, 17.9646614828969)",specific hit,4
+Penthiopyrad,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Perfluorooctanoic acid,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Potassium perfluorooctanesulfonate,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(7.47068388638533, 17.9646614828969)","(NA, NA)",no hit,1
+Pymetrozine,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Retinoic acid,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Rotenone,IUF_NPC1_viability_72hr,TRUE,lm,lm,uM,1.544519977,NA,0.832580021,25,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(0.832580021309557, 1.54451997658714)",specific hit,4
+Saccharin,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,NA,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Sodium L-glutamate hydrate,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Sodium arsenite,IUF_NPC1_viability_72hr,TRUE,EXD.2(),EXD.2(),uM,1.632165957,2.465848866,1.09489128,25,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(1.09489128026805, 2.46584886626309)",specific hit,4
+Sodium benzoate,IUF_NPC1_viability_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,25,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Sodium chlorite,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Sodium fluoride,IUF_NPC1_viability_72hr,TRUE,EXD.2(),EXD.2(),uM,1186.115736,1813.665299,793.5457829,25,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(793.545782881043, 1813.66529921126)",specific hit,4
+Sodium perchlorate,IUF_NPC1_viability_72hr,TRUE,EXD.2(),EXD.2(),uM,18.13364932,NA,9.561655962,25,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(9.56165596151038, 18.1336493238702)",specific hit,4
+Sodium valproate,IUF_NPC1_viability_72hr,TRUE,EXD.2(),EXD.2(),uM,5624.905046,8390.714624,4066.785632,25,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(4066.78563154512, 8390.71462423174)",specific hit,4
+Spirodiclofen,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tebuconazole,IUF_NPC1_viability_72hr,TRUE,BC.5(),BC.5(),uM,NA,NA,NA,25,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tembotrione,IUF_NPC1_viability_72hr,TRUE,lm.1,BC.4(),uM,NA,NA,NA,25,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Terbutaline hemisulfate,IUF_NPC1_viability_72hr,TRUE,EXD.3(),EXD.3(),uM,NA,NA,NA,25,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Thiacloprid,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Thiamethoxam,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Topramezone,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tri-allate,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tri-o-cresyl phosphate,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tributyltin chloride,IUF_NPC1_viability_72hr,TRUE,W2.3(),L.3(),uM,0.530300814,0.711255964,0.224997062,25,-1,IUF_NPC1_cytotoxicity_72hr,81.43694243,"(0.194213678053027, 0.36004510968773)","(0.224997062168333, 0.711255964122685)",unspecific hit,3
+Trichlorfon,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Triethyltin bromide,IUF_NPC1_viability_72hr,TRUE,EXD.3(),EXD.3(),uM,0.214634329,0.318037647,0.142639463,25,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(0.142639462515374, 0.318037646632465)",specific hit,4
+Triphenyl phosphate,IUF_NPC1_viability_72hr,TRUE,W2.4(),W2.4(),uM,NA,NA,NA,25,-1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Triphenyl phosphates isopropylated,IUF_NPC1_viability_72hr,TRUE,L.3(),L.3(),uM,NA,NA,NA,25,1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+"Tris(1,3-dichloro-2-propyl) phosphate",IUF_NPC1_viability_72hr,TRUE,lm,lm,uM,13.35837546,NA,8.111190683,25,-1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(8.11119068252102, 13.3583754631865)",specific hit,4
+Tris(2-butoxyethyl) phosphate,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tris(2-chloroethyl) phosphate,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tris(2-chloroisopropyl)phosphate,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Tris(methylphenyl) phosphate,IUF_NPC1_viability_72hr,TRUE,EXD.3(),EXD.3(),uM,NA,NA,NA,25,1,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+Warfarin,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+beta-Cyfluthrin,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+beta-Cypermethrin,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+lambda-Cyhalothrin,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+tau-Fluvalinate,IUF_NPC1_viability_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,25,0,IUF_NPC1_cytotoxicity_72hr,NA,"(NA, NA)","(NA, NA)",no hit,1
+tert-Butylphenyl diphenyl phosphate,IUF_NPC1_viability_72hr,TRUE,lm,lm,uM,17.06298763,NA,9.993145795,25,1,IUF_NPC1_cytotoxicity_72hr,#NAME?,"(NA, NA)","(9.99314579476787, 17.0629876307649)",specific hit,4
+(-)-Nicotine,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+(S)-1-Anilino-4-methyl-2-methylthio-4-phenylimidazolin-5-one,IUF_NPC1_cytotoxicity_72hr,TRUE,BC.5(),BC.5(),uM,NA,NA,NA,10,1,,NA,,,,NA
+"1,1-Dimethylpiperidinium chloride",IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+1-Methyl-4-phenylpyridinium iodide,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+"1-Naphthalenol, 1-(N-methylcarbamate)",IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+1-Naphthol,IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,10,-1,,NA,,,,NA
+"2,2',4,4',5-Pentabromodiphenyl ether",IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+"2,2',4,4'-Tetrabromodiphenyl ether",IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+2-Ethylhexyl diphenyl phosphate,IUF_NPC1_cytotoxicity_72hr,TRUE,lm,lm,uM,14.5717256,NA,9.142680894,10,1,,NA,,,,NA
+"3,3',5,5'-Tetrabromobisphenol A",IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,10,-1,,NA,,,,NA
+"4,5-Dihydro-2-mercaptoimidazole",IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.2(),EXD.2(),uM,9.561655962,NA,2.846124558,10,-1,,NA,,,,NA
+"5,5-Diphenylhydantoin",IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Acephate,IUF_NPC1_cytotoxicity_72hr,TRUE,lm,lm,uM,19.76751652,NA,11.709457,10,-1,,NA,,,,NA
+Acetaminophen,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Acibenzolar-S-methyl,IUF_NPC1_cytotoxicity_72hr,TRUE,W2.3(),W2.3(),uM,NA,NA,NA,10,1,,NA,,,,NA
+Acrylamide,IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,10,-1,,NA,,,,NA
+Aldicarb,IUF_NPC1_cytotoxicity_72hr,TRUE,LL2.3(),LL2.3(),uM,10.6771634,NA,1.010091444,10,-1,,NA,,,,NA
+Amoxicillin,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Aspirin,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Azinphos-methyl,IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,10,-1,,NA,,,,NA
+Bisindolylmaleimide I,IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,10,-1,,NA,,,,NA
+Bisphenol A,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Boscalid,IUF_NPC1_cytotoxicity_72hr,TRUE,L.3(),L.3(),uM,1.53314425,NA,0.035395464,10,1,,NA,,,,NA
+Buspirone,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Cadmium chloride,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Captopril,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Chlorpheniramine maleate,IUF_NPC1_cytotoxicity_72hr,TRUE,LL2.4(),LL2.4(),uM,NA,NA,NA,10,-1,,NA,,,,NA
+Chlorpromazine hydrochloride,IUF_NPC1_cytotoxicity_72hr,TRUE,L.3(),LL2.3(),uM,13.85887267,19.72789679,NA,10,-1,,NA,,,,NA
+Chlorpyrifos,IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,10,-1,,NA,,,,NA
+Chlorpyrifos oxon,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Chlorpyrifos-methyl,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Clothianidin,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Cymoxanil,IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,10,-1,,NA,,,,NA
+Cypermethrin,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+D-Glucitol,IUF_NPC1_cytotoxicity_72hr,TRUE,lm,lm,uM,NA,NA,NA,10,-1,,NA,,,,NA
+D-Mannitol,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Deltamethrin,IUF_NPC1_cytotoxicity_72hr,TRUE,LL2.4(),LL2.4(),uM,0.048017732,NA,0.027748529,10,-1,,NA,,,,NA
+Dexamethasone,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Diazinon,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Diethylene glycol,IUF_NPC1_cytotoxicity_72hr,TRUE,lm,lm,uM,NA,NA,NA,10,-1,,NA,,,,NA
+Dimethoate,IUF_NPC1_cytotoxicity_72hr,TRUE,lm,lm,uM,NA,NA,NA,10,-1,,NA,,,,NA
+Dinotefuran,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Disulfoton,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Doxylamine succinate,IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,10,-1,,NA,,,,NA
+Emamectin benzoate,IUF_NPC1_cytotoxicity_72hr,TRUE,W2.3(),W2.3(),uM,2.179555426,2.564159855,1.906688312,10,-1,,NA,,,,NA
+Endosulfan,IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.2(),EXD.2(),uM,8.225908484,NA,NA,10,-1,,NA,,,,NA
+Endosulfan I,IUF_NPC1_cytotoxicity_72hr,TRUE,LL2.3(),LL2.3(),uM,20.96577516,NA,12.57806834,10,-1,,NA,,,,NA
+Endosulfan sulfate,IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,10,-1,,NA,,,,NA
+Etofenprox,IUF_NPC1_cytotoxicity_72hr,TRUE,lm,lm,uM,NA,NA,NA,10,-1,,NA,,,,NA
+Famotidine,IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.3(),EXD.3(),uM,NA,NA,NA,10,-1,,NA,,,,NA
+Fipronil,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Flubendiamide,IUF_NPC1_cytotoxicity_72hr,TRUE,lm,lm,uM,NA,NA,NA,10,-1,,NA,,,,NA
+Flufenacet,IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,10,-1,,NA,,,,NA
+Glufosinate-ammonium,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Glycerol,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Haloperidol,IUF_NPC1_cytotoxicity_72hr,TRUE,lm,lm,uM,NA,NA,NA,10,-1,,NA,,,,NA
+Hexachlorophene,IUF_NPC1_cytotoxicity_72hr,TRUE,lm,lm,uM,NA,NA,NA,10,-1,,NA,,,,NA
+Ibuprofen,IUF_NPC1_cytotoxicity_72hr,TRUE,BC.4(),BC.4(),uM,NA,NA,NA,10,-1,,NA,,,,NA
+Imidacloprid,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Indoxacarb,IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.3(),EXD.3(),uM,NA,NA,NA,10,-1,,NA,,,,NA
+Isodecyl diphenyl phosphate,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Ketamine hydrochloride,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+L-Domoic acid,IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,10,-1,,NA,,,,NA
+Lead(II) acetate trihydrate,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,LL2.3(),uM,NA,NA,NA,10,1,,NA,,,,NA
+Malaoxon,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Malathion,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Mancozeb,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Maneb,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Manganese dichloride,IUF_NPC1_cytotoxicity_72hr,TRUE,lm,lm,uM,NA,NA,NA,10,-1,,NA,,,,NA
+Metaflumizone,IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.3(),EXD.3(),uM,NA,NA,NA,10,-1,,NA,,,,NA
+Metformin,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Methamidophos,IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.3(),EXD.3(),uM,NA,NA,NA,10,1,,NA,,,,NA
+Methimazole,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Methyl parathion,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Metoprolol,IUF_NPC1_cytotoxicity_72hr,TRUE,LL2.3(),W1.3(),uM,NA,NA,NA,10,-1,,NA,,,,NA
+N-[(6-Chloro-3-pyridinyl)methyl]-N'-cyano-N-methylethanimidamide,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Narciclasine,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Octamethylcyclotetrasiloxane,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Omethoate,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Penicillin VK,IUF_NPC1_cytotoxicity_72hr,TRUE,W2.3(),W2.3(),uM,NA,NA,NA,10,-1,,NA,,,,NA
+Penthiopyrad,IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,10,-1,,NA,,,,NA
+Perfluorooctanoic acid,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Potassium perfluorooctanesulfonate,IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.2(),EXD.2(),uM,17.96466148,NA,7.470683886,10,-1,,NA,,,,NA
+Pymetrozine,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Retinoic acid,IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,10,-1,,NA,,,,NA
+Rotenone,IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.3(),L.3(),uM,NA,NA,NA,10,1,,NA,,,,NA
+Sodium L-glutamate hydrate,IUF_NPC1_cytotoxicity_72hr,TRUE,lm,lm,uM,NA,NA,NA,10,-1,,NA,,,,NA
+Sodium benzoate,IUF_NPC1_cytotoxicity_72hr,TRUE,lm,lm,uM,NA,NA,NA,10,1,,NA,,,,NA
+Sodium chlorite,IUF_NPC1_cytotoxicity_72hr,TRUE,lm,lm,uM,NA,NA,NA,10,1,,NA,,,,NA
+Sodium perchlorate,IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,10,-1,,NA,,,,NA
+Spirodiclofen,IUF_NPC1_cytotoxicity_72hr,TRUE,lm,lm,uM,NA,NA,NA,10,-1,,NA,,,,NA
+Tebuconazole,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Tembotrione,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Terbutaline hemisulfate,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Thiacloprid,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Thiamethoxam,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Topramezone,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Tri-allate,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Tri-o-cresyl phosphate,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Tributyltin chloride,IUF_NPC1_cytotoxicity_72hr,TRUE,W2.3(),W2.3(),uM,0.267011373,0.36004511,0.194213678,10,-1,,NA,,,,NA
+Trichlorfon,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Triphenyl phosphate,IUF_NPC1_cytotoxicity_72hr,TRUE,lm,lm,uM,NA,NA,NA,10,-1,,NA,,,,NA
+Triphenyl phosphates isopropylated,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+"Tris(1,3-dichloro-2-propyl) phosphate",IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Tris(2-butoxyethyl) phosphate,IUF_NPC1_cytotoxicity_72hr,TRUE,LL2.4(),LL2.4(),uM,NA,NA,NA,10,1,,NA,,,,NA
+Tris(2-chloroethyl) phosphate,IUF_NPC1_cytotoxicity_72hr,TRUE,EXD.2(),EXD.2(),uM,NA,NA,NA,10,-1,,NA,,,,NA
+Tris(2-chloroisopropyl)phosphate,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Tris(methylphenyl) phosphate,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+Warfarin,IUF_NPC1_cytotoxicity_72hr,TRUE,lm,lm,uM,NA,NA,NA,10,-1,,NA,,,,NA
+beta-Cyfluthrin,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+beta-Cypermethrin,IUF_NPC1_cytotoxicity_72hr,TRUE,lm,lm,uM,NA,NA,NA,10,-1,,NA,,,,NA
+lambda-Cyhalothrin,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+tau-Fluvalinate,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA
+tert-Butylphenyl diphenyl phosphate,IUF_NPC1_cytotoxicity_72hr,TRUE,lm.1,lm.1,uM,NA,NA,NA,10,0,,NA,,,,NA

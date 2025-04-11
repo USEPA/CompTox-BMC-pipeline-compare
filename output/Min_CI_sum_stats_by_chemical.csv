@@ -1,0 +1,5 @@
+"","Pipeline","Mean","SD","Median"
+"1","log.CI.diff.tcpl",-0.12,0.98,0.06
+"2","log.CI.diff.crstat",0.46,0.91,0.72
+"3","log.CI.diff.curvp",0.63,0.95,0.91
+"4","log.CI.diff.hill",0.86,1.08,1.09

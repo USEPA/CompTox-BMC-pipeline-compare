@@ -1,0 +1,13 @@
+,aenm1,aenm2,map.aenm
+1,IUF_NPC2-5_cytotoxicity_72hr,cytotoxicity (72h),IUF_NPC2-5_cytotoxicity_72hr
+2,IUF_NPC2-5_cytotoxicity_120hr,cytotoxicity (120h),IUF_NPC2-5_cytotoxicity_120hr
+3,IUF-NPC2-5_viability_120hr,viability (120h),IUF-NPC2-5_viability_120hr
+4,IUF_NPC2a_radial_glia_migration_72hr,migration (72h),IUF_NPC2a_radial_glia_migration_72hr
+5,IUF_NPC2a_radial_glia_migration_120hr,number nuclei (120h),IUF_NPC2-5_cell_number_120hr
+6,IUF_NPC2b_neuronal_migration_120hr,migration distance (120h),IUF_NPC2a_radial_glia_migration_120hr
+7,IUF_NPC2c_oligodendrocyte_migration_120hr,neuronal differentiation (120h),IUF_NPC3_neuronal_differentiation_120hr
+8,IUF_NPC3_neuronal_differentiation_120hr,oligodendrocyte differentiation (120h),IUF_NPC5_oligodendrocyte_differentiation_120hr
+9,IUF_NPC4_neurite_length_120hr,mean migration distance all neurons % (120h),IUF_NPC2b_neuronal_migration_120hr
+10,IUF_NPC4_neurite_area_120hr,mean migration distance all oligodendrocytes % (120h),IUF_NPC2c_oligodendrocyte_migration_120hr
+11,IUF_NPC5_oligodendrocyte_differentiation_120hr,average subneuritelength per nucleus limited (120h),IUF_NPC4_neurite_length_120hr
+12,IUF_NPC2-5_cell_number_120hr,mean neurite area wo nuclei (120h),IUF_NPC4_neurite_area_120hr

@@ -1,0 +1,1823 @@
+"","chnm","dsstox_substance_id","casn","spid","assay","conc_min","conc_max","n.concs"
+"1","Potassium perfluorooctanesulfonate","DTXSID8037706","2795-39-3","1210314397","EPA, MEA NFA",0.03,30,7
+"2","Potassium perfluorooctanesulfonate","DTXSID8037706","2795-39-3","1210314397","EPA, Apoptosis, hNP1",0.001,30,10
+"3","Potassium perfluorooctanesulfonate","DTXSID8037706","2795-39-3","1210314397","EPA, Proliferation, hNP1",0.001,30,10
+"4","Potassium perfluorooctanesulfonate","DTXSID8037706","2795-39-3","1210314397","EPA, NOG, CDI",0.001,30,NA
+"5","Potassium perfluorooctanesulfonate","DTXSID8037706","2795-39-3","1475856","EPA, MEA NFA",0.03,30,7
+"6","Perfluorooctanoic acid","DTXSID8031865","335-67-1","1483052","EPA, MEA NFA",0.03,30,7
+"7","Acetaminophen","DTXSID2020006","103-90-2","EPAPLT0157A05","IUF, Proliferation, NPC1",0.02743,20,7
+"8","Acetaminophen","DTXSID2020006","103-90-2","EPAPLT0157A05","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"9","Acetaminophen","DTXSID2020006","103-90-2","EPAPLT0157A05","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"10","Acetaminophen","DTXSID2020006","103-90-2","EPAPLT0157A05","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"11","Acetaminophen","DTXSID2020006","103-90-2","EPAPLT0157A05","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"12","Acetaminophen","DTXSID2020006","103-90-2","EPAPLT0157A05","IUF, NOG, NPC4",0.02743,20,7
+"13","Acetaminophen","DTXSID2020006","103-90-2","EPAPLT0157A05","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"14","Acetaminophen","DTXSID2020006","103-90-2","EPAPLT0157A05","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"15","Glycerol","DTXSID9020663","56-81-5","EPAPLT0157A09","IUF, Proliferation, NPC1",0.02743,20,7
+"16","Glycerol","DTXSID9020663","56-81-5","EPAPLT0157A09","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"17","Glycerol","DTXSID9020663","56-81-5","EPAPLT0157A09","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"18","Glycerol","DTXSID9020663","56-81-5","EPAPLT0157A09","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"19","Glycerol","DTXSID9020663","56-81-5","EPAPLT0157A09","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"20","Glycerol","DTXSID9020663","56-81-5","EPAPLT0157A09","IUF, NOG, NPC4",0.02743,20,7
+"21","Glycerol","DTXSID9020663","56-81-5","EPAPLT0157A09","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"22","Glycerol","DTXSID9020663","56-81-5","EPAPLT0157A09","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"23","Cymoxanil","DTXSID6032358","57966-95-7","EPAPLT0157A10","IUF, Proliferation, NPC1",0.02743,20,7
+"24","Cymoxanil","DTXSID6032358","57966-95-7","EPAPLT0157A10","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"25","Cymoxanil","DTXSID6032358","57966-95-7","EPAPLT0157A10","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"26","Cymoxanil","DTXSID6032358","57966-95-7","EPAPLT0157A10","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"27","Cymoxanil","DTXSID6032358","57966-95-7","EPAPLT0157A10","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"28","Cymoxanil","DTXSID6032358","57966-95-7","EPAPLT0157A10","IUF, NOG, NPC4",0.02743,20,7
+"29","Cymoxanil","DTXSID6032358","57966-95-7","EPAPLT0157A10","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"30","Cymoxanil","DTXSID6032358","57966-95-7","EPAPLT0157A10","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"31","Disulfoton","DTXSID0022018","298-04-4","EPAPLT0157A11","IUF, Proliferation, NPC1",0.02743,20,7
+"32","Disulfoton","DTXSID0022018","298-04-4","EPAPLT0157A11","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"33","Disulfoton","DTXSID0022018","298-04-4","EPAPLT0157A11","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"34","Disulfoton","DTXSID0022018","298-04-4","EPAPLT0157A11","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"35","Disulfoton","DTXSID0022018","298-04-4","EPAPLT0157A11","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"36","Disulfoton","DTXSID0022018","298-04-4","EPAPLT0157A11","IUF, NOG, NPC4",0.02743,20,7
+"37","Disulfoton","DTXSID0022018","298-04-4","EPAPLT0157A11","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"38","Disulfoton","DTXSID0022018","298-04-4","EPAPLT0157A11","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"39","Tris(2-chloroisopropyl)phosphate","DTXSID5026259","13674-84-5","EPAPLT0157B01","IUF, Proliferation, NPC1",0.02606,19,7
+"40","Tris(2-chloroisopropyl)phosphate","DTXSID5026259","13674-84-5","EPAPLT0157B01","IUF, Migration, radial glia, NPC2",0.02606,19,7
+"41","Tris(2-chloroisopropyl)phosphate","DTXSID5026259","13674-84-5","EPAPLT0157B01","IUF, Migration, neuronal, NPC2",0.02606,19,7
+"42","Tris(2-chloroisopropyl)phosphate","DTXSID5026259","13674-84-5","EPAPLT0157B01","IUF, Migration, oligodendrocyte, NPC2",0.02606,19,7
+"43","Tris(2-chloroisopropyl)phosphate","DTXSID5026259","13674-84-5","EPAPLT0157B01","IUF, Neuron Differentiation, NPC3",0.02606,19,7
+"44","Tris(2-chloroisopropyl)phosphate","DTXSID5026259","13674-84-5","EPAPLT0157B01","IUF, NOG, NPC4",0.02606,19,7
+"45","Tris(2-chloroisopropyl)phosphate","DTXSID5026259","13674-84-5","EPAPLT0157B01","IUF, Oligodendrocyte Differentiation, NPC5",0.02606,19,7
+"46","Tris(2-chloroisopropyl)phosphate","DTXSID5026259","13674-84-5","EPAPLT0157B01","IUF, Cytotoxicity Measures, NPC2-5",0.02606,19,7
+"47","Tris(methylphenyl) phosphate","DTXSID4021391","1330-78-5","EPAPLT0157B02","IUF, Proliferation, NPC1",0.02743,20,7
+"48","Tris(methylphenyl) phosphate","DTXSID4021391","1330-78-5","EPAPLT0157B02","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"49","Tris(methylphenyl) phosphate","DTXSID4021391","1330-78-5","EPAPLT0157B02","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"50","Tris(methylphenyl) phosphate","DTXSID4021391","1330-78-5","EPAPLT0157B02","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"51","Tris(methylphenyl) phosphate","DTXSID4021391","1330-78-5","EPAPLT0157B02","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"52","Tris(methylphenyl) phosphate","DTXSID4021391","1330-78-5","EPAPLT0157B02","IUF, NOG, NPC4",0.02743,20,7
+"53","Tris(methylphenyl) phosphate","DTXSID4021391","1330-78-5","EPAPLT0157B02","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"54","Tris(methylphenyl) phosphate","DTXSID4021391","1330-78-5","EPAPLT0157B02","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"55","Octamethylcyclotetrasiloxane","DTXSID7027205","556-67-2","EPAPLT0157B04","IUF, Proliferation, NPC1",0.02743,20,7
+"56","Octamethylcyclotetrasiloxane","DTXSID7027205","556-67-2","EPAPLT0157B04","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"57","Octamethylcyclotetrasiloxane","DTXSID7027205","556-67-2","EPAPLT0157B04","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"58","Octamethylcyclotetrasiloxane","DTXSID7027205","556-67-2","EPAPLT0157B04","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"59","Octamethylcyclotetrasiloxane","DTXSID7027205","556-67-2","EPAPLT0157B04","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"60","Octamethylcyclotetrasiloxane","DTXSID7027205","556-67-2","EPAPLT0157B04","IUF, NOG, NPC4",0.02743,20,7
+"61","Octamethylcyclotetrasiloxane","DTXSID7027205","556-67-2","EPAPLT0157B04","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"62","Octamethylcyclotetrasiloxane","DTXSID7027205","556-67-2","EPAPLT0157B04","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"63","Spirodiclofen","DTXSID6034928","148477-71-8","EPAPLT0157B05","IUF, Proliferation, NPC1",0.02743,20,7
+"64","Spirodiclofen","DTXSID6034928","148477-71-8","EPAPLT0157B05","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"65","Spirodiclofen","DTXSID6034928","148477-71-8","EPAPLT0157B05","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"66","Spirodiclofen","DTXSID6034928","148477-71-8","EPAPLT0157B05","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"67","Spirodiclofen","DTXSID6034928","148477-71-8","EPAPLT0157B05","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"68","Spirodiclofen","DTXSID6034928","148477-71-8","EPAPLT0157B05","IUF, NOG, NPC4",0.02743,20,7
+"69","Spirodiclofen","DTXSID6034928","148477-71-8","EPAPLT0157B05","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"70","Spirodiclofen","DTXSID6034928","148477-71-8","EPAPLT0157B05","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"71","D-Glucitol","DTXSID5023588","50-70-4","EPAPLT0157B07","IUF, Proliferation, NPC1",0.02647,19.3,7
+"72","D-Glucitol","DTXSID5023588","50-70-4","EPAPLT0157B07","IUF, Migration, radial glia, NPC2",0.02647,19.3,7
+"73","D-Glucitol","DTXSID5023588","50-70-4","EPAPLT0157B07","IUF, Migration, neuronal, NPC2",0.02647,19.3,7
+"74","D-Glucitol","DTXSID5023588","50-70-4","EPAPLT0157B07","IUF, Migration, oligodendrocyte, NPC2",0.02647,19.3,7
+"75","D-Glucitol","DTXSID5023588","50-70-4","EPAPLT0157B07","IUF, Neuron Differentiation, NPC3",0.02647,19.3,7
+"76","D-Glucitol","DTXSID5023588","50-70-4","EPAPLT0157B07","IUF, NOG, NPC4",0.02647,19.3,7
+"77","D-Glucitol","DTXSID5023588","50-70-4","EPAPLT0157B07","IUF, Oligodendrocyte Differentiation, NPC5",0.02647,19.3,7
+"78","D-Glucitol","DTXSID5023588","50-70-4","EPAPLT0157B07","IUF, Cytotoxicity Measures, NPC2-5",0.02647,19.3,7
+"79","Fenamidone","DTXSID2034590","161326-34-7","EPAPLT0157B08","IUF, Proliferation, NPC1",0.02743,20,7
+"80","Fenamidone","DTXSID2034590","161326-34-7","EPAPLT0157B08","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"81","Fenamidone","DTXSID2034590","161326-34-7","EPAPLT0157B08","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"82","Fenamidone","DTXSID2034590","161326-34-7","EPAPLT0157B08","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"83","Fenamidone","DTXSID2034590","161326-34-7","EPAPLT0157B08","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"84","Fenamidone","DTXSID2034590","161326-34-7","EPAPLT0157B08","IUF, NOG, NPC4",0.02743,20,7
+"85","Fenamidone","DTXSID2034590","161326-34-7","EPAPLT0157B08","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"86","Fenamidone","DTXSID2034590","161326-34-7","EPAPLT0157B08","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"87","Metaflumizone","DTXSID6040373","139968-49-3","EPAPLT0157B12","IUF, Proliferation, NPC1",0.02743,20,7
+"88","Metaflumizone","DTXSID6040373","139968-49-3","EPAPLT0157B12","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"89","Metaflumizone","DTXSID6040373","139968-49-3","EPAPLT0157B12","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"90","Metaflumizone","DTXSID6040373","139968-49-3","EPAPLT0157B12","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"91","Metaflumizone","DTXSID6040373","139968-49-3","EPAPLT0157B12","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"92","Metaflumizone","DTXSID6040373","139968-49-3","EPAPLT0157B12","IUF, NOG, NPC4",0.02743,20,7
+"93","Metaflumizone","DTXSID6040373","139968-49-3","EPAPLT0157B12","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"94","Metaflumizone","DTXSID6040373","139968-49-3","EPAPLT0157B12","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"95","lambda-Cyhalothrin","DTXSID7032559","91465-08-6","EPAPLT0157C01","IUF, Proliferation, NPC1",0.02346,17.1,7
+"96","lambda-Cyhalothrin","DTXSID7032559","91465-08-6","EPAPLT0157C01","IUF, Migration, radial glia, NPC2",0.02346,17.1,7
+"97","lambda-Cyhalothrin","DTXSID7032559","91465-08-6","EPAPLT0157C01","IUF, Migration, neuronal, NPC2",0.02346,17.1,7
+"98","lambda-Cyhalothrin","DTXSID7032559","91465-08-6","EPAPLT0157C01","IUF, Migration, oligodendrocyte, NPC2",0.02346,17.1,7
+"99","lambda-Cyhalothrin","DTXSID7032559","91465-08-6","EPAPLT0157C01","IUF, Neuron Differentiation, NPC3",0.02346,17.1,7
+"100","lambda-Cyhalothrin","DTXSID7032559","91465-08-6","EPAPLT0157C01","IUF, NOG, NPC4",0.02346,17.1,7
+"101","lambda-Cyhalothrin","DTXSID7032559","91465-08-6","EPAPLT0157C01","IUF, Oligodendrocyte Differentiation, NPC5",0.02346,17.1,7
+"102","lambda-Cyhalothrin","DTXSID7032559","91465-08-6","EPAPLT0157C01","IUF, Cytotoxicity Measures, NPC2-5",0.02346,17.1,7
+"103","Chlorpheniramine maleate","DTXSID4020321","113-92-8","EPAPLT0157C09","IUF, Proliferation, NPC1",0.02743,20,7
+"104","Chlorpheniramine maleate","DTXSID4020321","113-92-8","EPAPLT0157C09","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"105","Chlorpheniramine maleate","DTXSID4020321","113-92-8","EPAPLT0157C09","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"106","Chlorpheniramine maleate","DTXSID4020321","113-92-8","EPAPLT0157C09","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"107","Chlorpheniramine maleate","DTXSID4020321","113-92-8","EPAPLT0157C09","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"108","Chlorpheniramine maleate","DTXSID4020321","113-92-8","EPAPLT0157C09","IUF, NOG, NPC4",0.02743,20,7
+"109","Chlorpheniramine maleate","DTXSID4020321","113-92-8","EPAPLT0157C09","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"110","Chlorpheniramine maleate","DTXSID4020321","113-92-8","EPAPLT0157C09","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"111","Methamidophos","DTXSID6024177","10265-92-6","EPAPLT0157C11","IUF, Proliferation, NPC1",0.02743,20,7
+"112","Methamidophos","DTXSID6024177","10265-92-6","EPAPLT0157C11","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"113","Methamidophos","DTXSID6024177","10265-92-6","EPAPLT0157C11","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"114","Methamidophos","DTXSID6024177","10265-92-6","EPAPLT0157C11","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"115","Methamidophos","DTXSID6024177","10265-92-6","EPAPLT0157C11","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"116","Methamidophos","DTXSID6024177","10265-92-6","EPAPLT0157C11","IUF, NOG, NPC4",0.02743,20,7
+"117","Methamidophos","DTXSID6024177","10265-92-6","EPAPLT0157C11","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"118","Methamidophos","DTXSID6024177","10265-92-6","EPAPLT0157C11","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"119","Retinoic acid","DTXSID7021239","302-79-4","EPAPLT0157C12","IUF, Proliferation, NPC1",0.02743,20,7
+"120","Retinoic acid","DTXSID7021239","302-79-4","EPAPLT0157C12","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"121","Retinoic acid","DTXSID7021239","302-79-4","EPAPLT0157C12","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"122","Retinoic acid","DTXSID7021239","302-79-4","EPAPLT0157C12","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"123","Retinoic acid","DTXSID7021239","302-79-4","EPAPLT0157C12","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"124","Retinoic acid","DTXSID7021239","302-79-4","EPAPLT0157C12","IUF, NOG, NPC4",0.02743,20,7
+"125","Retinoic acid","DTXSID7021239","302-79-4","EPAPLT0157C12","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"126","Retinoic acid","DTXSID7021239","302-79-4","EPAPLT0157C12","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"127","Dexamethasone","DTXSID3020384","50-02-2","EPAPLT0157D01","IUF, Proliferation, NPC1",0.02743,20,7
+"128","Dexamethasone","DTXSID3020384","50-02-2","EPAPLT0157D01","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"129","Dexamethasone","DTXSID3020384","50-02-2","EPAPLT0157D01","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"130","Dexamethasone","DTXSID3020384","50-02-2","EPAPLT0157D01","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"131","Dexamethasone","DTXSID3020384","50-02-2","EPAPLT0157D01","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"132","Dexamethasone","DTXSID3020384","50-02-2","EPAPLT0157D01","IUF, NOG, NPC4",0.02743,20,7
+"133","Dexamethasone","DTXSID3020384","50-02-2","EPAPLT0157D01","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"134","Dexamethasone","DTXSID3020384","50-02-2","EPAPLT0157D01","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"135","Famotidine","DTXSID5023039","76824-35-6","EPAPLT0157D02","IUF, Proliferation, NPC1",0.02743,20,7
+"136","Famotidine","DTXSID5023039","76824-35-6","EPAPLT0157D02","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"137","Famotidine","DTXSID5023039","76824-35-6","EPAPLT0157D02","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"138","Famotidine","DTXSID5023039","76824-35-6","EPAPLT0157D02","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"139","Famotidine","DTXSID5023039","76824-35-6","EPAPLT0157D02","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"140","Famotidine","DTXSID5023039","76824-35-6","EPAPLT0157D02","IUF, NOG, NPC4",0.02743,20,7
+"141","Famotidine","DTXSID5023039","76824-35-6","EPAPLT0157D02","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"142","Famotidine","DTXSID5023039","76824-35-6","EPAPLT0157D02","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"143","Tri-allate","DTXSID5024344","2303-17-5","EPAPLT0157D06","IUF, Proliferation, NPC1",0.02743,20,7
+"144","Tri-allate","DTXSID5024344","2303-17-5","EPAPLT0157D06","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"145","Tri-allate","DTXSID5024344","2303-17-5","EPAPLT0157D06","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"146","Tri-allate","DTXSID5024344","2303-17-5","EPAPLT0157D06","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"147","Tri-allate","DTXSID5024344","2303-17-5","EPAPLT0157D06","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"148","Tri-allate","DTXSID5024344","2303-17-5","EPAPLT0157D06","IUF, NOG, NPC4",0.02743,20,7
+"149","Tri-allate","DTXSID5024344","2303-17-5","EPAPLT0157D06","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"150","Tri-allate","DTXSID5024344","2303-17-5","EPAPLT0157D06","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"151","Hexachlorophene","DTXSID6020690","70-30-4","EPAPLT0157D07","IUF, Proliferation, NPC1",0.02743,20,7
+"152","Hexachlorophene","DTXSID6020690","70-30-4","EPAPLT0157D07","IUF, Migration, radial glia, NPC2",0.00305,2.22,7
+"153","Hexachlorophene","DTXSID6020690","70-30-4","EPAPLT0157D07","IUF, Migration, neuronal, NPC2",0.00305,2.22,7
+"154","Hexachlorophene","DTXSID6020690","70-30-4","EPAPLT0157D07","IUF, Migration, oligodendrocyte, NPC2",0.00305,2.22,7
+"155","Hexachlorophene","DTXSID6020690","70-30-4","EPAPLT0157D07","IUF, Neuron Differentiation, NPC3",0.00305,2.22,7
+"156","Hexachlorophene","DTXSID6020690","70-30-4","EPAPLT0157D07","IUF, NOG, NPC4",0.00305,2.22,7
+"157","Hexachlorophene","DTXSID6020690","70-30-4","EPAPLT0157D07","IUF, Oligodendrocyte Differentiation, NPC5",0.00305,2.22,7
+"158","Hexachlorophene","DTXSID6020690","70-30-4","EPAPLT0157D07","IUF, Cytotoxicity Measures, NPC2-5",0.00305,2.22,7
+"159","Bisphenol A","DTXSID7020182","80-05-7","EPAPLT0157D08","IUF, Proliferation, NPC1",0.02743,20,7
+"160","Bisphenol A","DTXSID7020182","80-05-7","EPAPLT0157D08","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"161","Bisphenol A","DTXSID7020182","80-05-7","EPAPLT0157D08","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"162","Bisphenol A","DTXSID7020182","80-05-7","EPAPLT0157D08","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"163","Bisphenol A","DTXSID7020182","80-05-7","EPAPLT0157D08","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"164","Bisphenol A","DTXSID7020182","80-05-7","EPAPLT0157D08","IUF, NOG, NPC4",0.02743,20,7
+"165","Bisphenol A","DTXSID7020182","80-05-7","EPAPLT0157D08","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"166","Bisphenol A","DTXSID7020182","80-05-7","EPAPLT0157D08","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"167","Penicillin VK","DTXSID7021102","132-98-9","EPAPLT0157D09","IUF, Proliferation, NPC1",0.02743,20,7
+"168","Penicillin VK","DTXSID7021102","132-98-9","EPAPLT0157D09","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"169","Penicillin VK","DTXSID7021102","132-98-9","EPAPLT0157D09","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"170","Penicillin VK","DTXSID7021102","132-98-9","EPAPLT0157D09","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"171","Penicillin VK","DTXSID7021102","132-98-9","EPAPLT0157D09","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"172","Penicillin VK","DTXSID7021102","132-98-9","EPAPLT0157D09","IUF, NOG, NPC4",0.02743,20,7
+"173","Penicillin VK","DTXSID7021102","132-98-9","EPAPLT0157D09","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"174","Penicillin VK","DTXSID7021102","132-98-9","EPAPLT0157D09","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"175","tau-Fluvalinate","DTXSID7037555","102851-06-9","EPAPLT0157D10","IUF, Proliferation, NPC1",0.02661,19.4,7
+"176","tau-Fluvalinate","DTXSID7037555","102851-06-9","EPAPLT0157D10","IUF, Migration, radial glia, NPC2",0.02661,19.4,7
+"177","tau-Fluvalinate","DTXSID7037555","102851-06-9","EPAPLT0157D10","IUF, Migration, neuronal, NPC2",0.02661,19.4,7
+"178","tau-Fluvalinate","DTXSID7037555","102851-06-9","EPAPLT0157D10","IUF, Migration, oligodendrocyte, NPC2",0.02661,19.4,7
+"179","tau-Fluvalinate","DTXSID7037555","102851-06-9","EPAPLT0157D10","IUF, Neuron Differentiation, NPC3",0.02661,19.4,7
+"180","tau-Fluvalinate","DTXSID7037555","102851-06-9","EPAPLT0157D10","IUF, NOG, NPC4",0.02661,19.4,7
+"181","tau-Fluvalinate","DTXSID7037555","102851-06-9","EPAPLT0157D10","IUF, Oligodendrocyte Differentiation, NPC5",0.02661,19.4,7
+"182","tau-Fluvalinate","DTXSID7037555","102851-06-9","EPAPLT0157D10","IUF, Cytotoxicity Measures, NPC2-5",0.02661,19.4,7
+"183","2-Ethylhexyl diphenyl phosphate","DTXSID1025300","1241-94-7","EPAPLT0157D11","IUF, Proliferation, NPC1",0.02743,20,7
+"184","2-Ethylhexyl diphenyl phosphate","DTXSID1025300","1241-94-7","EPAPLT0157D11","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"185","2-Ethylhexyl diphenyl phosphate","DTXSID1025300","1241-94-7","EPAPLT0157D11","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"186","2-Ethylhexyl diphenyl phosphate","DTXSID1025300","1241-94-7","EPAPLT0157D11","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"187","2-Ethylhexyl diphenyl phosphate","DTXSID1025300","1241-94-7","EPAPLT0157D11","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"188","2-Ethylhexyl diphenyl phosphate","DTXSID1025300","1241-94-7","EPAPLT0157D11","IUF, NOG, NPC4",0.02743,20,7
+"189","2-Ethylhexyl diphenyl phosphate","DTXSID1025300","1241-94-7","EPAPLT0157D11","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"190","2-Ethylhexyl diphenyl phosphate","DTXSID1025300","1241-94-7","EPAPLT0157D11","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"191","Boscalid","DTXSID6034392","188425-85-6","EPAPLT0157D12","IUF, Proliferation, NPC1",0.02881,21,7
+"192","Boscalid","DTXSID6034392","188425-85-6","EPAPLT0157D12","IUF, Migration, radial glia, NPC2",0.02881,21,7
+"193","Boscalid","DTXSID6034392","188425-85-6","EPAPLT0157D12","IUF, Migration, neuronal, NPC2",0.02881,21,7
+"194","Boscalid","DTXSID6034392","188425-85-6","EPAPLT0157D12","IUF, Migration, oligodendrocyte, NPC2",0.02881,21,7
+"195","Boscalid","DTXSID6034392","188425-85-6","EPAPLT0157D12","IUF, Neuron Differentiation, NPC3",0.02881,21,7
+"196","Boscalid","DTXSID6034392","188425-85-6","EPAPLT0157D12","IUF, NOG, NPC4",0.02881,21,7
+"197","Boscalid","DTXSID6034392","188425-85-6","EPAPLT0157D12","IUF, Oligodendrocyte Differentiation, NPC5",0.02881,21,7
+"198","Boscalid","DTXSID6034392","188425-85-6","EPAPLT0157D12","IUF, Cytotoxicity Measures, NPC2-5",0.02881,21,7
+"199","Sodium benzoate","DTXSID1020140","532-32-1","EPAPLT0157E01","IUF, Proliferation, NPC1",0.02743,20,7
+"200","Sodium benzoate","DTXSID1020140","532-32-1","EPAPLT0157E01","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"201","Sodium benzoate","DTXSID1020140","532-32-1","EPAPLT0157E01","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"202","Sodium benzoate","DTXSID1020140","532-32-1","EPAPLT0157E01","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"203","Sodium benzoate","DTXSID1020140","532-32-1","EPAPLT0157E01","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"204","Sodium benzoate","DTXSID1020140","532-32-1","EPAPLT0157E01","IUF, NOG, NPC4",0.02743,20,7
+"205","Sodium benzoate","DTXSID1020140","532-32-1","EPAPLT0157E01","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"206","Sodium benzoate","DTXSID1020140","532-32-1","EPAPLT0157E01","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"207","Triphenyl phosphates isopropylated","DTXSID4028880","68937-41-7","EPAPLT0157E03","IUF, Proliferation, NPC1",0.02743,20,7
+"208","Triphenyl phosphates isopropylated","DTXSID4028880","68937-41-7","EPAPLT0157E03","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"209","Triphenyl phosphates isopropylated","DTXSID4028880","68937-41-7","EPAPLT0157E03","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"210","Triphenyl phosphates isopropylated","DTXSID4028880","68937-41-7","EPAPLT0157E03","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"211","Triphenyl phosphates isopropylated","DTXSID4028880","68937-41-7","EPAPLT0157E03","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"212","Triphenyl phosphates isopropylated","DTXSID4028880","68937-41-7","EPAPLT0157E03","IUF, NOG, NPC4",0.02743,20,7
+"213","Triphenyl phosphates isopropylated","DTXSID4028880","68937-41-7","EPAPLT0157E03","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"214","Triphenyl phosphates isopropylated","DTXSID4028880","68937-41-7","EPAPLT0157E03","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"215","Metoprolol","DTXSID2023309","51384-51-1","EPAPLT0157E04","IUF, Proliferation, NPC1",0.02743,20,7
+"216","Metoprolol","DTXSID2023309","51384-51-1","EPAPLT0157E04","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"217","Metoprolol","DTXSID2023309","51384-51-1","EPAPLT0157E04","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"218","Metoprolol","DTXSID2023309","51384-51-1","EPAPLT0157E04","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"219","Metoprolol","DTXSID2023309","51384-51-1","EPAPLT0157E04","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"220","Metoprolol","DTXSID2023309","51384-51-1","EPAPLT0157E04","IUF, NOG, NPC4",0.02743,20,7
+"221","Metoprolol","DTXSID2023309","51384-51-1","EPAPLT0157E04","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"222","Metoprolol","DTXSID2023309","51384-51-1","EPAPLT0157E04","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"223","5,5-Diphenylhydantoin","DTXSID8020541","57-41-0","EPAPLT0157E05","IUF, Proliferation, NPC1",0.02743,20,7
+"224","5,5-Diphenylhydantoin","DTXSID8020541","57-41-0","EPAPLT0157E05","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"225","5,5-Diphenylhydantoin","DTXSID8020541","57-41-0","EPAPLT0157E05","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"226","5,5-Diphenylhydantoin","DTXSID8020541","57-41-0","EPAPLT0157E05","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"227","5,5-Diphenylhydantoin","DTXSID8020541","57-41-0","EPAPLT0157E05","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"228","5,5-Diphenylhydantoin","DTXSID8020541","57-41-0","EPAPLT0157E05","IUF, NOG, NPC4",0.02743,20,7
+"229","5,5-Diphenylhydantoin","DTXSID8020541","57-41-0","EPAPLT0157E05","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"230","5,5-Diphenylhydantoin","DTXSID8020541","57-41-0","EPAPLT0157E05","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"231","Chlorpyrifos","DTXSID4020458","2921-88-2","EPAPLT0157E11","IUF, Proliferation, NPC1",0.02743,20,7
+"232","Chlorpyrifos","DTXSID4020458","2921-88-2","EPAPLT0157E11","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"233","Chlorpyrifos","DTXSID4020458","2921-88-2","EPAPLT0157E11","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"234","Chlorpyrifos","DTXSID4020458","2921-88-2","EPAPLT0157E11","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"235","Chlorpyrifos","DTXSID4020458","2921-88-2","EPAPLT0157E11","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"236","Chlorpyrifos","DTXSID4020458","2921-88-2","EPAPLT0157E11","IUF, NOG, NPC4",0.02743,20,7
+"237","Chlorpyrifos","DTXSID4020458","2921-88-2","EPAPLT0157E11","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"238","Chlorpyrifos","DTXSID4020458","2921-88-2","EPAPLT0157E11","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"239","Ibuprofen","DTXSID5020732","15687-27-1","EPAPLT0157E12","IUF, Proliferation, NPC1",0.02743,20,7
+"240","Ibuprofen","DTXSID5020732","15687-27-1","EPAPLT0157E12","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"241","Ibuprofen","DTXSID5020732","15687-27-1","EPAPLT0157E12","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"242","Ibuprofen","DTXSID5020732","15687-27-1","EPAPLT0157E12","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"243","Ibuprofen","DTXSID5020732","15687-27-1","EPAPLT0157E12","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"244","Ibuprofen","DTXSID5020732","15687-27-1","EPAPLT0157E12","IUF, NOG, NPC4",0.02743,20,7
+"245","Ibuprofen","DTXSID5020732","15687-27-1","EPAPLT0157E12","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"246","Ibuprofen","DTXSID5020732","15687-27-1","EPAPLT0157E12","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"247","Maneb","DTXSID9020794","12427-38-2","EPAPLT0157F01","IUF, Proliferation, NPC1",0.02743,20,7
+"248","Maneb","DTXSID9020794","12427-38-2","EPAPLT0157F01","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"249","Maneb","DTXSID9020794","12427-38-2","EPAPLT0157F01","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"250","Maneb","DTXSID9020794","12427-38-2","EPAPLT0157F01","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"251","Maneb","DTXSID9020794","12427-38-2","EPAPLT0157F01","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"252","Maneb","DTXSID9020794","12427-38-2","EPAPLT0157F01","IUF, NOG, NPC4",0.02743,20,7
+"253","Maneb","DTXSID9020794","12427-38-2","EPAPLT0157F01","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"254","Maneb","DTXSID9020794","12427-38-2","EPAPLT0157F01","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"255","tert-Butylphenyl diphenyl phosphate","DTXSID6024701","56803-37-3","EPAPLT0157F03","IUF, Proliferation, NPC1",0.02743,20,7
+"256","tert-Butylphenyl diphenyl phosphate","DTXSID6024701","56803-37-3","EPAPLT0157F03","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"257","tert-Butylphenyl diphenyl phosphate","DTXSID6024701","56803-37-3","EPAPLT0157F03","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"258","tert-Butylphenyl diphenyl phosphate","DTXSID6024701","56803-37-3","EPAPLT0157F03","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"259","tert-Butylphenyl diphenyl phosphate","DTXSID6024701","56803-37-3","EPAPLT0157F03","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"260","tert-Butylphenyl diphenyl phosphate","DTXSID6024701","56803-37-3","EPAPLT0157F03","IUF, NOG, NPC4",0.02743,20,7
+"261","tert-Butylphenyl diphenyl phosphate","DTXSID6024701","56803-37-3","EPAPLT0157F03","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"262","tert-Butylphenyl diphenyl phosphate","DTXSID6024701","56803-37-3","EPAPLT0157F03","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"263","Cadmium chloride","DTXSID6020226","10108-64-2","EPAPLT0157F04","IUF, Proliferation, NPC1",0.02743,20,7
+"264","Cadmium chloride","DTXSID6020226","10108-64-2","EPAPLT0157F04","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"265","Cadmium chloride","DTXSID6020226","10108-64-2","EPAPLT0157F04","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"266","Cadmium chloride","DTXSID6020226","10108-64-2","EPAPLT0157F04","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"267","Cadmium chloride","DTXSID6020226","10108-64-2","EPAPLT0157F04","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"268","Cadmium chloride","DTXSID6020226","10108-64-2","EPAPLT0157F04","IUF, NOG, NPC4",0.02743,20,7
+"269","Cadmium chloride","DTXSID6020226","10108-64-2","EPAPLT0157F04","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"270","Cadmium chloride","DTXSID6020226","10108-64-2","EPAPLT0157F04","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"271","Fipronil","DTXSID4034609","120068-37-3","EPAPLT0157G04","IUF, Proliferation, NPC1",0.02757,20.1,7
+"272","Fipronil","DTXSID4034609","120068-37-3","EPAPLT0157G04","IUF, Migration, radial glia, NPC2",0.02757,20.1,7
+"273","Fipronil","DTXSID4034609","120068-37-3","EPAPLT0157G04","IUF, Migration, neuronal, NPC2",0.02757,20.1,7
+"274","Fipronil","DTXSID4034609","120068-37-3","EPAPLT0157G04","IUF, Migration, oligodendrocyte, NPC2",0.02757,20.1,7
+"275","Fipronil","DTXSID4034609","120068-37-3","EPAPLT0157G04","IUF, Neuron Differentiation, NPC3",0.02757,20.1,7
+"276","Fipronil","DTXSID4034609","120068-37-3","EPAPLT0157G04","IUF, NOG, NPC4",0.02757,20.1,7
+"277","Fipronil","DTXSID4034609","120068-37-3","EPAPLT0157G04","IUF, Oligodendrocyte Differentiation, NPC5",0.02757,20.1,7
+"278","Fipronil","DTXSID4034609","120068-37-3","EPAPLT0157G04","IUF, Cytotoxicity Measures, NPC2-5",0.02757,20.1,7
+"279","Diethylene glycol","DTXSID8020462","111-46-6","EPAPLT0157G05","IUF, Proliferation, NPC1",0.02743,20,7
+"280","Diethylene glycol","DTXSID8020462","111-46-6","EPAPLT0157G05","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"281","Diethylene glycol","DTXSID8020462","111-46-6","EPAPLT0157G05","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"282","Diethylene glycol","DTXSID8020462","111-46-6","EPAPLT0157G05","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"283","Diethylene glycol","DTXSID8020462","111-46-6","EPAPLT0157G05","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"284","Diethylene glycol","DTXSID8020462","111-46-6","EPAPLT0157G05","IUF, NOG, NPC4",0.02743,20,7
+"285","Diethylene glycol","DTXSID8020462","111-46-6","EPAPLT0157G05","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"286","Diethylene glycol","DTXSID8020462","111-46-6","EPAPLT0157G05","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"287","Sodium chlorite","DTXSID8021272","7758-19-2","EPAPLT0157G09","IUF, Proliferation, NPC1",0.02743,20,7
+"288","Sodium chlorite","DTXSID8021272","7758-19-2","EPAPLT0157G09","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"289","Sodium chlorite","DTXSID8021272","7758-19-2","EPAPLT0157G09","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"290","Sodium chlorite","DTXSID8021272","7758-19-2","EPAPLT0157G09","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"291","Sodium chlorite","DTXSID8021272","7758-19-2","EPAPLT0157G09","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"292","Sodium chlorite","DTXSID8021272","7758-19-2","EPAPLT0157G09","IUF, NOG, NPC4",0.02743,20,7
+"293","Sodium chlorite","DTXSID8021272","7758-19-2","EPAPLT0157G09","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"294","Sodium chlorite","DTXSID8021272","7758-19-2","EPAPLT0157G09","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"295","1,1-Dimethylpiperidinium chloride","DTXSID1024170","24307-26-4","EPAPLT0157G10","IUF, Proliferation, NPC1",0.02743,20,7
+"296","1,1-Dimethylpiperidinium chloride","DTXSID1024170","24307-26-4","EPAPLT0157G10","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"297","1,1-Dimethylpiperidinium chloride","DTXSID1024170","24307-26-4","EPAPLT0157G10","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"298","1,1-Dimethylpiperidinium chloride","DTXSID1024170","24307-26-4","EPAPLT0157G10","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"299","1,1-Dimethylpiperidinium chloride","DTXSID1024170","24307-26-4","EPAPLT0157G10","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"300","1,1-Dimethylpiperidinium chloride","DTXSID1024170","24307-26-4","EPAPLT0157G10","IUF, NOG, NPC4",0.02743,20,7
+"301","1,1-Dimethylpiperidinium chloride","DTXSID1024170","24307-26-4","EPAPLT0157G10","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"302","1,1-Dimethylpiperidinium chloride","DTXSID1024170","24307-26-4","EPAPLT0157G10","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"303","Doxylamine succinate","DTXSID7020552","562-10-7","EPAPLT0157G11","IUF, Proliferation, NPC1",0.02743,20,7
+"304","Doxylamine succinate","DTXSID7020552","562-10-7","EPAPLT0157G11","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"305","Doxylamine succinate","DTXSID7020552","562-10-7","EPAPLT0157G11","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"306","Doxylamine succinate","DTXSID7020552","562-10-7","EPAPLT0157G11","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"307","Doxylamine succinate","DTXSID7020552","562-10-7","EPAPLT0157G11","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"308","Doxylamine succinate","DTXSID7020552","562-10-7","EPAPLT0157G11","IUF, NOG, NPC4",0.02743,20,7
+"309","Doxylamine succinate","DTXSID7020552","562-10-7","EPAPLT0157G11","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"310","Doxylamine succinate","DTXSID7020552","562-10-7","EPAPLT0157G11","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"311","Cypermethrin","DTXSID1023998","52315-07-8","EPAPLT0157G12","IUF, Proliferation, NPC1",0.02743,20,7
+"312","Cypermethrin","DTXSID1023998","52315-07-8","EPAPLT0157G12","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"313","Cypermethrin","DTXSID1023998","52315-07-8","EPAPLT0157G12","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"314","Cypermethrin","DTXSID1023998","52315-07-8","EPAPLT0157G12","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"315","Cypermethrin","DTXSID1023998","52315-07-8","EPAPLT0157G12","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"316","Cypermethrin","DTXSID1023998","52315-07-8","EPAPLT0157G12","IUF, NOG, NPC4",0.02743,20,7
+"317","Cypermethrin","DTXSID1023998","52315-07-8","EPAPLT0157G12","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"318","Cypermethrin","DTXSID1023998","52315-07-8","EPAPLT0157G12","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"319","Acephate","DTXSID8023846","30560-19-1","EPAPLT0157H01","IUF, Proliferation, NPC1",0.02743,20,7
+"320","Acephate","DTXSID8023846","30560-19-1","EPAPLT0157H01","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"321","Acephate","DTXSID8023846","30560-19-1","EPAPLT0157H01","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"322","Acephate","DTXSID8023846","30560-19-1","EPAPLT0157H01","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"323","Acephate","DTXSID8023846","30560-19-1","EPAPLT0157H01","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"324","Acephate","DTXSID8023846","30560-19-1","EPAPLT0157H01","IUF, NOG, NPC4",0.02743,20,7
+"325","Acephate","DTXSID8023846","30560-19-1","EPAPLT0157H01","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"326","Acephate","DTXSID8023846","30560-19-1","EPAPLT0157H01","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"327","Acibenzolar-S-methyl","DTXSID1032519","135158-54-2","EPAPLT0157H05","IUF, Proliferation, NPC1",0.02743,20,7
+"328","Acibenzolar-S-methyl","DTXSID1032519","135158-54-2","EPAPLT0157H05","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"329","Acibenzolar-S-methyl","DTXSID1032519","135158-54-2","EPAPLT0157H05","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"330","Acibenzolar-S-methyl","DTXSID1032519","135158-54-2","EPAPLT0157H05","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"331","Acibenzolar-S-methyl","DTXSID1032519","135158-54-2","EPAPLT0157H05","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"332","Acibenzolar-S-methyl","DTXSID1032519","135158-54-2","EPAPLT0157H05","IUF, NOG, NPC4",0.02743,20,7
+"333","Acibenzolar-S-methyl","DTXSID1032519","135158-54-2","EPAPLT0157H05","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"334","Acibenzolar-S-methyl","DTXSID1032519","135158-54-2","EPAPLT0157H05","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"335","Warfarin","DTXSID5023742","81-81-2","EPAPLT0157H06","IUF, Proliferation, NPC1",0.02743,20,7
+"336","Warfarin","DTXSID5023742","81-81-2","EPAPLT0157H06","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"337","Warfarin","DTXSID5023742","81-81-2","EPAPLT0157H06","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"338","Warfarin","DTXSID5023742","81-81-2","EPAPLT0157H06","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"339","Warfarin","DTXSID5023742","81-81-2","EPAPLT0157H06","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"340","Warfarin","DTXSID5023742","81-81-2","EPAPLT0157H06","IUF, NOG, NPC4",0.02743,20,7
+"341","Warfarin","DTXSID5023742","81-81-2","EPAPLT0157H06","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"342","Warfarin","DTXSID5023742","81-81-2","EPAPLT0157H06","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"343","D-Mannitol","DTXSID1023235","69-65-8","EPAPLT0157H07","IUF, Proliferation, NPC1",0.02743,20,7
+"344","D-Mannitol","DTXSID1023235","69-65-8","EPAPLT0157H07","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"345","D-Mannitol","DTXSID1023235","69-65-8","EPAPLT0157H07","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"346","D-Mannitol","DTXSID1023235","69-65-8","EPAPLT0157H07","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"347","D-Mannitol","DTXSID1023235","69-65-8","EPAPLT0157H07","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"348","D-Mannitol","DTXSID1023235","69-65-8","EPAPLT0157H07","IUF, NOG, NPC4",0.02743,20,7
+"349","D-Mannitol","DTXSID1023235","69-65-8","EPAPLT0157H07","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"350","D-Mannitol","DTXSID1023235","69-65-8","EPAPLT0157H07","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"351","Sodium valproate","DTXSID5037072","1069-66-5","EPAPLT0157H10","IUF, Proliferation, NPC1",15.4321,11250,7
+"352","Sodium valproate","DTXSID5037072","1069-66-5","EPAPLT0157H10","IUF, Migration, radial glia, NPC2",0.02743,10000,14
+"353","Sodium valproate","DTXSID5037072","1069-66-5","EPAPLT0157H10","IUF, Migration, neuronal, NPC2",0.02743,10000,14
+"354","Sodium valproate","DTXSID5037072","1069-66-5","EPAPLT0157H10","IUF, Migration, oligodendrocyte, NPC2",0.02743,10000,14
+"355","Sodium valproate","DTXSID5037072","1069-66-5","EPAPLT0157H10","IUF, Neuron Differentiation, NPC3",0.02743,10000,14
+"356","Sodium valproate","DTXSID5037072","1069-66-5","EPAPLT0157H10","IUF, NOG, NPC4",0.02743,10000,14
+"357","Sodium valproate","DTXSID5037072","1069-66-5","EPAPLT0157H10","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,10000,14
+"358","Sodium valproate","DTXSID5037072","1069-66-5","EPAPLT0157H10","IUF, Cytotoxicity Measures, NPC2-5",0.02743,10000,14
+"359","Aspirin","DTXSID5020108","50-78-2","EPAPLT0157H11","IUF, Proliferation, NPC1",0.02743,20,7
+"360","Aspirin","DTXSID5020108","50-78-2","EPAPLT0157H11","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"361","Aspirin","DTXSID5020108","50-78-2","EPAPLT0157H11","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"362","Aspirin","DTXSID5020108","50-78-2","EPAPLT0157H11","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"363","Aspirin","DTXSID5020108","50-78-2","EPAPLT0157H11","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"364","Aspirin","DTXSID5020108","50-78-2","EPAPLT0157H11","IUF, NOG, NPC4",0.02743,20,7
+"365","Aspirin","DTXSID5020108","50-78-2","EPAPLT0157H11","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"366","Aspirin","DTXSID5020108","50-78-2","EPAPLT0157H11","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"367","Haloperidol","DTXSID4034150","52-86-8","EPAPLT0158A02","IUF, Proliferation, NPC1",0.02743,20,7
+"368","Haloperidol","DTXSID4034150","52-86-8","EPAPLT0158A02","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"369","Haloperidol","DTXSID4034150","52-86-8","EPAPLT0158A02","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"370","Haloperidol","DTXSID4034150","52-86-8","EPAPLT0158A02","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"371","Haloperidol","DTXSID4034150","52-86-8","EPAPLT0158A02","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"372","Haloperidol","DTXSID4034150","52-86-8","EPAPLT0158A02","IUF, NOG, NPC4",0.02743,20,7
+"373","Haloperidol","DTXSID4034150","52-86-8","EPAPLT0158A02","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"374","Haloperidol","DTXSID4034150","52-86-8","EPAPLT0158A02","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"375","Etofenprox","DTXSID9032610","80844-07-1","EPAPLT0158A03","IUF, Proliferation, NPC1",0.02743,20,7
+"376","Etofenprox","DTXSID9032610","80844-07-1","EPAPLT0158A03","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"377","Etofenprox","DTXSID9032610","80844-07-1","EPAPLT0158A03","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"378","Etofenprox","DTXSID9032610","80844-07-1","EPAPLT0158A03","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"379","Etofenprox","DTXSID9032610","80844-07-1","EPAPLT0158A03","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"380","Etofenprox","DTXSID9032610","80844-07-1","EPAPLT0158A03","IUF, NOG, NPC4",0.02743,20,7
+"381","Etofenprox","DTXSID9032610","80844-07-1","EPAPLT0158A03","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"382","Etofenprox","DTXSID9032610","80844-07-1","EPAPLT0158A03","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"383","Mancozeb","DTXSID0034695","8018-01-7","EPAPLT0158A04","IUF, Proliferation, NPC1",0.01372,10,7
+"384","Mancozeb","DTXSID0034695","8018-01-7","EPAPLT0158A04","IUF, Migration, radial glia, NPC2",0.01372,10,7
+"385","Mancozeb","DTXSID0034695","8018-01-7","EPAPLT0158A04","IUF, Migration, neuronal, NPC2",0.01372,10,7
+"386","Mancozeb","DTXSID0034695","8018-01-7","EPAPLT0158A04","IUF, Migration, oligodendrocyte, NPC2",0.01372,10,7
+"387","Mancozeb","DTXSID0034695","8018-01-7","EPAPLT0158A04","IUF, Neuron Differentiation, NPC3",0.01372,10,7
+"388","Mancozeb","DTXSID0034695","8018-01-7","EPAPLT0158A04","IUF, NOG, NPC4",0.01372,10,7
+"389","Mancozeb","DTXSID0034695","8018-01-7","EPAPLT0158A04","IUF, Oligodendrocyte Differentiation, NPC5",0.01372,10,7
+"390","Mancozeb","DTXSID0034695","8018-01-7","EPAPLT0158A04","IUF, Cytotoxicity Measures, NPC2-5",0.01372,10,7
+"391","Emamectin benzoate","DTXSID0034566","155569-91-8","EPAPLT0158B01","IUF, Proliferation, NPC1",0.02743,20,7
+"392","Emamectin benzoate","DTXSID0034566","155569-91-8","EPAPLT0158B01","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"393","Emamectin benzoate","DTXSID0034566","155569-91-8","EPAPLT0158B01","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"394","Emamectin benzoate","DTXSID0034566","155569-91-8","EPAPLT0158B01","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"395","Emamectin benzoate","DTXSID0034566","155569-91-8","EPAPLT0158B01","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"396","Emamectin benzoate","DTXSID0034566","155569-91-8","EPAPLT0158B01","IUF, NOG, NPC4",0.02743,20,7
+"397","Emamectin benzoate","DTXSID0034566","155569-91-8","EPAPLT0158B01","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"398","Emamectin benzoate","DTXSID0034566","155569-91-8","EPAPLT0158B01","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"399","Indoxacarb","DTXSID1032690","173584-44-6","EPAPLT0158C02","IUF, Proliferation, NPC1",0.02195,16,7
+"400","Indoxacarb","DTXSID1032690","173584-44-6","EPAPLT0158C02","IUF, Migration, radial glia, NPC2",0.02195,16,7
+"401","Indoxacarb","DTXSID1032690","173584-44-6","EPAPLT0158C02","IUF, Migration, neuronal, NPC2",0.02195,16,7
+"402","Indoxacarb","DTXSID1032690","173584-44-6","EPAPLT0158C02","IUF, Migration, oligodendrocyte, NPC2",0.02195,16,7
+"403","Indoxacarb","DTXSID1032690","173584-44-6","EPAPLT0158C02","IUF, Neuron Differentiation, NPC3",0.02195,16,7
+"404","Indoxacarb","DTXSID1032690","173584-44-6","EPAPLT0158C02","IUF, NOG, NPC4",0.02195,16,7
+"405","Indoxacarb","DTXSID1032690","173584-44-6","EPAPLT0158C02","IUF, Oligodendrocyte Differentiation, NPC5",0.02195,16,7
+"406","Indoxacarb","DTXSID1032690","173584-44-6","EPAPLT0158C02","IUF, Cytotoxicity Measures, NPC2-5",0.02195,16,7
+"407","Azinphos-methyl","DTXSID3020122","86-50-0","EPAPLT0158C04","IUF, Proliferation, NPC1",0.02743,20,7
+"408","Azinphos-methyl","DTXSID3020122","86-50-0","EPAPLT0158C04","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"409","Azinphos-methyl","DTXSID3020122","86-50-0","EPAPLT0158C04","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"410","Azinphos-methyl","DTXSID3020122","86-50-0","EPAPLT0158C04","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"411","Azinphos-methyl","DTXSID3020122","86-50-0","EPAPLT0158C04","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"412","Azinphos-methyl","DTXSID3020122","86-50-0","EPAPLT0158C04","IUF, NOG, NPC4",0.02743,20,7
+"413","Azinphos-methyl","DTXSID3020122","86-50-0","EPAPLT0158C04","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"414","Azinphos-methyl","DTXSID3020122","86-50-0","EPAPLT0158C04","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"415","Amoxicillin","DTXSID3037044","26787-78-0","EPAPLT0158D04","IUF, Proliferation, NPC1",0.02743,20,7
+"416","Amoxicillin","DTXSID3037044","26787-78-0","EPAPLT0158D04","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"417","Amoxicillin","DTXSID3037044","26787-78-0","EPAPLT0158D04","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"418","Amoxicillin","DTXSID3037044","26787-78-0","EPAPLT0158D04","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"419","Amoxicillin","DTXSID3037044","26787-78-0","EPAPLT0158D04","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"420","Amoxicillin","DTXSID3037044","26787-78-0","EPAPLT0158D04","IUF, NOG, NPC4",0.02743,20,7
+"421","Amoxicillin","DTXSID3037044","26787-78-0","EPAPLT0158D04","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"422","Amoxicillin","DTXSID3037044","26787-78-0","EPAPLT0158D04","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"423","Metformin","DTXSID2023270","657-24-9","EPAPLT0158E01","IUF, Proliferation, NPC1",0.02743,20,7
+"424","Metformin","DTXSID2023270","657-24-9","EPAPLT0158E01","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"425","Metformin","DTXSID2023270","657-24-9","EPAPLT0158E01","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"426","Metformin","DTXSID2023270","657-24-9","EPAPLT0158E01","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"427","Metformin","DTXSID2023270","657-24-9","EPAPLT0158E01","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"428","Metformin","DTXSID2023270","657-24-9","EPAPLT0158E01","IUF, NOG, NPC4",0.02743,20,7
+"429","Metformin","DTXSID2023270","657-24-9","EPAPLT0158E01","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"430","Metformin","DTXSID2023270","657-24-9","EPAPLT0158E01","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"431","Flubendiamide","DTXSID4047672","272451-65-7","EPAPLT0158E03","IUF, Proliferation, NPC1",0.02071,15.1,7
+"432","Flubendiamide","DTXSID4047672","272451-65-7","EPAPLT0158E03","IUF, Migration, radial glia, NPC2",0.02071,15.1,7
+"433","Flubendiamide","DTXSID4047672","272451-65-7","EPAPLT0158E03","IUF, Migration, neuronal, NPC2",0.02071,15.1,7
+"434","Flubendiamide","DTXSID4047672","272451-65-7","EPAPLT0158E03","IUF, Migration, oligodendrocyte, NPC2",0.02071,15.1,7
+"435","Flubendiamide","DTXSID4047672","272451-65-7","EPAPLT0158E03","IUF, Neuron Differentiation, NPC3",0.02071,15.1,7
+"436","Flubendiamide","DTXSID4047672","272451-65-7","EPAPLT0158E03","IUF, NOG, NPC4",0.02071,15.1,7
+"437","Flubendiamide","DTXSID4047672","272451-65-7","EPAPLT0158E03","IUF, Oligodendrocyte Differentiation, NPC5",0.02071,15.1,7
+"438","Flubendiamide","DTXSID4047672","272451-65-7","EPAPLT0158E03","IUF, Cytotoxicity Measures, NPC2-5",0.02071,15.1,7
+"439","Captopril","DTXSID1037197","62571-86-2","EPAPLT0158E04","IUF, Proliferation, NPC1",0.02743,20,7
+"440","Captopril","DTXSID1037197","62571-86-2","EPAPLT0158E04","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"441","Captopril","DTXSID1037197","62571-86-2","EPAPLT0158E04","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"442","Captopril","DTXSID1037197","62571-86-2","EPAPLT0158E04","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"443","Captopril","DTXSID1037197","62571-86-2","EPAPLT0158E04","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"444","Captopril","DTXSID1037197","62571-86-2","EPAPLT0158E04","IUF, NOG, NPC4",0.02743,20,7
+"445","Captopril","DTXSID1037197","62571-86-2","EPAPLT0158E04","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"446","Captopril","DTXSID1037197","62571-86-2","EPAPLT0158E04","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"447","Tributyltin chloride","DTXSID3027403","1461-22-9","EPAPLT0158F03","IUF, Proliferation, NPC1",0.00305,2.22222,7
+"448","Tributyltin chloride","DTXSID3027403","1461-22-9","EPAPLT0158F03","IUF, Migration, radial glia, NPC2",0.00305,2.22222,7
+"449","Tributyltin chloride","DTXSID3027403","1461-22-9","EPAPLT0158F03","IUF, Migration, neuronal, NPC2",0.00305,2.22222,7
+"450","Tributyltin chloride","DTXSID3027403","1461-22-9","EPAPLT0158F03","IUF, Migration, oligodendrocyte, NPC2",0.00305,2.22222,7
+"451","Tributyltin chloride","DTXSID3027403","1461-22-9","EPAPLT0158F03","IUF, Neuron Differentiation, NPC3",0.00305,2.22222,7
+"452","Tributyltin chloride","DTXSID3027403","1461-22-9","EPAPLT0158F03","IUF, NOG, NPC4",0.00305,2.22222,7
+"453","Tributyltin chloride","DTXSID3027403","1461-22-9","EPAPLT0158F03","IUF, Oligodendrocyte Differentiation, NPC5",0.00305,2.22222,7
+"454","Tributyltin chloride","DTXSID3027403","1461-22-9","EPAPLT0158F03","IUF, Cytotoxicity Measures, NPC2-5",0.00305,2.22222,7
+"455","Sodium L-glutamate hydrate","DTXSID0047240","6106-04-3","EPAPLT0158G01","IUF, Proliferation, NPC1",0.00686,5,7
+"456","Sodium L-glutamate hydrate","DTXSID0047240","6106-04-3","EPAPLT0158G01","IUF, Migration, radial glia, NPC2",0.00686,5,7
+"457","Sodium L-glutamate hydrate","DTXSID0047240","6106-04-3","EPAPLT0158G01","IUF, Migration, neuronal, NPC2",0.00686,5,7
+"458","Sodium L-glutamate hydrate","DTXSID0047240","6106-04-3","EPAPLT0158G01","IUF, Migration, oligodendrocyte, NPC2",0.00686,5,7
+"459","Sodium L-glutamate hydrate","DTXSID0047240","6106-04-3","EPAPLT0158G01","IUF, Neuron Differentiation, NPC3",0.00686,5,7
+"460","Sodium L-glutamate hydrate","DTXSID0047240","6106-04-3","EPAPLT0158G01","IUF, NOG, NPC4",0.00686,5,7
+"461","Sodium L-glutamate hydrate","DTXSID0047240","6106-04-3","EPAPLT0158G01","IUF, Oligodendrocyte Differentiation, NPC5",0.00686,5,7
+"462","Sodium L-glutamate hydrate","DTXSID0047240","6106-04-3","EPAPLT0158G01","IUF, Cytotoxicity Measures, NPC2-5",0.00686,5,7
+"463","Chlorpromazine hydrochloride","DTXSID7024827","69-09-0","EPAPLT0158G02","IUF, Proliferation, NPC1",0.02743,20,7
+"464","Chlorpromazine hydrochloride","DTXSID7024827","69-09-0","EPAPLT0158G02","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"465","Chlorpromazine hydrochloride","DTXSID7024827","69-09-0","EPAPLT0158G02","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"466","Chlorpromazine hydrochloride","DTXSID7024827","69-09-0","EPAPLT0158G02","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"467","Chlorpromazine hydrochloride","DTXSID7024827","69-09-0","EPAPLT0158G02","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"468","Chlorpromazine hydrochloride","DTXSID7024827","69-09-0","EPAPLT0158G02","IUF, NOG, NPC4",0.02743,20,7
+"469","Chlorpromazine hydrochloride","DTXSID7024827","69-09-0","EPAPLT0158G02","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"470","Chlorpromazine hydrochloride","DTXSID7024827","69-09-0","EPAPLT0158G02","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"471","Topramezone","DTXSID0034722","210631-68-8","EPAPLT0158G03","IUF, Proliferation, NPC1",0.01174,8.56,7
+"472","Topramezone","DTXSID0034722","210631-68-8","EPAPLT0158G03","IUF, Migration, radial glia, NPC2",0.01174,8.56,7
+"473","Topramezone","DTXSID0034722","210631-68-8","EPAPLT0158G03","IUF, Migration, neuronal, NPC2",0.01174,8.56,7
+"474","Topramezone","DTXSID0034722","210631-68-8","EPAPLT0158G03","IUF, Migration, oligodendrocyte, NPC2",0.01174,8.56,7
+"475","Topramezone","DTXSID0034722","210631-68-8","EPAPLT0158G03","IUF, Neuron Differentiation, NPC3",0.01174,8.56,7
+"476","Topramezone","DTXSID0034722","210631-68-8","EPAPLT0158G03","IUF, NOG, NPC4",0.01174,8.56,7
+"477","Topramezone","DTXSID0034722","210631-68-8","EPAPLT0158G03","IUF, Oligodendrocyte Differentiation, NPC5",0.01174,8.56,7
+"478","Topramezone","DTXSID0034722","210631-68-8","EPAPLT0158G03","IUF, Cytotoxicity Measures, NPC2-5",0.01174,8.56,7
+"479","Endosulfan","DTXSID1020560","115-29-7","EPAPLT0158G04","IUF, Proliferation, NPC1",0.02743,20,7
+"480","Endosulfan","DTXSID1020560","115-29-7","EPAPLT0158G04","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"481","Endosulfan","DTXSID1020560","115-29-7","EPAPLT0158G04","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"482","Endosulfan","DTXSID1020560","115-29-7","EPAPLT0158G04","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"483","Endosulfan","DTXSID1020560","115-29-7","EPAPLT0158G04","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"484","Endosulfan","DTXSID1020560","115-29-7","EPAPLT0158G04","IUF, NOG, NPC4",0.02743,20,7
+"485","Endosulfan","DTXSID1020560","115-29-7","EPAPLT0158G04","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"486","Endosulfan","DTXSID1020560","115-29-7","EPAPLT0158G04","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"487","3,3',5,5'-Tetrabromobisphenol A","DTXSID1026081","79-94-7","EPAPLT0158H01","IUF, Proliferation, NPC1",0.02743,20,7
+"488","3,3',5,5'-Tetrabromobisphenol A","DTXSID1026081","79-94-7","EPAPLT0158H01","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"489","3,3',5,5'-Tetrabromobisphenol A","DTXSID1026081","79-94-7","EPAPLT0158H01","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"490","3,3',5,5'-Tetrabromobisphenol A","DTXSID1026081","79-94-7","EPAPLT0158H01","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"491","3,3',5,5'-Tetrabromobisphenol A","DTXSID1026081","79-94-7","EPAPLT0158H01","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"492","3,3',5,5'-Tetrabromobisphenol A","DTXSID1026081","79-94-7","EPAPLT0158H01","IUF, NOG, NPC4",0.02743,20,7
+"493","3,3',5,5'-Tetrabromobisphenol A","DTXSID1026081","79-94-7","EPAPLT0158H01","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"494","3,3',5,5'-Tetrabromobisphenol A","DTXSID1026081","79-94-7","EPAPLT0158H01","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"495","Buspirone","DTXSID2022707","36505-84-7","EPAPLT0158H02","IUF, Proliferation, NPC1",0.02743,20,7
+"496","Buspirone","DTXSID2022707","36505-84-7","EPAPLT0158H02","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"497","Buspirone","DTXSID2022707","36505-84-7","EPAPLT0158H02","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"498","Buspirone","DTXSID2022707","36505-84-7","EPAPLT0158H02","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"499","Buspirone","DTXSID2022707","36505-84-7","EPAPLT0158H02","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"500","Buspirone","DTXSID2022707","36505-84-7","EPAPLT0158H02","IUF, NOG, NPC4",0.02743,20,7
+"501","Buspirone","DTXSID2022707","36505-84-7","EPAPLT0158H02","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"502","Buspirone","DTXSID2022707","36505-84-7","EPAPLT0158H02","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"503","Tebuconazole","DTXSID9032113","107534-96-3","EPAPLT0158H03","IUF, Proliferation, NPC1",0.02743,20,7
+"504","Tebuconazole","DTXSID9032113","107534-96-3","EPAPLT0158H03","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"505","Tebuconazole","DTXSID9032113","107534-96-3","EPAPLT0158H03","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"506","Tebuconazole","DTXSID9032113","107534-96-3","EPAPLT0158H03","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"507","Tebuconazole","DTXSID9032113","107534-96-3","EPAPLT0158H03","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"508","Tebuconazole","DTXSID9032113","107534-96-3","EPAPLT0158H03","IUF, NOG, NPC4",0.02743,20,7
+"509","Tebuconazole","DTXSID9032113","107534-96-3","EPAPLT0158H03","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"510","Tebuconazole","DTXSID9032113","107534-96-3","EPAPLT0158H03","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"511","Acephate","DTXSID8023846","30560-19-1","EPAPLT0167A01","EPA, MEA NFA",0.03,30,7
+"512","Acephate","DTXSID8023846","30560-19-1","EPAPLT0167A01","EPA, NOG, rat",0.001,30,10
+"513","Acephate","DTXSID8023846","30560-19-1","EPAPLT0167A01","EPA, Synaptogenesis, rat",0.003,30,NA
+"514","Acephate","DTXSID8023846","30560-19-1","EPAPLT0167A01","EPA, Apoptosis, hNP1",0.001,30,10
+"515","Acephate","DTXSID8023846","30560-19-1","EPAPLT0167A01","EPA, Proliferation, hNP1",0.001,30,10
+"516","Acephate","DTXSID8023846","30560-19-1","EPAPLT0167A01","EPA, NOG, CDI",0.001,30,NA
+"517","Metformin","DTXSID2023270","657-24-9","EPAPLT0167A02","EPA, MEA NFA",0.03629,36.2907,7
+"518","Metformin","DTXSID2023270","657-24-9","EPAPLT0167A02","EPA, MEA NFA",0.03629,36.2907,7
+"519","Metformin","DTXSID2023270","657-24-9","EPAPLT0167A02","EPA, NOG, rat",0.00121,36.29,10
+"520","Metformin","DTXSID2023270","657-24-9","EPAPLT0167A02","EPA, Synaptogenesis, rat",0.00363,36.29,NA
+"521","Metformin","DTXSID2023270","657-24-9","EPAPLT0167A02","EPA, Apoptosis, hNP1",0.00121,36.2907,10
+"522","Metformin","DTXSID2023270","657-24-9","EPAPLT0167A02","EPA, Proliferation, hNP1",0.001,30,10
+"523","Metformin","DTXSID2023270","657-24-9","EPAPLT0167A02","EPA, NOG, CDI",0.00121,36.29,NA
+"524","Metaflumizone","DTXSID6040373","139968-49-3","EPAPLT0167A03","EPA, MEA NFA",0.03,30,7
+"525","Metaflumizone","DTXSID6040373","139968-49-3","EPAPLT0167A03","EPA, MEA NFA",0.03,29.9991,7
+"526","Metaflumizone","DTXSID6040373","139968-49-3","EPAPLT0167A03","EPA, NOG, rat",0.001,30,10
+"527","Metaflumizone","DTXSID6040373","139968-49-3","EPAPLT0167A03","EPA, Synaptogenesis, rat",0.003,30,NA
+"528","Metaflumizone","DTXSID6040373","139968-49-3","EPAPLT0167A03","EPA, Apoptosis, hNP1",0.001,29.9991,10
+"529","Metaflumizone","DTXSID6040373","139968-49-3","EPAPLT0167A03","EPA, Proliferation, hNP1",0.001,30,10
+"530","Metaflumizone","DTXSID6040373","139968-49-3","EPAPLT0167A03","EPA, NOG, CDI",0.001,30,NA
+"531","Metoprolol","DTXSID2023309","51384-51-1","EPAPLT0167A04","EPA, MEA NFA",0.03,30,7
+"532","Metoprolol","DTXSID2023309","51384-51-1","EPAPLT0167A04","EPA, NOG, rat",0.001,30,10
+"533","Metoprolol","DTXSID2023309","51384-51-1","EPAPLT0167A04","EPA, Synaptogenesis, rat",0.003,30,NA
+"534","Metoprolol","DTXSID2023309","51384-51-1","EPAPLT0167A04","EPA, Apoptosis, hNP1",0.001,30,10
+"535","Metoprolol","DTXSID2023309","51384-51-1","EPAPLT0167A04","EPA, Proliferation, hNP1",0.001,30,10
+"536","Metoprolol","DTXSID2023309","51384-51-1","EPAPLT0167A04","EPA, NOG, CDI",0.001,30,NA
+"537","Acibenzolar-S-methyl","DTXSID1032519","135158-54-2","EPAPLT0167A05","EPA, MEA NFA",0.03,30,7
+"538","Acibenzolar-S-methyl","DTXSID1032519","135158-54-2","EPAPLT0167A05","EPA, NOG, rat",0.001,30.0006,10
+"539","Acibenzolar-S-methyl","DTXSID1032519","135158-54-2","EPAPLT0167A05","EPA, Synaptogenesis, rat",0.003,30,NA
+"540","Acibenzolar-S-methyl","DTXSID1032519","135158-54-2","EPAPLT0167A05","EPA, Apoptosis, hNP1",0.001,30,10
+"541","Acibenzolar-S-methyl","DTXSID1032519","135158-54-2","EPAPLT0167A05","EPA, Proliferation, hNP1",0.001,30,10
+"542","Acibenzolar-S-methyl","DTXSID1032519","135158-54-2","EPAPLT0167A05","EPA, NOG, CDI",0.001,30.0006,NA
+"543","5-Azacytidine","DTXSID9020116","320-67-2","EPAPLT0167A06","EPA, MEA NFA",0.03,30,7
+"544","5-Azacytidine","DTXSID9020116","320-67-2","EPAPLT0167A06","EPA, NOG, rat",0.001,30,10
+"545","5-Azacytidine","DTXSID9020116","320-67-2","EPAPLT0167A06","EPA, Synaptogenesis, rat",0.003,30,NA
+"546","5-Azacytidine","DTXSID9020116","320-67-2","EPAPLT0167A06","EPA, Apoptosis, hNP1",0.001,30,10
+"547","5-Azacytidine","DTXSID9020116","320-67-2","EPAPLT0167A06","EPA, Proliferation, hNP1",0.001,30,10
+"548","5-Azacytidine","DTXSID9020116","320-67-2","EPAPLT0167A06","EPA, NOG, CDI",0.001,30,NA
+"549","Glycerol","DTXSID9020663","56-81-5","EPAPLT0167A07","EPA, NOG, rat",0.001,30,10
+"550","Glycerol","DTXSID9020663","56-81-5","EPAPLT0167A07","EPA, Synaptogenesis, rat",0.003,30,NA
+"551","Glycerol","DTXSID9020663","56-81-5","EPAPLT0167A07","EPA, Apoptosis, hNP1",0.001,30.0141,10
+"552","Glycerol","DTXSID9020663","56-81-5","EPAPLT0167A07","EPA, Proliferation, hNP1",0.001,30,10
+"553","Glycerol","DTXSID9020663","56-81-5","EPAPLT0167A07","EPA, NOG, CDI",0.001,30,NA
+"554","Methamidophos","DTXSID6024177","10265-92-6","EPAPLT0167A08","EPA, MEA NFA",0.03,30,7
+"555","Methamidophos","DTXSID6024177","10265-92-6","EPAPLT0167A08","EPA, NOG, rat",0.001,30,10
+"556","Methamidophos","DTXSID6024177","10265-92-6","EPAPLT0167A08","EPA, Synaptogenesis, rat",0.003,30,NA
+"557","Methamidophos","DTXSID6024177","10265-92-6","EPAPLT0167A08","EPA, Apoptosis, hNP1",0.001,30,10
+"558","Methamidophos","DTXSID6024177","10265-92-6","EPAPLT0167A08","EPA, Proliferation, hNP1",0.001,30,10
+"559","Methamidophos","DTXSID6024177","10265-92-6","EPAPLT0167A08","EPA, NOG, CDI",0.001,30,NA
+"560","Buspirone","DTXSID2022707","36505-84-7","EPAPLT0167A09","EPA, MEA NFA",0.03,30,7
+"561","Buspirone","DTXSID2022707","36505-84-7","EPAPLT0167A09","EPA, NOG, rat",0.001,30,10
+"562","Buspirone","DTXSID2022707","36505-84-7","EPAPLT0167A09","EPA, Synaptogenesis, rat",0.003,30,NA
+"563","Buspirone","DTXSID2022707","36505-84-7","EPAPLT0167A09","EPA, Apoptosis, hNP1",0.001,29.99925,10
+"564","Buspirone","DTXSID2022707","36505-84-7","EPAPLT0167A09","EPA, Proliferation, hNP1",0.001,30,10
+"565","Buspirone","DTXSID2022707","36505-84-7","EPAPLT0167A09","EPA, NOG, CDI",0.001,30,NA
+"566","Mancozeb","DTXSID0034695","8018-01-7","EPAPLT0167A10","EPA, MEA NFA",0.01504,15.0432,7
+"567","Mancozeb","DTXSID0034695","8018-01-7","EPAPLT0167A10","EPA, MEA NFA",0.01504,15.0432,7
+"568","Mancozeb","DTXSID0034695","8018-01-7","EPAPLT0167A10","EPA, NOG, rat",5e-04,15.04,10
+"569","Mancozeb","DTXSID0034695","8018-01-7","EPAPLT0167A10","EPA, Synaptogenesis, rat",0.0015,15.04,NA
+"570","Mancozeb","DTXSID0034695","8018-01-7","EPAPLT0167A10","EPA, Apoptosis, hNP1",5e-04,15.0432,10
+"571","Mancozeb","DTXSID0034695","8018-01-7","EPAPLT0167A10","EPA, Proliferation, hNP1",0.001,30,10
+"572","Mancozeb","DTXSID0034695","8018-01-7","EPAPLT0167A10","EPA, NOG, CDI",5e-04,15.04,NA
+"573","beta-Cyfluthrin","DTXSID8032330","1820573-27-0","EPAPLT0167A11","EPA, MEA NFA",0.03,30,7
+"574","beta-Cyfluthrin","DTXSID8032330","1820573-27-0","EPAPLT0167A11","EPA, NOG, rat",0.001,30,10
+"575","beta-Cyfluthrin","DTXSID8032330","1820573-27-0","EPAPLT0167A11","EPA, Synaptogenesis, rat",0.003,30,NA
+"576","beta-Cyfluthrin","DTXSID8032330","1820573-27-0","EPAPLT0167A11","EPA, Apoptosis, hNP1",0.001,30,10
+"577","beta-Cyfluthrin","DTXSID8032330","1820573-27-0","EPAPLT0167A11","EPA, Proliferation, hNP1",0.001,30,10
+"578","beta-Cyfluthrin","DTXSID8032330","1820573-27-0","EPAPLT0167A11","EPA, NOG, CDI",0.001,30,NA
+"579","Galactosamine hydrochloride","DTXSID4031356","1772-03-8","EPAPLT0167B01","EPA, MEA NFA",0.03,30,7
+"580","Galactosamine hydrochloride","DTXSID4031356","1772-03-8","EPAPLT0167B01","EPA, MEA NFA",0.03,29.99955,7
+"581","Galactosamine hydrochloride","DTXSID4031356","1772-03-8","EPAPLT0167B01","EPA, NOG, rat",0.001,30,10
+"582","Galactosamine hydrochloride","DTXSID4031356","1772-03-8","EPAPLT0167B01","EPA, Synaptogenesis, rat",0.003,30,NA
+"583","Galactosamine hydrochloride","DTXSID4031356","1772-03-8","EPAPLT0167B01","EPA, Apoptosis, hNP1",0.001,30,10
+"584","Galactosamine hydrochloride","DTXSID4031356","1772-03-8","EPAPLT0167B01","EPA, Proliferation, hNP1",0.001,30,10
+"585","Galactosamine hydrochloride","DTXSID4031356","1772-03-8","EPAPLT0167B01","EPA, NOG, CDI",0.001,30,NA
+"586","Tri-o-cresyl phosphate","DTXSID6032192","78-30-8","EPAPLT0167B02","EPA, MEA NFA",0.03,30,7
+"587","Tri-o-cresyl phosphate","DTXSID6032192","78-30-8","EPAPLT0167B02","EPA, NOG, rat",0.001,30,10
+"588","Tri-o-cresyl phosphate","DTXSID6032192","78-30-8","EPAPLT0167B02","EPA, Synaptogenesis, rat",0.003,30,NA
+"589","Tri-o-cresyl phosphate","DTXSID6032192","78-30-8","EPAPLT0167B02","EPA, Apoptosis, hNP1",0.001,30,10
+"590","Tri-o-cresyl phosphate","DTXSID6032192","78-30-8","EPAPLT0167B02","EPA, Proliferation, hNP1",0.001,30,10
+"591","Tri-o-cresyl phosphate","DTXSID6032192","78-30-8","EPAPLT0167B02","EPA, NOG, CDI",0.001,30,NA
+"592","Thiacloprid","DTXSID7034961","111988-49-9","EPAPLT0167B03","EPA, NOG, rat",0.001,30,10
+"593","Thiacloprid","DTXSID7034961","111988-49-9","EPAPLT0167B03","EPA, Synaptogenesis, rat",0.003,30,NA
+"594","Thiacloprid","DTXSID7034961","111988-49-9","EPAPLT0167B03","EPA, Apoptosis, hNP1",0.001,30,10
+"595","Thiacloprid","DTXSID7034961","111988-49-9","EPAPLT0167B03","EPA, Proliferation, hNP1",0.001,30,10
+"596","Thiacloprid","DTXSID7034961","111988-49-9","EPAPLT0167B03","EPA, NOG, CDI",0.001,30,NA
+"597","Cadmium chloride","DTXSID6020226","10108-64-2","EPAPLT0167B04","EPA, MEA NFA",0.03,30,7
+"598","Cadmium chloride","DTXSID6020226","10108-64-2","EPAPLT0167B04","EPA, MEA NFA",0.03,30.00045,7
+"599","Cadmium chloride","DTXSID6020226","10108-64-2","EPAPLT0167B04","EPA, NOG, rat",0.001,30,10
+"600","Cadmium chloride","DTXSID6020226","10108-64-2","EPAPLT0167B04","EPA, Synaptogenesis, rat",0.003,30,NA
+"601","Cadmium chloride","DTXSID6020226","10108-64-2","EPAPLT0167B04","EPA, Apoptosis, hNP1",0.001,29.9994,10
+"602","Cadmium chloride","DTXSID6020226","10108-64-2","EPAPLT0167B04","EPA, Apoptosis, hNP1",0.001,30.00045,10
+"603","Cadmium chloride","DTXSID6020226","10108-64-2","EPAPLT0167B04","EPA, Proliferation, hNP1",0.001,30,10
+"604","Cadmium chloride","DTXSID6020226","10108-64-2","EPAPLT0167B04","EPA, NOG, CDI",0.001,30,NA
+"605","Allethrin","DTXSID8035180","584-79-2","EPAPLT0167B05","EPA, MEA NFA",0.02952,29.52135,7
+"606","Allethrin","DTXSID8035180","584-79-2","EPAPLT0167B05","EPA, NOG, rat",0.00098,29.52135,10
+"607","Allethrin","DTXSID8035180","584-79-2","EPAPLT0167B05","EPA, Synaptogenesis, rat",0.00295,29.52,NA
+"608","Allethrin","DTXSID8035180","584-79-2","EPAPLT0167B05","EPA, Apoptosis, hNP1",0.001,30,10
+"609","Allethrin","DTXSID8035180","584-79-2","EPAPLT0167B05","EPA, Proliferation, hNP1",0.001,30,10
+"610","Allethrin","DTXSID8035180","584-79-2","EPAPLT0167B05","EPA, NOG, CDI",0.00098,29.52135,NA
+"611","Ibuprofen","DTXSID5020732","15687-27-1","EPAPLT0167B06","EPA, MEA NFA",0.03,30,7
+"612","Ibuprofen","DTXSID5020732","15687-27-1","EPAPLT0167B06","EPA, MEA NFA",0.03,30,14
+"613","Ibuprofen","DTXSID5020732","15687-27-1","EPAPLT0167B06","EPA, NOG, rat",0.001,30,10
+"614","Ibuprofen","DTXSID5020732","15687-27-1","EPAPLT0167B06","EPA, Synaptogenesis, rat",0.003,30,NA
+"615","Ibuprofen","DTXSID5020732","15687-27-1","EPAPLT0167B06","EPA, Apoptosis, hNP1",0.00096,28.70715,10
+"616","Ibuprofen","DTXSID5020732","15687-27-1","EPAPLT0167B06","EPA, Proliferation, hNP1",0.001,30,10
+"617","Ibuprofen","DTXSID5020732","15687-27-1","EPAPLT0167B06","EPA, NOG, CDI",0.001,30,NA
+"618","Sodium chlorite","DTXSID8021272","7758-19-2","EPAPLT0167B07","EPA, MEA NFA",0.03,30,7
+"619","Sodium chlorite","DTXSID8021272","7758-19-2","EPAPLT0167B07","EPA, MEA NFA",0.03,29.99955,7
+"620","Sodium chlorite","DTXSID8021272","7758-19-2","EPAPLT0167B07","EPA, NOG, rat",0.001,30,10
+"621","Sodium chlorite","DTXSID8021272","7758-19-2","EPAPLT0167B07","EPA, Synaptogenesis, rat",0.003,30,NA
+"622","Sodium chlorite","DTXSID8021272","7758-19-2","EPAPLT0167B07","EPA, Apoptosis, hNP1",0.001,29.99955,10
+"623","Sodium chlorite","DTXSID8021272","7758-19-2","EPAPLT0167B07","EPA, Proliferation, hNP1",0.001,30,10
+"624","Sodium chlorite","DTXSID8021272","7758-19-2","EPAPLT0167B07","EPA, NOG, CDI",0.001,30,NA
+"625","Fipronil","DTXSID4034609","120068-37-3","EPAPLT0167B08","EPA, NOG, rat",0.001,30,10
+"626","Fipronil","DTXSID4034609","120068-37-3","EPAPLT0167B08","EPA, Synaptogenesis, rat",0.003,30,NA
+"627","Fipronil","DTXSID4034609","120068-37-3","EPAPLT0167B08","EPA, Apoptosis, hNP1",0.001,30,10
+"628","Fipronil","DTXSID4034609","120068-37-3","EPAPLT0167B08","EPA, Proliferation, hNP1",0.001,30,10
+"629","Fipronil","DTXSID4034609","120068-37-3","EPAPLT0167B08","EPA, NOG, CDI",0.001,30,NA
+"630","Etofenprox","DTXSID9032610","80844-07-1","EPAPLT0167B09","EPA, NOG, rat",0.001,30,10
+"631","Etofenprox","DTXSID9032610","80844-07-1","EPAPLT0167B09","EPA, Synaptogenesis, rat",0.003,30,NA
+"632","Etofenprox","DTXSID9032610","80844-07-1","EPAPLT0167B09","EPA, Apoptosis, hNP1",0.001,30.00105,10
+"633","Etofenprox","DTXSID9032610","80844-07-1","EPAPLT0167B09","EPA, Proliferation, hNP1",0.001,30,10
+"634","Etofenprox","DTXSID9032610","80844-07-1","EPAPLT0167B09","EPA, NOG, CDI",0.001,30,NA
+"635","Acetamiprid","DTXSID0034300","135410-20-7","EPAPLT0167B10","EPA, NOG, rat",0.001,29.99955,10
+"636","Acetamiprid","DTXSID0034300","135410-20-7","EPAPLT0167B10","EPA, Synaptogenesis, rat",0.003,30,NA
+"637","Acetamiprid","DTXSID0034300","135410-20-7","EPAPLT0167B10","EPA, Apoptosis, hNP1",0.001,30,10
+"638","Acetamiprid","DTXSID0034300","135410-20-7","EPAPLT0167B10","EPA, Proliferation, hNP1",0.001,30,10
+"639","Acetamiprid","DTXSID0034300","135410-20-7","EPAPLT0167B10","EPA, NOG, CDI",0.001,29.99955,NA
+"640","Butylated hydroxyanisole","DTXSID7020215","25013-16-5","EPAPLT0167B11","EPA, MEA NFA",0.03,30,7
+"641","Butylated hydroxyanisole","DTXSID7020215","25013-16-5","EPAPLT0167B11","EPA, MEA NFA",0.03,29.99955,7
+"642","Butylated hydroxyanisole","DTXSID7020215","25013-16-5","EPAPLT0167B11","EPA, NOG, rat",0.001,30,10
+"643","Butylated hydroxyanisole","DTXSID7020215","25013-16-5","EPAPLT0167B11","EPA, Synaptogenesis, rat",0.003,30,NA
+"644","Butylated hydroxyanisole","DTXSID7020215","25013-16-5","EPAPLT0167B11","EPA, Apoptosis, hNP1",0.001,30,10
+"645","Butylated hydroxyanisole","DTXSID7020215","25013-16-5","EPAPLT0167B11","EPA, Apoptosis, hNP1",0.001,29.99955,10
+"646","Butylated hydroxyanisole","DTXSID7020215","25013-16-5","EPAPLT0167B11","EPA, Proliferation, hNP1",0.001,30,10
+"647","Butylated hydroxyanisole","DTXSID7020215","25013-16-5","EPAPLT0167B11","EPA, NOG, CDI",0.001,30,NA
+"648","Famotidine","DTXSID5023039","76824-35-6","EPAPLT0167C01","EPA, MEA NFA",0.03,30,7
+"649","Famotidine","DTXSID5023039","76824-35-6","EPAPLT0167C01","EPA, NOG, rat",0.001,30,10
+"650","Famotidine","DTXSID5023039","76824-35-6","EPAPLT0167C01","EPA, Synaptogenesis, rat",0.003,30,NA
+"651","Famotidine","DTXSID5023039","76824-35-6","EPAPLT0167C01","EPA, Apoptosis, hNP1",0.001,29.99955,10
+"652","Famotidine","DTXSID5023039","76824-35-6","EPAPLT0167C01","EPA, Proliferation, hNP1",0.001,30,10
+"653","Famotidine","DTXSID5023039","76824-35-6","EPAPLT0167C01","EPA, NOG, CDI",0.001,30,NA
+"654","Ampicillin","DTXSID4022602","69-53-4","EPAPLT0167C02","EPA, MEA NFA",0.03,30,7
+"655","Ampicillin","DTXSID4022602","69-53-4","EPAPLT0167C02","EPA, MEA NFA",0.03,29.99925,7
+"656","Ampicillin","DTXSID4022602","69-53-4","EPAPLT0167C02","EPA, NOG, rat",0.001,29.99925,10
+"657","Ampicillin","DTXSID4022602","69-53-4","EPAPLT0167C02","EPA, Synaptogenesis, rat",0.003,29.99925,NA
+"658","Ampicillin","DTXSID4022602","69-53-4","EPAPLT0167C02","EPA, Apoptosis, hNP1",0.001,30,10
+"659","Ampicillin","DTXSID4022602","69-53-4","EPAPLT0167C02","EPA, Proliferation, hNP1",0.001,30,10
+"660","Ampicillin","DTXSID4022602","69-53-4","EPAPLT0167C02","EPA, NOG, CDI",0.001,29.99925,NA
+"661","Penicillin VK","DTXSID7021102","132-98-9","EPAPLT0167C03","EPA, MEA NFA",0.03,30,7
+"662","Penicillin VK","DTXSID7021102","132-98-9","EPAPLT0167C03","EPA, MEA NFA",0.03,30.00045,14
+"663","Penicillin VK","DTXSID7021102","132-98-9","EPAPLT0167C03","EPA, NOG, rat",0.001,30,10
+"664","Penicillin VK","DTXSID7021102","132-98-9","EPAPLT0167C03","EPA, Synaptogenesis, rat",0.003,30,NA
+"665","Penicillin VK","DTXSID7021102","132-98-9","EPAPLT0167C03","EPA, Apoptosis, hNP1",0.001,30.00045,10
+"666","Penicillin VK","DTXSID7021102","132-98-9","EPAPLT0167C03","EPA, Proliferation, hNP1",0.001,30,10
+"667","Penicillin VK","DTXSID7021102","132-98-9","EPAPLT0167C03","EPA, NOG, CDI",0.001,30,NA
+"668","Disulfoton","DTXSID0022018","298-04-4","EPAPLT0167C04","EPA, MEA NFA",0.03,30,7
+"669","Disulfoton","DTXSID0022018","298-04-4","EPAPLT0167C04","EPA, MEA NFA",0.03,29.99925,7
+"670","Disulfoton","DTXSID0022018","298-04-4","EPAPLT0167C04","EPA, NOG, rat",0.001,30,10
+"671","Disulfoton","DTXSID0022018","298-04-4","EPAPLT0167C04","EPA, Synaptogenesis, rat",0.003,30.00225,NA
+"672","Disulfoton","DTXSID0022018","298-04-4","EPAPLT0167C04","EPA, Apoptosis, hNP1",0.001,30.00225,10
+"673","Disulfoton","DTXSID0022018","298-04-4","EPAPLT0167C04","EPA, Proliferation, hNP1",0.001,30,10
+"674","Disulfoton","DTXSID0022018","298-04-4","EPAPLT0167C04","EPA, NOG, CDI",0.001,30.00225,NA
+"675","Sulfisoxazole","DTXSID6021292","127-69-5","EPAPLT0167C06","EPA, MEA NFA",0.03,30,7
+"676","Sulfisoxazole","DTXSID6021292","127-69-5","EPAPLT0167C06","EPA, NOG, rat",0.001,30,10
+"677","Sulfisoxazole","DTXSID6021292","127-69-5","EPAPLT0167C06","EPA, Synaptogenesis, rat",0.003,30,NA
+"678","Sulfisoxazole","DTXSID6021292","127-69-5","EPAPLT0167C06","EPA, Apoptosis, hNP1",0.001,30,10
+"679","Sulfisoxazole","DTXSID6021292","127-69-5","EPAPLT0167C06","EPA, Proliferation, hNP1",0.001,30,10
+"680","Sulfisoxazole","DTXSID6021292","127-69-5","EPAPLT0167C06","EPA, NOG, CDI",0.001,30,NA
+"681","Chlorpheniramine maleate","DTXSID4020321","113-92-8","EPAPLT0167C07","EPA, MEA NFA",0.03,30,7
+"682","Chlorpheniramine maleate","DTXSID4020321","113-92-8","EPAPLT0167C07","EPA, MEA NFA",0.03,30.0021,7
+"683","Chlorpheniramine maleate","DTXSID4020321","113-92-8","EPAPLT0167C07","EPA, NOG, rat",0.001,30,10
+"684","Chlorpheniramine maleate","DTXSID4020321","113-92-8","EPAPLT0167C07","EPA, Synaptogenesis, rat",0.003,30,NA
+"685","Chlorpheniramine maleate","DTXSID4020321","113-92-8","EPAPLT0167C07","EPA, Apoptosis, hNP1",0.001,30.0006,10
+"686","Chlorpheniramine maleate","DTXSID4020321","113-92-8","EPAPLT0167C07","EPA, Apoptosis, hNP1",0.001,30.0021,10
+"687","Chlorpheniramine maleate","DTXSID4020321","113-92-8","EPAPLT0167C07","EPA, Proliferation, hNP1",0.001,30,10
+"688","Chlorpheniramine maleate","DTXSID4020321","113-92-8","EPAPLT0167C07","EPA, NOG, CDI",0.001,30,NA
+"689","Tris(2-chloroisopropyl)phosphate","DTXSID5026259","13674-84-5","EPAPLT0167C08","EPA, MEA NFA",0.02854,28.542,7
+"690","Tris(2-chloroisopropyl)phosphate","DTXSID5026259","13674-84-5","EPAPLT0167C08","EPA, NOG, rat",0.00095,28.54,10
+"691","Tris(2-chloroisopropyl)phosphate","DTXSID5026259","13674-84-5","EPAPLT0167C08","EPA, Synaptogenesis, rat",0.00285,28.54,NA
+"692","Tris(2-chloroisopropyl)phosphate","DTXSID5026259","13674-84-5","EPAPLT0167C08","EPA, Apoptosis, hNP1",0.00095,28.542,20
+"693","Tris(2-chloroisopropyl)phosphate","DTXSID5026259","13674-84-5","EPAPLT0167C08","EPA, Proliferation, hNP1",0.00095,30,20
+"694","Tris(2-chloroisopropyl)phosphate","DTXSID5026259","13674-84-5","EPAPLT0167C08","EPA, NOG, CDI",0.00095,28.54,NA
+"695","Clothianidin","DTXSID2034465","210880-92-5","EPAPLT0167C09","EPA, MEA NFA",0.03,30,7
+"696","Clothianidin","DTXSID2034465","210880-92-5","EPAPLT0167C09","EPA, MEA NFA",0.03,29.99925,7
+"697","Clothianidin","DTXSID2034465","210880-92-5","EPAPLT0167C09","EPA, NOG, rat",0.001,30,10
+"698","Clothianidin","DTXSID2034465","210880-92-5","EPAPLT0167C09","EPA, Synaptogenesis, rat",0.003,30,NA
+"699","Clothianidin","DTXSID2034465","210880-92-5","EPAPLT0167C09","EPA, Apoptosis, hNP1",0.001,30,10
+"700","Clothianidin","DTXSID2034465","210880-92-5","EPAPLT0167C09","EPA, Apoptosis, hNP1",0.001,29.99925,10
+"701","Clothianidin","DTXSID2034465","210880-92-5","EPAPLT0167C09","EPA, Proliferation, hNP1",0.001,30,10
+"702","Clothianidin","DTXSID2034465","210880-92-5","EPAPLT0167C09","EPA, NOG, CDI",0.001,30,NA
+"703","Azinphos-methyl","DTXSID3020122","86-50-0","EPAPLT0167C10","EPA, MEA NFA",0.03,30,7
+"704","Azinphos-methyl","DTXSID3020122","86-50-0","EPAPLT0167C10","EPA, MEA NFA",0.03,30.0006,7
+"705","Azinphos-methyl","DTXSID3020122","86-50-0","EPAPLT0167C10","EPA, NOG, rat",0.001,30.0006,10
+"706","Azinphos-methyl","DTXSID3020122","86-50-0","EPAPLT0167C10","EPA, Synaptogenesis, rat",0.003,30.0006,NA
+"707","Azinphos-methyl","DTXSID3020122","86-50-0","EPAPLT0167C10","EPA, Apoptosis, hNP1",0.001,30.0006,10
+"708","Azinphos-methyl","DTXSID3020122","86-50-0","EPAPLT0167C10","EPA, Proliferation, hNP1",0.001,30,10
+"709","Azinphos-methyl","DTXSID3020122","86-50-0","EPAPLT0167C10","EPA, NOG, CDI",0.001,30,NA
+"710","4,5-Dihydro-2-mercaptoimidazole","DTXSID5020601","96-45-7","EPAPLT0167C11","EPA, MEA NFA",0.03,30,7
+"711","4,5-Dihydro-2-mercaptoimidazole","DTXSID5020601","96-45-7","EPAPLT0167C11","EPA, NOG, rat",0.001,30,10
+"712","4,5-Dihydro-2-mercaptoimidazole","DTXSID5020601","96-45-7","EPAPLT0167C11","EPA, Synaptogenesis, rat",0.003,30,NA
+"713","4,5-Dihydro-2-mercaptoimidazole","DTXSID5020601","96-45-7","EPAPLT0167C11","EPA, Apoptosis, hNP1",0.001,30,10
+"714","4,5-Dihydro-2-mercaptoimidazole","DTXSID5020601","96-45-7","EPAPLT0167C11","EPA, Proliferation, hNP1",0.001,30,10
+"715","4,5-Dihydro-2-mercaptoimidazole","DTXSID5020601","96-45-7","EPAPLT0167C11","EPA, NOG, CDI",0.001,30,NA
+"716","Carbaryl","DTXSID9020247","63-25-2","EPAPLT0167D01","EPA, MEA NFA",0.03,30,7
+"717","Carbaryl","DTXSID9020247","63-25-2","EPAPLT0167D01","EPA, NOG, rat",0.001,30,10
+"718","Carbaryl","DTXSID9020247","63-25-2","EPAPLT0167D01","EPA, Synaptogenesis, rat",0.003,30,NA
+"719","Carbaryl","DTXSID9020247","63-25-2","EPAPLT0167D01","EPA, Apoptosis, hNP1",0.001,30.00045,10
+"720","Carbaryl","DTXSID9020247","63-25-2","EPAPLT0167D01","EPA, Apoptosis, hNP1",0.001,30,10
+"721","Carbaryl","DTXSID9020247","63-25-2","EPAPLT0167D01","EPA, Proliferation, hNP1",0.001,30,10
+"722","Carbaryl","DTXSID9020247","63-25-2","EPAPLT0167D01","EPA, NOG, CDI",0.001,30,NA
+"723","Warfarin","DTXSID5023742","81-81-2","EPAPLT0167D02","EPA, MEA NFA",0.03,30,7
+"724","Warfarin","DTXSID5023742","81-81-2","EPAPLT0167D02","EPA, NOG, rat",0.001,30,10
+"725","Warfarin","DTXSID5023742","81-81-2","EPAPLT0167D02","EPA, Synaptogenesis, rat",0.003,30,NA
+"726","Warfarin","DTXSID5023742","81-81-2","EPAPLT0167D02","EPA, Apoptosis, hNP1",0.001,30,10
+"727","Warfarin","DTXSID5023742","81-81-2","EPAPLT0167D02","EPA, Proliferation, hNP1",0.001,30,10
+"728","Warfarin","DTXSID5023742","81-81-2","EPAPLT0167D02","EPA, NOG, CDI",0.001,30,NA
+"729","1,1-Dimethylpiperidinium chloride","DTXSID1024170","24307-26-4","EPAPLT0167D03","EPA, MEA NFA",0.03,30,7
+"730","1,1-Dimethylpiperidinium chloride","DTXSID1024170","24307-26-4","EPAPLT0167D03","EPA, MEA NFA",0.03,29.99955,7
+"731","1,1-Dimethylpiperidinium chloride","DTXSID1024170","24307-26-4","EPAPLT0167D03","EPA, NOG, rat",0.001,30,10
+"732","1,1-Dimethylpiperidinium chloride","DTXSID1024170","24307-26-4","EPAPLT0167D03","EPA, Synaptogenesis, rat",0.003,30,NA
+"733","1,1-Dimethylpiperidinium chloride","DTXSID1024170","24307-26-4","EPAPLT0167D03","EPA, Apoptosis, hNP1",0.001,29.99955,10
+"734","1,1-Dimethylpiperidinium chloride","DTXSID1024170","24307-26-4","EPAPLT0167D03","EPA, Proliferation, hNP1",0.001,30,10
+"735","1,1-Dimethylpiperidinium chloride","DTXSID1024170","24307-26-4","EPAPLT0167D03","EPA, NOG, CDI",0.001,30,NA
+"736","Spirodiclofen","DTXSID6034928","148477-71-8","EPAPLT0167D04","EPA, MEA NFA",0.03,30,7
+"737","Spirodiclofen","DTXSID6034928","148477-71-8","EPAPLT0167D04","EPA, MEA NFA",0.03,30,14
+"738","Spirodiclofen","DTXSID6034928","148477-71-8","EPAPLT0167D04","EPA, NOG, rat",0.001,30,10
+"739","Spirodiclofen","DTXSID6034928","148477-71-8","EPAPLT0167D04","EPA, Synaptogenesis, rat",0.003,30,NA
+"740","Spirodiclofen","DTXSID6034928","148477-71-8","EPAPLT0167D04","EPA, Apoptosis, hNP1",0.001,30,10
+"741","Spirodiclofen","DTXSID6034928","148477-71-8","EPAPLT0167D04","EPA, Proliferation, hNP1",0.001,30,10
+"742","Spirodiclofen","DTXSID6034928","148477-71-8","EPAPLT0167D04","EPA, NOG, CDI",0.001,30,NA
+"743","Boscalid","DTXSID6034392","188425-85-6","EPAPLT0167D05","EPA, MEA NFA",0.03155,31.55475,7
+"744","Boscalid","DTXSID6034392","188425-85-6","EPAPLT0167D05","EPA, NOG, rat",0.00105,31.55475,10
+"745","Boscalid","DTXSID6034392","188425-85-6","EPAPLT0167D05","EPA, Synaptogenesis, rat",0.00316,31.55475,NA
+"746","Boscalid","DTXSID6034392","188425-85-6","EPAPLT0167D05","EPA, Apoptosis, hNP1",0.001,31.55475,10
+"747","Boscalid","DTXSID6034392","188425-85-6","EPAPLT0167D05","EPA, Proliferation, hNP1",0.001,30,10
+"748","Boscalid","DTXSID6034392","188425-85-6","EPAPLT0167D05","EPA, NOG, CDI",0.00105,31.55,NA
+"749","Kepone","DTXSID1020770","143-50-0","EPAPLT0167D06","EPA, NOG, rat",0.001,30,10
+"750","Kepone","DTXSID1020770","143-50-0","EPAPLT0167D06","EPA, Synaptogenesis, rat",0.003,30,NA
+"751","Kepone","DTXSID1020770","143-50-0","EPAPLT0167D06","EPA, Apoptosis, hNP1",0.001,30.00075,10
+"752","Kepone","DTXSID1020770","143-50-0","EPAPLT0167D06","EPA, Proliferation, hNP1",0.001,30,10
+"753","Kepone","DTXSID1020770","143-50-0","EPAPLT0167D06","EPA, NOG, CDI",0.001,30,NA
+"754","Cymoxanil","DTXSID6032358","57966-95-7","EPAPLT0167D07","EPA, MEA NFA",0.03,30,7
+"755","Cymoxanil","DTXSID6032358","57966-95-7","EPAPLT0167D07","EPA, NOG, rat",0.001,30,10
+"756","Cymoxanil","DTXSID6032358","57966-95-7","EPAPLT0167D07","EPA, Synaptogenesis, rat",0.003,30.03525,NA
+"757","Cymoxanil","DTXSID6032358","57966-95-7","EPAPLT0167D07","EPA, Apoptosis, hNP1",0.001,29.99925,10
+"758","Cymoxanil","DTXSID6032358","57966-95-7","EPAPLT0167D07","EPA, Apoptosis, hNP1",0.001,30.03525,10
+"759","Cymoxanil","DTXSID6032358","57966-95-7","EPAPLT0167D07","EPA, Proliferation, hNP1",0.001,30,10
+"760","Aspartame","DTXSID0020107","22839-47-0","EPAPLT0167D08","EPA, MEA NFA",0.03,30,7
+"761","Aspartame","DTXSID0020107","22839-47-0","EPAPLT0167D08","EPA, NOG, rat",0.001,29.9994,10
+"762","Aspartame","DTXSID0020107","22839-47-0","EPAPLT0167D08","EPA, Synaptogenesis, rat",0.003,29.9994,NA
+"763","Aspartame","DTXSID0020107","22839-47-0","EPAPLT0167D08","EPA, Apoptosis, hNP1",0.001,29.9994,10
+"764","Aspartame","DTXSID0020107","22839-47-0","EPAPLT0167D08","EPA, Proliferation, hNP1",0.001,30,10
+"765","Aspartame","DTXSID0020107","22839-47-0","EPAPLT0167D08","EPA, NOG, CDI",0.001,30,NA
+"766","Mifepristone","DTXSID5023322","84371-65-3","EPAPLT0167D09","EPA, MEA NFA",0.03,30,7
+"767","Mifepristone","DTXSID5023322","84371-65-3","EPAPLT0167D09","EPA, NOG, rat",0.001,30,10
+"768","Mifepristone","DTXSID5023322","84371-65-3","EPAPLT0167D09","EPA, Synaptogenesis, rat",0.003,30,NA
+"769","Mifepristone","DTXSID5023322","84371-65-3","EPAPLT0167D09","EPA, Apoptosis, hNP1",0.001,30,10
+"770","Mifepristone","DTXSID5023322","84371-65-3","EPAPLT0167D09","EPA, Proliferation, hNP1",0.001,30,10
+"771","Mifepristone","DTXSID5023322","84371-65-3","EPAPLT0167D09","EPA, NOG, CDI",0.001,30,NA
+"772","Topramezone","DTXSID0034722","210631-68-8","EPAPLT0167D10","EPA, MEA NFA",0.01284,12.83748,7
+"773","Topramezone","DTXSID0034722","210631-68-8","EPAPLT0167D10","EPA, NOG, rat",0.00043,12.84,10
+"774","Topramezone","DTXSID0034722","210631-68-8","EPAPLT0167D10","EPA, Synaptogenesis, rat",0.00128,12.84,NA
+"775","Topramezone","DTXSID0034722","210631-68-8","EPAPLT0167D10","EPA, Apoptosis, hNP1",0.00043,12.83748,10
+"776","Topramezone","DTXSID0034722","210631-68-8","EPAPLT0167D10","EPA, Proliferation, hNP1",0.001,30,10
+"777","Topramezone","DTXSID0034722","210631-68-8","EPAPLT0167D10","EPA, NOG, CDI",0.00043,12.84,NA
+"778","Sodium L-glutamate hydrate","DTXSID0047240","6106-04-3","EPAPLT0167D11","EPA, MEA NFA",0.03,30,7
+"779","Sodium L-glutamate hydrate","DTXSID0047240","6106-04-3","EPAPLT0167D11","EPA, NOG, rat",0.001,30,10
+"780","Sodium L-glutamate hydrate","DTXSID0047240","6106-04-3","EPAPLT0167D11","EPA, Synaptogenesis, rat",0.003,30,NA
+"781","Sodium L-glutamate hydrate","DTXSID0047240","6106-04-3","EPAPLT0167D11","EPA, Apoptosis, hNP1",0.001,30,10
+"782","Sodium L-glutamate hydrate","DTXSID0047240","6106-04-3","EPAPLT0167D11","EPA, Proliferation, hNP1",0.001,30,10
+"783","Sodium L-glutamate hydrate","DTXSID0047240","6106-04-3","EPAPLT0167D11","EPA, NOG, CDI",0.001,30,NA
+"784","L-Ascorbic acid","DTXSID5020106","50-81-7","EPAPLT0167E01","EPA, NOG, rat",0.001,30,10
+"785","L-Ascorbic acid","DTXSID5020106","50-81-7","EPAPLT0167E01","EPA, Synaptogenesis, rat",0.003,30,NA
+"786","L-Ascorbic acid","DTXSID5020106","50-81-7","EPAPLT0167E01","EPA, Apoptosis, hNP1",0.001,30,10
+"787","L-Ascorbic acid","DTXSID5020106","50-81-7","EPAPLT0167E01","EPA, Proliferation, hNP1",0.001,30,10
+"788","L-Ascorbic acid","DTXSID5020106","50-81-7","EPAPLT0167E01","EPA, NOG, CDI",0.001,30,NA
+"789","Fenamidone","DTXSID2034590","161326-34-7","EPAPLT0167E02","EPA, MEA NFA",0.03,30,7
+"790","Fenamidone","DTXSID2034590","161326-34-7","EPAPLT0167E02","EPA, MEA NFA",0.03,29.9994,7
+"791","Fenamidone","DTXSID2034590","161326-34-7","EPAPLT0167E02","EPA, NOG, rat",0.001,30,10
+"792","Fenamidone","DTXSID2034590","161326-34-7","EPAPLT0167E02","EPA, Synaptogenesis, rat",0.003,30,NA
+"793","Fenamidone","DTXSID2034590","161326-34-7","EPAPLT0167E02","EPA, Apoptosis, hNP1",0.001,29.9994,10
+"794","Fenamidone","DTXSID2034590","161326-34-7","EPAPLT0167E02","EPA, Proliferation, hNP1",0.001,30,10
+"795","Fenamidone","DTXSID2034590","161326-34-7","EPAPLT0167E02","EPA, NOG, CDI",0.001,30,NA
+"796","Methimazole","DTXSID4020820","60-56-0","EPAPLT0167E03","EPA, NOG, rat",0.001,30,10
+"797","Methimazole","DTXSID4020820","60-56-0","EPAPLT0167E03","EPA, Synaptogenesis, rat",0.003,30,NA
+"798","Methimazole","DTXSID4020820","60-56-0","EPAPLT0167E03","EPA, Apoptosis, hNP1",0.001,29.9997,10
+"799","Methimazole","DTXSID4020820","60-56-0","EPAPLT0167E03","EPA, Proliferation, hNP1",0.001,30,10
+"800","Methimazole","DTXSID4020820","60-56-0","EPAPLT0167E03","EPA, NOG, CDI",0.001,30,NA
+"801","Flufenacet","DTXSID2032552","142459-58-3","EPAPLT0167E04","EPA, MEA NFA",0.03,30,7
+"802","Flufenacet","DTXSID2032552","142459-58-3","EPAPLT0167E04","EPA, MEA NFA",0.03,29.9994,7
+"803","Flufenacet","DTXSID2032552","142459-58-3","EPAPLT0167E04","EPA, NOG, rat",0.001,30,10
+"804","Flufenacet","DTXSID2032552","142459-58-3","EPAPLT0167E04","EPA, Synaptogenesis, rat",0.003,30,NA
+"805","Flufenacet","DTXSID2032552","142459-58-3","EPAPLT0167E04","EPA, Apoptosis, hNP1",0.001,30.0021,10
+"806","Flufenacet","DTXSID2032552","142459-58-3","EPAPLT0167E04","EPA, Proliferation, hNP1",0.001,30,10
+"807","Flufenacet","DTXSID2032552","142459-58-3","EPAPLT0167E04","EPA, NOG, CDI",0.001,30,NA
+"808","Chlorpyrifos-methyl","DTXSID6032352","5598-13-0","EPAPLT0167E05","EPA, MEA NFA",0.03,30,7
+"809","Chlorpyrifos-methyl","DTXSID6032352","5598-13-0","EPAPLT0167E05","EPA, MEA NFA",0.03,30.0009,7
+"810","Chlorpyrifos-methyl","DTXSID6032352","5598-13-0","EPAPLT0167E05","EPA, NOG, rat",0.001,30,10
+"811","Chlorpyrifos-methyl","DTXSID6032352","5598-13-0","EPAPLT0167E05","EPA, Synaptogenesis, rat",0.003,30,NA
+"812","Chlorpyrifos-methyl","DTXSID6032352","5598-13-0","EPAPLT0167E05","EPA, Apoptosis, hNP1",0.001,29.9994,10
+"813","Chlorpyrifos-methyl","DTXSID6032352","5598-13-0","EPAPLT0167E05","EPA, Apoptosis, hNP1",0.001,30.0009,10
+"814","Chlorpyrifos-methyl","DTXSID6032352","5598-13-0","EPAPLT0167E05","EPA, Proliferation, hNP1",0.001,30,10
+"815","Chlorpyrifos-methyl","DTXSID6032352","5598-13-0","EPAPLT0167E05","EPA, NOG, CDI",0.001,30,NA
+"816","Benomyl","DTXSID5023900","17804-35-2","EPAPLT0167E06","EPA, MEA NFA",0.03,30,7
+"817","Benomyl","DTXSID5023900","17804-35-2","EPAPLT0167E06","EPA, NOG, rat",0.001,29.9994,10
+"818","Benomyl","DTXSID5023900","17804-35-2","EPAPLT0167E06","EPA, Synaptogenesis, rat",0.003,29.9994,NA
+"819","Benomyl","DTXSID5023900","17804-35-2","EPAPLT0167E06","EPA, Apoptosis, hNP1",0.001,30,16
+"820","Benomyl","DTXSID5023900","17804-35-2","EPAPLT0167E06","EPA, Proliferation, hNP1",0.001,30,10
+"821","Benomyl","DTXSID5023900","17804-35-2","EPAPLT0167E06","EPA, NOG, CDI",0.001,30,NA
+"822","Selegiline hydrochloride","DTXSID9044584","14611-52-0","EPAPLT0167E07","EPA, MEA NFA",0.03,30,7
+"823","Selegiline hydrochloride","DTXSID9044584","14611-52-0","EPAPLT0167E07","EPA, MEA NFA",0.03,29.9994,7
+"824","Selegiline hydrochloride","DTXSID9044584","14611-52-0","EPAPLT0167E07","EPA, NOG, rat",0.001,30,10
+"825","Selegiline hydrochloride","DTXSID9044584","14611-52-0","EPAPLT0167E07","EPA, Synaptogenesis, rat",0.003,30,NA
+"826","Selegiline hydrochloride","DTXSID9044584","14611-52-0","EPAPLT0167E07","EPA, Apoptosis, hNP1",0.001,29.9994,10
+"827","Selegiline hydrochloride","DTXSID9044584","14611-52-0","EPAPLT0167E07","EPA, Proliferation, hNP1",0.001,30,10
+"828","Selegiline hydrochloride","DTXSID9044584","14611-52-0","EPAPLT0167E07","EPA, NOG, CDI",0.001,30,NA
+"829","Doxylamine succinate","DTXSID7020552","562-10-7","EPAPLT0167E08","EPA, MEA NFA",0.03,30,7
+"830","Doxylamine succinate","DTXSID7020552","562-10-7","EPAPLT0167E08","EPA, MEA NFA",0.03,30.00075,7
+"831","Doxylamine succinate","DTXSID7020552","562-10-7","EPAPLT0167E08","EPA, NOG, rat",0.001,30,10
+"832","Doxylamine succinate","DTXSID7020552","562-10-7","EPAPLT0167E08","EPA, Synaptogenesis, rat",0.003,30.00075,NA
+"833","Doxylamine succinate","DTXSID7020552","562-10-7","EPAPLT0167E08","EPA, Apoptosis, hNP1",0.001,30.00075,10
+"834","Doxylamine succinate","DTXSID7020552","562-10-7","EPAPLT0167E08","EPA, Proliferation, hNP1",0.001,30,10
+"835","Doxylamine succinate","DTXSID7020552","562-10-7","EPAPLT0167E08","EPA, NOG, CDI",0.001,30.00075,NA
+"836","Cytarabine hydrochloride","DTXSID5024891","69-74-9","EPAPLT0167E09","EPA, MEA NFA",0.03,30,7
+"837","Cytarabine hydrochloride","DTXSID5024891","69-74-9","EPAPLT0167E09","EPA, NOG, rat",0.001,30,10
+"838","Cytarabine hydrochloride","DTXSID5024891","69-74-9","EPAPLT0167E09","EPA, Synaptogenesis, rat",0.003,30,NA
+"839","Cytarabine hydrochloride","DTXSID5024891","69-74-9","EPAPLT0167E09","EPA, Apoptosis, hNP1",0.001,30,10
+"840","Cytarabine hydrochloride","DTXSID5024891","69-74-9","EPAPLT0167E09","EPA, Proliferation, hNP1",0.001,30,10
+"841","Cytarabine hydrochloride","DTXSID5024891","69-74-9","EPAPLT0167E09","EPA, NOG, CDI",0.001,30,NA
+"842","Indoxacarb","DTXSID1032690","173584-44-6","EPAPLT0167E10","EPA, MEA NFA",0.03,30,7
+"843","Indoxacarb","DTXSID1032690","173584-44-6","EPAPLT0167E10","EPA, NOG, rat",0.001,30,10
+"844","Indoxacarb","DTXSID1032690","173584-44-6","EPAPLT0167E10","EPA, Synaptogenesis, rat",0.003,30,NA
+"845","Indoxacarb","DTXSID1032690","173584-44-6","EPAPLT0167E10","EPA, Apoptosis, hNP1",0.001,30,10
+"846","Indoxacarb","DTXSID1032690","173584-44-6","EPAPLT0167E10","EPA, Proliferation, hNP1",0.001,30,10
+"847","Indoxacarb","DTXSID1032690","173584-44-6","EPAPLT0167E10","EPA, NOG, CDI",0.001,30,NA
+"848","Erythromycin","DTXSID4022991","114-07-8","EPAPLT0167F01","EPA, NOG, rat",0.00025,7.5,10
+"849","Erythromycin","DTXSID4022991","114-07-8","EPAPLT0167F01","EPA, Synaptogenesis, rat",0.00075,7.5,NA
+"850","Erythromycin","DTXSID4022991","114-07-8","EPAPLT0167F01","EPA, Apoptosis, hNP1",0.00025,7.50018,10
+"851","Erythromycin","DTXSID4022991","114-07-8","EPAPLT0167F01","EPA, Proliferation, hNP1",0.001,30,10
+"852","Erythromycin","DTXSID4022991","114-07-8","EPAPLT0167F01","EPA, NOG, CDI",0.00025,7.5,NA
+"853","alpha-Cypermethrin","DTXSID7041201","67375-30-8","EPAPLT0167F02","EPA, MEA NFA",0.03,30,7
+"854","alpha-Cypermethrin","DTXSID7041201","67375-30-8","EPAPLT0167F02","EPA, NOG, rat",0.001,30,10
+"855","alpha-Cypermethrin","DTXSID7041201","67375-30-8","EPAPLT0167F02","EPA, Synaptogenesis, rat",0.003,30,NA
+"856","alpha-Cypermethrin","DTXSID7041201","67375-30-8","EPAPLT0167F02","EPA, Apoptosis, hNP1",0.001,30,10
+"857","alpha-Cypermethrin","DTXSID7041201","67375-30-8","EPAPLT0167F02","EPA, Proliferation, hNP1",0.001,30,10
+"858","alpha-Cypermethrin","DTXSID7041201","67375-30-8","EPAPLT0167F02","EPA, NOG, CDI",0.001,30,NA
+"859","Thiamethoxam","DTXSID2034962","153719-23-4","EPAPLT0167F03","EPA, NOG, rat",0.001,30,10
+"860","Thiamethoxam","DTXSID2034962","153719-23-4","EPAPLT0167F03","EPA, Synaptogenesis, rat",0.003,30,NA
+"861","Thiamethoxam","DTXSID2034962","153719-23-4","EPAPLT0167F03","EPA, Apoptosis, hNP1",0.001,30.00045,10
+"862","Thiamethoxam","DTXSID2034962","153719-23-4","EPAPLT0167F03","EPA, Proliferation, hNP1",0.001,30,10
+"863","Thiamethoxam","DTXSID2034962","153719-23-4","EPAPLT0167F03","EPA, NOG, CDI",0.001,30,NA
+"864","Tetracycline","DTXSID7023645","60-54-8","EPAPLT0167F04","EPA, NOG, rat",0.001,30,10
+"865","Tetracycline","DTXSID7023645","60-54-8","EPAPLT0167F04","EPA, Synaptogenesis, rat",0.003,30,NA
+"866","Tetracycline","DTXSID7023645","60-54-8","EPAPLT0167F04","EPA, Apoptosis, hNP1",0.001,30.0006,10
+"867","Tetracycline","DTXSID7023645","60-54-8","EPAPLT0167F04","EPA, Proliferation, hNP1",0.001,30,10
+"868","Tetracycline","DTXSID7023645","60-54-8","EPAPLT0167F04","EPA, NOG, CDI",0.001,30,NA
+"869","Tri-allate","DTXSID5024344","2303-17-5","EPAPLT0167F05","EPA, MEA NFA",0.03,30,7
+"870","Tri-allate","DTXSID5024344","2303-17-5","EPAPLT0167F05","EPA, NOG, rat",0.001,30,10
+"871","Tri-allate","DTXSID5024344","2303-17-5","EPAPLT0167F05","EPA, Synaptogenesis, rat",0.003,30,NA
+"872","Tri-allate","DTXSID5024344","2303-17-5","EPAPLT0167F05","EPA, Apoptosis, hNP1",0.001,30,10
+"873","Tri-allate","DTXSID5024344","2303-17-5","EPAPLT0167F05","EPA, Proliferation, hNP1",0.001,30,10
+"874","Tri-allate","DTXSID5024344","2303-17-5","EPAPLT0167F05","EPA, NOG, CDI",0.001,30,NA
+"875","D-Mannitol","DTXSID1023235","69-65-8","EPAPLT0167F06","EPA, NOG, rat",0.001,30,10
+"876","D-Mannitol","DTXSID1023235","69-65-8","EPAPLT0167F06","EPA, Synaptogenesis, rat",0.003,30,NA
+"877","D-Mannitol","DTXSID1023235","69-65-8","EPAPLT0167F06","EPA, Apoptosis, hNP1",0.001,30,10
+"878","D-Mannitol","DTXSID1023235","69-65-8","EPAPLT0167F06","EPA, Proliferation, hNP1",0.001,30,10
+"879","D-Mannitol","DTXSID1023235","69-65-8","EPAPLT0167F06","EPA, NOG, CDI",0.001,30,NA
+"880","Pymetrozine","DTXSID2032637","123312-89-0","EPAPLT0167F07","EPA, MEA NFA",0.03,30,7
+"881","Pymetrozine","DTXSID2032637","123312-89-0","EPAPLT0167F07","EPA, NOG, rat",0.001,30,10
+"882","Pymetrozine","DTXSID2032637","123312-89-0","EPAPLT0167F07","EPA, Synaptogenesis, rat",0.003,30,NA
+"883","Pymetrozine","DTXSID2032637","123312-89-0","EPAPLT0167F07","EPA, Apoptosis, hNP1",0.001,30,10
+"884","Pymetrozine","DTXSID2032637","123312-89-0","EPAPLT0167F07","EPA, Proliferation, hNP1",0.001,30,10
+"885","Pymetrozine","DTXSID2032637","123312-89-0","EPAPLT0167F07","EPA, NOG, CDI",0.001,30,NA
+"886","Triamcinolone","DTXSID1040742","124-94-7","EPAPLT0167F08","EPA, MEA NFA",0.03,30,7
+"887","Triamcinolone","DTXSID1040742","124-94-7","EPAPLT0167F08","EPA, MEA NFA",0.03,30.00045,7
+"888","Triamcinolone","DTXSID1040742","124-94-7","EPAPLT0167F08","EPA, NOG, rat",0.001,30,10
+"889","Triamcinolone","DTXSID1040742","124-94-7","EPAPLT0167F08","EPA, Synaptogenesis, rat",0.003,30,NA
+"890","Triamcinolone","DTXSID1040742","124-94-7","EPAPLT0167F08","EPA, Apoptosis, hNP1",0.001,30.00045,10
+"891","Triamcinolone","DTXSID1040742","124-94-7","EPAPLT0167F08","EPA, Proliferation, hNP1",0.001,30,10
+"892","Triamcinolone","DTXSID1040742","124-94-7","EPAPLT0167F08","EPA, NOG, CDI",0.001,30,NA
+"893","Flubendiamide","DTXSID4047672","272451-65-7","EPAPLT0167F09","EPA, MEA NFA",0.02268,22.68495,7
+"894","Flubendiamide","DTXSID4047672","272451-65-7","EPAPLT0167F09","EPA, NOG, rat",0.00076,22.68,10
+"895","Flubendiamide","DTXSID4047672","272451-65-7","EPAPLT0167F09","EPA, Synaptogenesis, rat",0.00227,22.68,NA
+"896","Flubendiamide","DTXSID4047672","272451-65-7","EPAPLT0167F09","EPA, Apoptosis, hNP1",0.00076,22.68495,10
+"897","Flubendiamide","DTXSID4047672","272451-65-7","EPAPLT0167F09","EPA, Proliferation, hNP1",0.001,30,10
+"898","Flubendiamide","DTXSID4047672","272451-65-7","EPAPLT0167F09","EPA, NOG, CDI",0.00076,22.68,NA
+"899","Cyfluthrin","DTXSID5035957","68359-37-5","EPAPLT0167F10","EPA, MEA NFA",0.03,30,7
+"900","Cyfluthrin","DTXSID5035957","68359-37-5","EPAPLT0167F10","EPA, MEA NFA",0.03,30.0003,7
+"901","Cyfluthrin","DTXSID5035957","68359-37-5","EPAPLT0167F10","EPA, NOG, rat",0.001,30,10
+"902","Cyfluthrin","DTXSID5035957","68359-37-5","EPAPLT0167F10","EPA, Synaptogenesis, rat",0.003,30,NA
+"903","Cyfluthrin","DTXSID5035957","68359-37-5","EPAPLT0167F10","EPA, Apoptosis, hNP1",0.001,31.55475,10
+"904","Cyfluthrin","DTXSID5035957","68359-37-5","EPAPLT0167F10","EPA, Apoptosis, hNP1",0.001,30.0003,10
+"905","Cyfluthrin","DTXSID5035957","68359-37-5","EPAPLT0167F10","EPA, Proliferation, hNP1",0.001,30,10
+"906","Cyfluthrin","DTXSID5035957","68359-37-5","EPAPLT0167F10","EPA, NOG, CDI",0.001,30,NA
+"907","Imidacloprid","DTXSID5032442","138261-41-3","EPAPLT0167G03","EPA, NOG, rat",0.001,30,10
+"908","Imidacloprid","DTXSID5032442","138261-41-3","EPAPLT0167G03","EPA, Synaptogenesis, rat",0.003,30,NA
+"909","Imidacloprid","DTXSID5032442","138261-41-3","EPAPLT0167G03","EPA, Apoptosis, hNP1",0.001,30.00225,10
+"910","Imidacloprid","DTXSID5032442","138261-41-3","EPAPLT0167G03","EPA, Proliferation, hNP1",0.001,30,10
+"911","Imidacloprid","DTXSID5032442","138261-41-3","EPAPLT0167G03","EPA, NOG, CDI",0.001,30,NA
+"912","Aspirin","DTXSID5020108","50-78-2","EPAPLT0167G04","EPA, MEA NFA",0.03,30,7
+"913","Aspirin","DTXSID5020108","50-78-2","EPAPLT0167G04","EPA, MEA NFA",0.03,30.00045,7
+"914","Aspirin","DTXSID5020108","50-78-2","EPAPLT0167G04","EPA, NOG, rat",0.001,30.00045,10
+"915","Aspirin","DTXSID5020108","50-78-2","EPAPLT0167G04","EPA, Synaptogenesis, rat",0.003,30.00045,NA
+"916","Aspirin","DTXSID5020108","50-78-2","EPAPLT0167G04","EPA, Apoptosis, hNP1",0.001,30.00045,10
+"917","Aspirin","DTXSID5020108","50-78-2","EPAPLT0167G04","EPA, Proliferation, hNP1",0.001,30,10
+"918","Aspirin","DTXSID5020108","50-78-2","EPAPLT0167G04","EPA, NOG, CDI",0.001,30,NA
+"919","Cypermethrin","DTXSID1023998","52315-07-8","EPAPLT0167G05","EPA, MEA NFA",0.03,30,7
+"920","Cypermethrin","DTXSID1023998","52315-07-8","EPAPLT0167G05","EPA, MEA NFA",0.03,30.0021,7
+"921","Cypermethrin","DTXSID1023998","52315-07-8","EPAPLT0167G05","EPA, NOG, rat",0.001,30,10
+"922","Cypermethrin","DTXSID1023998","52315-07-8","EPAPLT0167G05","EPA, Synaptogenesis, rat",0.003,30.0021,NA
+"923","Cypermethrin","DTXSID1023998","52315-07-8","EPAPLT0167G05","EPA, Apoptosis, hNP1",0.001,30.0021,10
+"924","Cypermethrin","DTXSID1023998","52315-07-8","EPAPLT0167G05","EPA, Proliferation, hNP1",0.001,30,10
+"925","Cypermethrin","DTXSID1023998","52315-07-8","EPAPLT0167G05","EPA, NOG, CDI",0.001,30.0021,NA
+"926","Dimethoate","DTXSID7020479","60-51-5","EPAPLT0167G06","EPA, MEA NFA",0.03,30.01,8
+"927","Dimethoate","DTXSID7020479","60-51-5","EPAPLT0167G06","EPA, MEA NFA",0.03001,30.0141,7
+"928","Dimethoate","DTXSID7020479","60-51-5","EPAPLT0167G06","EPA, NOG, rat",0.001,30.01,10
+"929","Dimethoate","DTXSID7020479","60-51-5","EPAPLT0167G06","EPA, Synaptogenesis, rat",0.003,30.0141,NA
+"930","Dimethoate","DTXSID7020479","60-51-5","EPAPLT0167G06","EPA, Apoptosis, hNP1",0.001,30.0141,10
+"931","Dimethoate","DTXSID7020479","60-51-5","EPAPLT0167G06","EPA, Proliferation, hNP1",0.001,30,10
+"932","Dimethoate","DTXSID7020479","60-51-5","EPAPLT0167G06","EPA, NOG, CDI",0.001,30.0141,NA
+"933","tau-Fluvalinate","DTXSID7037555","102851-06-9","EPAPLT0167G07","EPA, MEA NFA",0.02908,29.08005,7
+"934","tau-Fluvalinate","DTXSID7037555","102851-06-9","EPAPLT0167G07","EPA, NOG, rat",0.00097,29.08,10
+"935","tau-Fluvalinate","DTXSID7037555","102851-06-9","EPAPLT0167G07","EPA, Synaptogenesis, rat",0.00291,29.08,NA
+"936","tau-Fluvalinate","DTXSID7037555","102851-06-9","EPAPLT0167G07","EPA, Apoptosis, hNP1",0.00097,29.08005,10
+"937","tau-Fluvalinate","DTXSID7037555","102851-06-9","EPAPLT0167G07","EPA, Proliferation, hNP1",0.001,30,10
+"938","tau-Fluvalinate","DTXSID7037555","102851-06-9","EPAPLT0167G07","EPA, NOG, CDI",0.00097,29.08,NA
+"939","Malathion","DTXSID4020791","121-75-5","EPAPLT0167G08","EPA, MEA NFA",0.03,30,7
+"940","Malathion","DTXSID4020791","121-75-5","EPAPLT0167G08","EPA, MEA NFA",0.03,30.00135,7
+"941","Malathion","DTXSID4020791","121-75-5","EPAPLT0167G08","EPA, NOG, rat",0.001,30,10
+"942","Malathion","DTXSID4020791","121-75-5","EPAPLT0167G08","EPA, Synaptogenesis, rat",0.003,30,NA
+"943","Malathion","DTXSID4020791","121-75-5","EPAPLT0167G08","EPA, Apoptosis, hNP1",0.001,30.00135,20
+"944","Malathion","DTXSID4020791","121-75-5","EPAPLT0167G08","EPA, Proliferation, hNP1",0.001,30,10
+"945","Malathion","DTXSID4020791","121-75-5","EPAPLT0167G08","EPA, NOG, CDI",0.001,30,NA
+"946","Tributyltin chloride","DTXSID3027403","1461-22-9","EPAPLT0167G09","EPA, NOG, rat",0.001,30,10
+"947","Tributyltin chloride","DTXSID3027403","1461-22-9","EPAPLT0167G09","EPA, Synaptogenesis, rat",0.003,30,NA
+"948","Tributyltin chloride","DTXSID3027403","1461-22-9","EPAPLT0167G09","EPA, Apoptosis, hNP1",0.001,30.0009,20
+"949","Tributyltin chloride","DTXSID3027403","1461-22-9","EPAPLT0167G09","EPA, Proliferation, hNP1",0.001,30,10
+"950","Tributyltin chloride","DTXSID3027403","1461-22-9","EPAPLT0167G09","EPA, NOG, CDI",0.001,30,NA
+"951","Endosulfan","DTXSID1020560","115-29-7","EPAPLT0167G10","EPA, NOG, rat",0.001,30,10
+"952","Endosulfan","DTXSID1020560","115-29-7","EPAPLT0167G10","EPA, Synaptogenesis, rat",0.003,30,NA
+"953","Endosulfan","DTXSID1020560","115-29-7","EPAPLT0167G10","EPA, Apoptosis, hNP1",0.001,30.0006,10
+"954","Endosulfan","DTXSID1020560","115-29-7","EPAPLT0167G10","EPA, Proliferation, hNP1",0.001,30,10
+"955","Endosulfan","DTXSID1020560","115-29-7","EPAPLT0167G10","EPA, NOG, CDI",0.001,30,NA
+"956","1-Methyl-2-nitro-3-((tetrahydrofuran-3-yl)methyl)guanidine","DTXSID7034549","165252-70-0","EPAPLT0167H01","EPA, MEA NFA",0.02871,28.70715,7
+"957","1-Methyl-2-nitro-3-((tetrahydrofuran-3-yl)methyl)guanidine","DTXSID7034549","165252-70-0","EPAPLT0167H01","EPA, NOG, rat",0.00096,28.71,10
+"958","1-Methyl-2-nitro-3-((tetrahydrofuran-3-yl)methyl)guanidine","DTXSID7034549","165252-70-0","EPAPLT0167H01","EPA, Synaptogenesis, rat",0.00287,28.70715,NA
+"959","1-Methyl-2-nitro-3-((tetrahydrofuran-3-yl)methyl)guanidine","DTXSID7034549","165252-70-0","EPAPLT0167H01","EPA, Apoptosis, hNP1",0.00096,28.70715,10
+"960","1-Methyl-2-nitro-3-((tetrahydrofuran-3-yl)methyl)guanidine","DTXSID7034549","165252-70-0","EPAPLT0167H01","EPA, Proliferation, hNP1",0.001,30,10
+"961","1-Methyl-2-nitro-3-((tetrahydrofuran-3-yl)methyl)guanidine","DTXSID7034549","165252-70-0","EPAPLT0167H01","EPA, NOG, CDI",0.00096,28.70715,NA
+"962","Tris(1,3-dichloro-2-propyl) phosphate","DTXSID9026261","13674-87-8","EPAPLT0167H02","EPA, NOG, rat",0.001,30,10
+"963","Tris(1,3-dichloro-2-propyl) phosphate","DTXSID9026261","13674-87-8","EPAPLT0167H02","EPA, Synaptogenesis, rat",0.003,30,NA
+"964","Tris(1,3-dichloro-2-propyl) phosphate","DTXSID9026261","13674-87-8","EPAPLT0167H02","EPA, Apoptosis, hNP1",0.001,29.9991,10
+"965","Tris(1,3-dichloro-2-propyl) phosphate","DTXSID9026261","13674-87-8","EPAPLT0167H02","EPA, Proliferation, hNP1",0.001,30,10
+"966","Tris(1,3-dichloro-2-propyl) phosphate","DTXSID9026261","13674-87-8","EPAPLT0167H02","EPA, NOG, CDI",0.001,30,NA
+"967","Octamethylcyclotetrasiloxane","DTXSID7027205","556-67-2","EPAPLT0167H03","EPA, MEA NFA",0.03,30,7
+"968","Octamethylcyclotetrasiloxane","DTXSID7027205","556-67-2","EPAPLT0167H03","EPA, MEA NFA",0.03,30.00105,7
+"969","Octamethylcyclotetrasiloxane","DTXSID7027205","556-67-2","EPAPLT0167H03","EPA, NOG, rat",0.001,30,10
+"970","Octamethylcyclotetrasiloxane","DTXSID7027205","556-67-2","EPAPLT0167H03","EPA, Synaptogenesis, rat",0.003,30,NA
+"971","Octamethylcyclotetrasiloxane","DTXSID7027205","556-67-2","EPAPLT0167H03","EPA, Apoptosis, hNP1",0.001,30.00105,10
+"972","Octamethylcyclotetrasiloxane","DTXSID7027205","556-67-2","EPAPLT0167H03","EPA, Proliferation, hNP1",0.001,30,10
+"973","Octamethylcyclotetrasiloxane","DTXSID7027205","556-67-2","EPAPLT0167H03","EPA, NOG, CDI",0.001,30,NA
+"974","Tributyltin methacrylate","DTXSID9035204","2155-70-6","EPAPLT0167H04","EPA, NOG, rat",0.001,30,10
+"975","Tributyltin methacrylate","DTXSID9035204","2155-70-6","EPAPLT0167H04","EPA, Synaptogenesis, rat",0.003,30,NA
+"976","Tributyltin methacrylate","DTXSID9035204","2155-70-6","EPAPLT0167H04","EPA, Apoptosis, hNP1",0.001,30,20
+"977","Tributyltin methacrylate","DTXSID9035204","2155-70-6","EPAPLT0167H04","EPA, Proliferation, hNP1",0.001,30,10
+"978","Tributyltin methacrylate","DTXSID9035204","2155-70-6","EPAPLT0167H04","EPA, NOG, CDI",0.001,30,NA
+"979","S-Bioallethrin","DTXSID2039336","28434-00-6","EPAPLT0167H05","EPA, NOG, rat",0.001,30,10
+"980","S-Bioallethrin","DTXSID2039336","28434-00-6","EPAPLT0167H05","EPA, Synaptogenesis, rat",0.003,30,NA
+"981","S-Bioallethrin","DTXSID2039336","28434-00-6","EPAPLT0167H05","EPA, Apoptosis, hNP1",0.001,29.99955,10
+"982","S-Bioallethrin","DTXSID2039336","28434-00-6","EPAPLT0167H05","EPA, Proliferation, hNP1",0.001,30,10
+"983","S-Bioallethrin","DTXSID2039336","28434-00-6","EPAPLT0167H05","EPA, NOG, CDI",0.001,30,NA
+"984","lambda-Cyhalothrin","DTXSID7032559","91465-08-6","EPAPLT0167H06","EPA, MEA NFA",0.02571,25.70805,7
+"985","lambda-Cyhalothrin","DTXSID7032559","91465-08-6","EPAPLT0167H06","EPA, NOG, rat",0.00086,25.71,10
+"986","lambda-Cyhalothrin","DTXSID7032559","91465-08-6","EPAPLT0167H06","EPA, Synaptogenesis, rat",0.00257,25.71,NA
+"987","lambda-Cyhalothrin","DTXSID7032559","91465-08-6","EPAPLT0167H06","EPA, Apoptosis, hNP1",0.00086,25.70805,10
+"988","lambda-Cyhalothrin","DTXSID7032559","91465-08-6","EPAPLT0167H06","EPA, Proliferation, hNP1",0.001,30,10
+"989","lambda-Cyhalothrin","DTXSID7032559","91465-08-6","EPAPLT0167H06","EPA, NOG, CDI",0.00086,25.71,NA
+"990","Tembotrione","DTXSID5047037","335104-84-2","EPAPLT0167H07","EPA, MEA NFA",0.03,30,7
+"991","Tembotrione","DTXSID5047037","335104-84-2","EPAPLT0167H07","EPA, NOG, rat",0.001,30,10
+"992","Tembotrione","DTXSID5047037","335104-84-2","EPAPLT0167H07","EPA, Synaptogenesis, rat",0.003,30,NA
+"993","Tembotrione","DTXSID5047037","335104-84-2","EPAPLT0167H07","EPA, Apoptosis, hNP1",0.001,30,10
+"994","Tembotrione","DTXSID5047037","335104-84-2","EPAPLT0167H07","EPA, Proliferation, hNP1",0.001,30,10
+"995","Tembotrione","DTXSID5047037","335104-84-2","EPAPLT0167H07","EPA, NOG, CDI",0.001,30,NA
+"996","Methyl parathion","DTXSID1020855","298-00-0","EPAPLT0167H08","EPA, MEA NFA",0.03,30,7
+"997","Methyl parathion","DTXSID1020855","298-00-0","EPAPLT0167H08","EPA, MEA NFA",0.02999,29.9946,7
+"998","Methyl parathion","DTXSID1020855","298-00-0","EPAPLT0167H08","EPA, NOG, rat",0.001,29.99,10
+"999","Methyl parathion","DTXSID1020855","298-00-0","EPAPLT0167H08","EPA, Synaptogenesis, rat",0.003,29.99,NA
+"1000","Methyl parathion","DTXSID1020855","298-00-0","EPAPLT0167H08","EPA, Apoptosis, hNP1",0.001,30,20
+"1001","Methyl parathion","DTXSID1020855","298-00-0","EPAPLT0167H08","EPA, Proliferation, hNP1",0.001,30,10
+"1002","Methyl parathion","DTXSID1020855","298-00-0","EPAPLT0167H08","EPA, NOG, CDI",0.001,29.99,NA
+"1003","Potassium perfluorooctanesulfonate","DTXSID8037706","2795-39-3","EPAPLT0167H09","EPA, MEA NFA",0.03,30,7
+"1004","Potassium perfluorooctanesulfonate","DTXSID8037706","2795-39-3","EPAPLT0167H09","EPA, NOG, rat",0.001,30,10
+"1005","Potassium perfluorooctanesulfonate","DTXSID8037706","2795-39-3","EPAPLT0167H09","EPA, Synaptogenesis, rat",0.003,30,NA
+"1006","Potassium perfluorooctanesulfonate","DTXSID8037706","2795-39-3","EPAPLT0167H09","EPA, Apoptosis, hNP1",0.001,30,10
+"1007","Potassium perfluorooctanesulfonate","DTXSID8037706","2795-39-3","EPAPLT0167H09","EPA, Proliferation, hNP1",0.001,30,10
+"1008","Potassium perfluorooctanesulfonate","DTXSID8037706","2795-39-3","EPAPLT0167H09","EPA, NOG, CDI",0.001,30,NA
+"1009","Emamectin benzoate","DTXSID0034566","155569-91-8","EPAPLT0167H10","EPA, NOG, rat",0.001,30,10
+"1010","Emamectin benzoate","DTXSID0034566","155569-91-8","EPAPLT0167H10","EPA, Synaptogenesis, rat",0.003,30,NA
+"1011","Emamectin benzoate","DTXSID0034566","155569-91-8","EPAPLT0167H10","EPA, Apoptosis, hNP1",0.001,30,10
+"1012","Emamectin benzoate","DTXSID0034566","155569-91-8","EPAPLT0167H10","EPA, Proliferation, hNP1",0.001,30,10
+"1013","Triphenyl phosphates isopropylated","DTXSID4028880","68937-41-7","EPAPLT0169A03","EPA, NOG, rat",0.001,30,10
+"1014","Triphenyl phosphates isopropylated","DTXSID4028880","68937-41-7","EPAPLT0169A03","EPA, Synaptogenesis, rat",0.003,30,NA
+"1015","D-Glucitol","DTXSID5023588","50-70-4","EPAPLT0169A05","EPA, MEA NFA",0.0289,28.9,7
+"1016","tert-Butylphenyl diphenyl phosphate","DTXSID6024701","56803-37-3","EPAPLT0169B03","EPA, MEA NFA",0.03,30,7
+"1017","tert-Butylphenyl diphenyl phosphate","DTXSID6024701","56803-37-3","EPAPLT0169B03","EPA, MEA NFA",0.03,30.00135,7
+"1018","tert-Butylphenyl diphenyl phosphate","DTXSID6024701","56803-37-3","EPAPLT0169B03","EPA, NOG, rat",0.001,30,10
+"1019","tert-Butylphenyl diphenyl phosphate","DTXSID6024701","56803-37-3","EPAPLT0169B03","EPA, Synaptogenesis, rat",0.003,30,NA
+"1020","Tris(methylphenyl) phosphate","DTXSID4021391","1330-78-5","EPAPLT0169C01","EPA, NOG, rat",0.001,30,10
+"1021","Tris(methylphenyl) phosphate","DTXSID4021391","1330-78-5","EPAPLT0169C01","EPA, Synaptogenesis, rat",0.003,30,NA
+"1022","2-Ethylhexyl diphenyl phosphate","DTXSID1025300","1241-94-7","EPAPLT0169D05","EPA, NOG, rat",0.001,29.99895,10
+"1023","2-Ethylhexyl diphenyl phosphate","DTXSID1025300","1241-94-7","EPAPLT0169D05","EPA, Synaptogenesis, rat",0.003,30,NA
+"1024","Dexamethasone","DTXSID3020384","50-02-2","EPAPLT0169F08","EPA, MEA NFA",0.03,30,7
+"1025","Captopril","DTXSID1037197","62571-86-2","EPAPLT0169G09","EPA, MEA NFA",0.03,30,7
+"1026","Trichlorfon","DTXSID0021389","52-68-6","EPAPLT0170D03","EPA, MEA NFA",0.03,30,7
+"1027","Diazinon","DTXSID9020407","333-41-5","EPAPLT0170D06","EPA, MEA NFA",0.03,30,7
+"1028","1-Methyl-4-phenylpyridinium iodide","DTXSID40880040","36913-39-0","EX000279","EPA, MEA NFA",0.0094,9.4,7
+"1029","2-Ethylhexyl diphenyl phosphate","DTXSID1025300","1241-94-7","EX000280","EPA, MEA NFA",0.0303,20.2,7
+"1030","2,2',4,4',5-Pentabromodiphenyl ether","DTXSID9030048","60348-60-9","EX000283","EPA, MEA NFA",0.03,20,7
+"1031","2,2',4,4',5,5'-Hexabromodiphenyl ether","DTXSID4030047","68631-49-2","EX000284","EPA, MEA NFA",0.02,10,7
+"1032","2,2',4,4'-Tetrabromodiphenyl ether","DTXSID3030056","5436-43-1","EX000285","EPA, MEA NFA",0.03,20,7
+"1033","Aspirin","DTXSID5020108","50-78-2","EX000297","EPA, MEA NFA",0.0298,19.9,7
+"1034","D-Glucitol","DTXSID5023588","50-70-4","EX000322","EPA, MEA NFA",0.0303,20.2,7
+"1035","Hexachlorophene","DTXSID6020690","70-30-4","EX000335","EPA, MEA NFA",0.01,20,8
+"1036","Isodecyl diphenyl phosphate","DTXSID3025465","29761-21-5","EX000337","EPA, MEA NFA",0.0302,20.1,7
+"1037","L-Ascorbic acid","DTXSID5020106","50-81-7","EX000338","EPA, MEA NFA",0.03,20,7
+"1038","Triphenyl phosphates isopropylated","DTXSID4028880","68937-41-7","EX000350","EPA, MEA NFA",0.0302,20.1,7
+"1039","Rotenone","DTXSID6021248","83-79-4","EX000352","EPA, MEA NFA",3e-05,20.2,13
+"1040","tert-Butylphenyl diphenyl phosphate","DTXSID6024701","56803-37-3","EX000355","EPA, MEA NFA",0.0302,20.1,7
+"1041","Tris(methylphenyl) phosphate","DTXSID4021391","1330-78-5","EX000359","EPA, MEA NFA",0.03,20,7
+"1042","Triphenyl phosphate","DTXSID1021952","115-86-6","EX000360","EPA, MEA NFA",0.0298,29.8,7
+"1043","Tris(2-chloroethyl) phosphate","DTXSID5021411","115-96-8","EX000361","EPA, MEA NFA",0.0302,30.2,7
+"1044","Tris(2-chloroisopropyl)phosphate","DTXSID5026259","13674-84-5","EX000364","EPA, MEA NFA",0.03,20,7
+"1045","Glufosinate-ammonium","DTXSID1024120","77182-82-2","EX000371","EPA, MEA NFA",0.03,30,7
+"1046","Chlorpyrifos oxon","DTXSID1038666","5598-15-2","EX000378","EPA, MEA NFA",0.03,30,7
+"1047","Chlorpyrifos oxon","DTXSID1038666","5598-15-2","EX000378","EPA, NOG, rat",0.001,100,9
+"1048","Chlorpyrifos oxon","DTXSID1038666","5598-15-2","EX000378","EPA, Synaptogenesis, rat",0.01,100,NA
+"1049","Chlorpyrifos oxon","DTXSID1038666","5598-15-2","EX000378","EPA, NOG, hN2",0.001,100,11
+"1050","Chlorpyrifos oxon","DTXSID1038666","5598-15-2","EX000378","EPA, Apoptosis, hNP1",0.001,100,11
+"1051","Chlorpyrifos oxon","DTXSID1038666","5598-15-2","EX000378","EPA, Proliferation, hNP1",0.001,100,11
+"1052","5,5-Diphenylhydantoin","DTXSID8020541","57-41-0","EX000381","EPA, MEA NFA",0.03,30,7
+"1053","5,5-Diphenylhydantoin","DTXSID8020541","57-41-0","EX000381","EPA, NOG, rat",0.001,100,9
+"1054","5,5-Diphenylhydantoin","DTXSID8020541","57-41-0","EX000381","EPA, Synaptogenesis, rat",0.01,100,NA
+"1055","5,5-Diphenylhydantoin","DTXSID8020541","57-41-0","EX000381","EPA, NOG, hN2",0.001,100,11
+"1056","5,5-Diphenylhydantoin","DTXSID8020541","57-41-0","EX000381","EPA, Apoptosis, hNP1",0.001,100,11
+"1057","5,5-Diphenylhydantoin","DTXSID8020541","57-41-0","EX000381","EPA, Proliferation, hNP1",0.001,100,11
+"1058","Methylmercuric(II) chloride","DTXSID5020813","115-09-3","EX000383","EPA, MEA NFA",0.01,10,7
+"1059","Methylmercuric(II) chloride","DTXSID5020813","115-09-3","EX000383","EPA, NOG, rat",0.001,10,7
+"1060","Methylmercuric(II) chloride","DTXSID5020813","115-09-3","EX000383","EPA, Synaptogenesis, rat",0.01,10,NA
+"1061","Methylmercuric(II) chloride","DTXSID5020813","115-09-3","EX000383","EPA, NOG, hN2",0.001,100,11
+"1062","Methylmercuric(II) chloride","DTXSID5020813","115-09-3","EX000383","EPA, Apoptosis, hNP1",0.001,10,9
+"1063","Methylmercuric(II) chloride","DTXSID5020813","115-09-3","EX000383","EPA, Proliferation, hNP1",0.001,10,9
+"1064","Chlorpyrifos","DTXSID4020458","2921-88-2","EX000384","EPA, MEA NFA",0.03,30,7
+"1065","Chlorpyrifos","DTXSID4020458","2921-88-2","EX000384","EPA, NOG, rat",0.001,100,9
+"1066","Chlorpyrifos","DTXSID4020458","2921-88-2","EX000384","EPA, Synaptogenesis, rat",0.01,100,NA
+"1067","Chlorpyrifos","DTXSID4020458","2921-88-2","EX000384","EPA, NOG, hN2",0.001,100,11
+"1068","Chlorpyrifos","DTXSID4020458","2921-88-2","EX000384","EPA, Apoptosis, hNP1",0.001,100,11
+"1069","Chlorpyrifos","DTXSID4020458","2921-88-2","EX000384","EPA, Proliferation, hNP1",0.001,100,11
+"1070","Lead(II) acetate trihydrate","DTXSID3031521","6080-56-4","EX000385","EPA, MEA NFA",0.03,30,7
+"1071","Lead(II) acetate trihydrate","DTXSID3031521","6080-56-4","EX000385","EPA, NOG, rat",0.001,30,8
+"1072","Lead(II) acetate trihydrate","DTXSID3031521","6080-56-4","EX000385","EPA, Synaptogenesis, rat",0.01,30,NA
+"1073","Lead(II) acetate trihydrate","DTXSID3031521","6080-56-4","EX000385","EPA, NOG, hN2",0.001,100,11
+"1074","Lead(II) acetate trihydrate","DTXSID3031521","6080-56-4","EX000385","EPA, Apoptosis, hNP1",0.001,30,10
+"1075","Lead(II) acetate trihydrate","DTXSID3031521","6080-56-4","EX000385","EPA, Proliferation, hNP1",0.001,30,10
+"1076","Retinoic acid","DTXSID7021239","302-79-4","EX000386","EPA, MEA NFA",0.03,30,7
+"1077","Retinoic acid","DTXSID7021239","302-79-4","EX000386","EPA, NOG, rat",0.001,30,8
+"1078","Retinoic acid","DTXSID7021239","302-79-4","EX000386","EPA, Synaptogenesis, rat",0.01,30,NA
+"1079","Retinoic acid","DTXSID7021239","302-79-4","EX000386","EPA, NOG, hN2",0.001,100,11
+"1080","Retinoic acid","DTXSID7021239","302-79-4","EX000386","EPA, Apoptosis, hNP1",0.001,30,10
+"1081","Retinoic acid","DTXSID7021239","302-79-4","EX000386","EPA, Proliferation, hNP1",0.001,30,10
+"1082","Tebuconazole","DTXSID9032113","107534-96-3","EX000389","EPA, MEA NFA",0.03,30,7
+"1083","Tebuconazole","DTXSID9032113","107534-96-3","EX000389","EPA, NOG, rat",0.001,100,11
+"1084","Tebuconazole","DTXSID9032113","107534-96-3","EX000389","EPA, Synaptogenesis, rat",0.01,100,NA
+"1085","Tebuconazole","DTXSID9032113","107534-96-3","EX000389","EPA, NOG, hN2",0.001,100,11
+"1086","Tebuconazole","DTXSID9032113","107534-96-3","EX000389","EPA, Apoptosis, hNP1",0.001,100,11
+"1087","Tebuconazole","DTXSID9032113","107534-96-3","EX000389","EPA, Proliferation, hNP1",0.001,100,11
+"1088","Hexachlorophene","DTXSID6020690","70-30-4","EX000392","EPA, MEA NFA",0.03,30,7
+"1089","Hexachlorophene","DTXSID6020690","70-30-4","EX000392","EPA, NOG, rat",0.001,100,11
+"1090","Hexachlorophene","DTXSID6020690","70-30-4","EX000392","EPA, Synaptogenesis, rat",0.01,100,NA
+"1091","Hexachlorophene","DTXSID6020690","70-30-4","EX000392","EPA, NOG, hN2",0.001,100,11
+"1092","Hexachlorophene","DTXSID6020690","70-30-4","EX000392","EPA, Apoptosis, hNP1",0.001,100,11
+"1093","Hexachlorophene","DTXSID6020690","70-30-4","EX000392","EPA, Proliferation, hNP1",0.001,100,11
+"1094","Terbutaline hemisulfate","DTXSID3045437","23031-32-5","EX000393","EPA, MEA NFA",0.03,30,7
+"1095","Terbutaline hemisulfate","DTXSID3045437","23031-32-5","EX000393","EPA, NOG, rat",0.001,100,9
+"1096","Terbutaline hemisulfate","DTXSID3045437","23031-32-5","EX000393","EPA, Synaptogenesis, rat",0.01,100,NA
+"1097","Terbutaline hemisulfate","DTXSID3045437","23031-32-5","EX000393","EPA, NOG, hN2",0.001,100,11
+"1098","Terbutaline hemisulfate","DTXSID3045437","23031-32-5","EX000393","EPA, Apoptosis, hNP1",0.001,100,11
+"1099","Terbutaline hemisulfate","DTXSID3045437","23031-32-5","EX000393","EPA, Proliferation, hNP1",0.001,100,11
+"1100","Dexamethasone","DTXSID3020384","50-02-2","EX000395","EPA, MEA NFA",0.03,30,7
+"1101","Dexamethasone","DTXSID3020384","50-02-2","EX000395","EPA, NOG, rat",0.001,100,9
+"1102","Dexamethasone","DTXSID3020384","50-02-2","EX000395","EPA, Synaptogenesis, rat",0.01,100,NA
+"1103","Dexamethasone","DTXSID3020384","50-02-2","EX000395","EPA, NOG, hN2",0.001,100,11
+"1104","Dexamethasone","DTXSID3020384","50-02-2","EX000395","EPA, Apoptosis, hNP1",0.001,100,11
+"1105","Dexamethasone","DTXSID3020384","50-02-2","EX000395","EPA, Proliferation, hNP1",0.001,100,11
+"1106","Caffeine","DTXSID0020232","58-08-2","EX000396","EPA, MEA NFA",0.03,30,7
+"1107","Caffeine","DTXSID0020232","58-08-2","EX000396","EPA, NOG, rat",0.001,100,11
+"1108","Caffeine","DTXSID0020232","58-08-2","EX000396","EPA, Synaptogenesis, rat",0.01,100,NA
+"1109","Caffeine","DTXSID0020232","58-08-2","EX000396","EPA, NOG, hN2",0.001,100,11
+"1110","Caffeine","DTXSID0020232","58-08-2","EX000396","EPA, Apoptosis, hNP1",0.001,100,11
+"1111","Caffeine","DTXSID0020232","58-08-2","EX000396","EPA, Proliferation, hNP1",0.001,100,11
+"1112","Amoxicillin","DTXSID3037044","26787-78-0","EX000399","EPA, MEA NFA",0.03,30,7
+"1113","Amoxicillin","DTXSID3037044","26787-78-0","EX000399","EPA, NOG, rat",0.001,100,9
+"1114","Amoxicillin","DTXSID3037044","26787-78-0","EX000399","EPA, Synaptogenesis, rat",0.01,100,NA
+"1115","Amoxicillin","DTXSID3037044","26787-78-0","EX000399","EPA, NOG, hN2",0.001,100,11
+"1116","Amoxicillin","DTXSID3037044","26787-78-0","EX000399","EPA, Apoptosis, hNP1",0.001,100,11
+"1117","Amoxicillin","DTXSID3037044","26787-78-0","EX000399","EPA, Proliferation, hNP1",0.001,100,11
+"1118","D-Glucitol","DTXSID5023588","50-70-4","EX000400","EPA, MEA NFA",0.03,30,7
+"1119","D-Glucitol","DTXSID5023588","50-70-4","EX000400","EPA, NOG, rat",0.001,100,9
+"1120","D-Glucitol","DTXSID5023588","50-70-4","EX000400","EPA, Synaptogenesis, rat",0.01,100,NA
+"1121","D-Glucitol","DTXSID5023588","50-70-4","EX000400","EPA, NOG, hN2",0.001,100,11
+"1122","D-Glucitol","DTXSID5023588","50-70-4","EX000400","EPA, Apoptosis, hNP1",0.001,100,11
+"1123","D-Glucitol","DTXSID5023588","50-70-4","EX000400","EPA, Proliferation, hNP1",0.001,100,11
+"1124","Acetaminophen","DTXSID2020006","103-90-2","EX000404","EPA, NOG, rat",0.001,100,9
+"1125","Acetaminophen","DTXSID2020006","103-90-2","EX000404","EPA, Synaptogenesis, rat",0.01,100,NA
+"1126","Acetaminophen","DTXSID2020006","103-90-2","EX000404","EPA, NOG, hN2",0.001,100,11
+"1127","Acetaminophen","DTXSID2020006","103-90-2","EX000404","EPA, Apoptosis, hNP1",0.001,100,11
+"1128","Acetaminophen","DTXSID2020006","103-90-2","EX000404","EPA, Proliferation, hNP1",0.001,100,11
+"1129","Haloperidol","DTXSID4034150","52-86-8","EX000410","EPA, MEA NFA",0.03,30,7
+"1130","Haloperidol","DTXSID4034150","52-86-8","EX000410","EPA, NOG, rat",0.001,100,9
+"1131","Haloperidol","DTXSID4034150","52-86-8","EX000410","EPA, Synaptogenesis, rat",0.01,100,NA
+"1132","Haloperidol","DTXSID4034150","52-86-8","EX000410","EPA, NOG, hN2",0.001,100,11
+"1133","Haloperidol","DTXSID4034150","52-86-8","EX000410","EPA, Apoptosis, hNP1",0.001,100,11
+"1134","Haloperidol","DTXSID4034150","52-86-8","EX000410","EPA, Proliferation, hNP1",0.001,100,11
+"1135","Cytarabine","DTXSID3022877","147-94-4","EX000413","EPA, MEA NFA",0.03,30,7
+"1136","Cytarabine","DTXSID3022877","147-94-4","EX000413","EPA, NOG, rat",0.001,100,9
+"1137","Cytarabine","DTXSID3022877","147-94-4","EX000413","EPA, Synaptogenesis, rat",0.01,100,NA
+"1138","Cytarabine","DTXSID3022877","147-94-4","EX000413","EPA, NOG, hN2",0.001,100,11
+"1139","Cytarabine","DTXSID3022877","147-94-4","EX000413","EPA, Apoptosis, hNP1",0.001,100,11
+"1140","Cytarabine","DTXSID3022877","147-94-4","EX000413","EPA, Proliferation, hNP1",0.001,100,11
+"1141","(-)-Nicotine","DTXSID1020930","54-11-5","EX000416","EPA, MEA NFA",0.03,30,7
+"1142","(-)-Nicotine","DTXSID1020930","54-11-5","EX000416","EPA, NOG, rat",0.001,100,9
+"1143","(-)-Nicotine","DTXSID1020930","54-11-5","EX000416","EPA, Synaptogenesis, rat",0.01,100,NA
+"1144","(-)-Nicotine","DTXSID1020930","54-11-5","EX000416","EPA, NOG, hN2",0.001,100,11
+"1145","(-)-Nicotine","DTXSID1020930","54-11-5","EX000416","EPA, Apoptosis, hNP1",0.001,100,11
+"1146","(-)-Nicotine","DTXSID1020930","54-11-5","EX000416","EPA, Proliferation, hNP1",0.001,100,11
+"1147","Maneb","DTXSID9020794","12427-38-2","EX000418","EPA, MEA NFA",0.01,10,7
+"1148","Maneb","DTXSID9020794","12427-38-2","EX000418","EPA, NOG, rat",0.001,10,7
+"1149","Maneb","DTXSID9020794","12427-38-2","EX000418","EPA, Synaptogenesis, rat",0.01,10,NA
+"1150","Maneb","DTXSID9020794","12427-38-2","EX000418","EPA, NOG, hN2",0.001,100,11
+"1151","Maneb","DTXSID9020794","12427-38-2","EX000418","EPA, Apoptosis, hNP1",0.001,10,9
+"1152","Maneb","DTXSID9020794","12427-38-2","EX000418","EPA, Proliferation, hNP1",0.001,10,9
+"1153","Bisphenol A","DTXSID7020182","80-05-7","EX000420","EPA, MEA NFA",0.03,30,7
+"1154","Bisphenol A","DTXSID7020182","80-05-7","EX000420","EPA, NOG, rat",0.001,100,9
+"1155","Bisphenol A","DTXSID7020182","80-05-7","EX000420","EPA, Synaptogenesis, rat",0.01,100,NA
+"1156","Bisphenol A","DTXSID7020182","80-05-7","EX000420","EPA, NOG, hN2",0.001,100,11
+"1157","Bisphenol A","DTXSID7020182","80-05-7","EX000420","EPA, Apoptosis, hNP1",0.001,100,11
+"1158","Bisphenol A","DTXSID7020182","80-05-7","EX000420","EPA, Proliferation, hNP1",0.001,100,11
+"1159","Deltamethrin","DTXSID8020381","52918-63-5","EX000423","EPA, MEA NFA",0.03,30,7
+"1160","Deltamethrin","DTXSID8020381","52918-63-5","EX000423","EPA, NOG, rat",0.001,30,8
+"1161","Deltamethrin","DTXSID8020381","52918-63-5","EX000423","EPA, Synaptogenesis, rat",0.01,30,NA
+"1162","Deltamethrin","DTXSID8020381","52918-63-5","EX000423","EPA, NOG, hN2",0.001,30,10
+"1163","Deltamethrin","DTXSID8020381","52918-63-5","EX000423","EPA, Apoptosis, hNP1",0.001,30,10
+"1164","Deltamethrin","DTXSID8020381","52918-63-5","EX000423","EPA, Proliferation, hNP1",0.001,30,10
+"1165","6-aminopyridine-3-carboxamide","DTXSID5051446","329-89-5","EX000424","EPA, MEA NFA",0.03,30,7
+"1166","6-aminopyridine-3-carboxamide","DTXSID5051446","329-89-5","EX000424","EPA, NOG, rat",0.001,100,11
+"1167","6-aminopyridine-3-carboxamide","DTXSID5051446","329-89-5","EX000424","EPA, Synaptogenesis, rat",0.01,100,NA
+"1168","6-aminopyridine-3-carboxamide","DTXSID5051446","329-89-5","EX000424","EPA, NOG, hN2",0.001,100,11
+"1169","6-aminopyridine-3-carboxamide","DTXSID5051446","329-89-5","EX000424","EPA, Apoptosis, hNP1",0.001,100,11
+"1170","6-aminopyridine-3-carboxamide","DTXSID5051446","329-89-5","EX000424","EPA, Proliferation, hNP1",0.001,100,11
+"1171","Acrylamide","DTXSID5020027","79-06-1","EX000427","EPA, MEA NFA",0.03,30,7
+"1172","Acrylamide","DTXSID5020027","79-06-1","EX000427","EPA, NOG, rat",0.001,100,11
+"1173","Acrylamide","DTXSID5020027","79-06-1","EX000427","EPA, Synaptogenesis, rat",0.01,100,NA
+"1174","Acrylamide","DTXSID5020027","79-06-1","EX000427","EPA, NOG, hN2",0.001,100,11
+"1175","Acrylamide","DTXSID5020027","79-06-1","EX000427","EPA, Apoptosis, hNP1",0.001,100,11
+"1176","Acrylamide","DTXSID5020027","79-06-1","EX000427","EPA, Proliferation, hNP1",0.001,100,11
+"1177","Aldicarb","DTXSID0039223","116-06-3","EX000429","EPA, MEA NFA",0.03,30,7
+"1178","Aldicarb","DTXSID0039223","116-06-3","EX000429","EPA, NOG, rat",0.001,100,11
+"1179","Aldicarb","DTXSID0039223","116-06-3","EX000429","EPA, Synaptogenesis, rat",0.01,100,NA
+"1180","Aldicarb","DTXSID0039223","116-06-3","EX000429","EPA, NOG, hN2",0.001,100,11
+"1181","Aldicarb","DTXSID0039223","116-06-3","EX000429","EPA, Apoptosis, hNP1",0.001,100,11
+"1182","Aldicarb","DTXSID0039223","116-06-3","EX000429","EPA, Proliferation, hNP1",0.001,100,11
+"1183","Sodium valproate","DTXSID5037072","1069-66-5","EX000439","EPA, MEA NFA",0.03,3000,11
+"1184","Sodium valproate","DTXSID5037072","1069-66-5","EX000439","EPA, NOG, rat",0.03,3000,11
+"1185","Sodium valproate","DTXSID5037072","1069-66-5","EX000439","EPA, NOG, rat",0.001,3000,13
+"1186","Sodium valproate","DTXSID5037072","1069-66-5","EX000439","EPA, Synaptogenesis, rat",0.3,3000,NA
+"1187","Sodium valproate","DTXSID5037072","1069-66-5","EX000439","EPA, Synaptogenesis, rat",0.01,3000,NA
+"1188","Sodium valproate","DTXSID5037072","1069-66-5","EX000439","EPA, NOG, hN2",0.001,3000,14
+"1189","Sodium valproate","DTXSID5037072","1069-66-5","EX000439","EPA, Apoptosis, hNP1",0.001,3000,14
+"1190","Sodium valproate","DTXSID5037072","1069-66-5","EX000439","EPA, Apoptosis, hNP1",0.03,3000,11
+"1191","Sodium valproate","DTXSID5037072","1069-66-5","EX000439","EPA, Proliferation, hNP1",0.001,3000,14
+"1192","Methotrexate","DTXSID4020822","59-05-2","EX000445","EPA, MEA NFA",0.03,30,7
+"1193","Methotrexate","DTXSID4020822","59-05-2","EX000445","EPA, NOG, rat",0.001,100,11
+"1194","Methotrexate","DTXSID4020822","59-05-2","EX000445","EPA, Synaptogenesis, rat",0.01,100,NA
+"1195","Methotrexate","DTXSID4020822","59-05-2","EX000445","EPA, NOG, hN2",0.001,100,11
+"1196","Methotrexate","DTXSID4020822","59-05-2","EX000445","EPA, Apoptosis, hNP1",0.001,100,11
+"1197","Methotrexate","DTXSID4020822","59-05-2","EX000445","EPA, Proliferation, hNP1",0.001,100,11
+"1198","Tris(1,3-dichloro-2-propyl) phosphate","DTXSID9026261","13674-87-8","EX000453","EPA, MEA NFA",0.03,30,7
+"1199","3,3',5,5'-Tetrabromobisphenol A","DTXSID1026081","79-94-7","EX000454","EPA, MEA NFA",0.03,30,7
+"1200","Phenol","DTXSID5021124","108-95-2","EX000455","EPA, MEA NFA",0.03,30,7
+"1201","Phenol","DTXSID5021124","108-95-2","EX000455","EPA, NOG, rat",0.001,100,11
+"1202","Phenol","DTXSID5021124","108-95-2","EX000455","EPA, Synaptogenesis, rat",0.01,100,NA
+"1203","Phenol","DTXSID5021124","108-95-2","EX000455","EPA, NOG, hN2",0.001,100,11
+"1204","Phenol","DTXSID5021124","108-95-2","EX000455","EPA, Apoptosis, hNP1",0.001,100,11
+"1205","Phenol","DTXSID5021124","108-95-2","EX000455","EPA, Proliferation, hNP1",0.001,100,11
+"1206","Captopril","DTXSID1037197","62571-86-2","EX000456","EPA, MEA NFA",0.03,30,7
+"1207","Captopril","DTXSID1037197","62571-86-2","EX000456","EPA, NOG, rat",0.001,100,11
+"1208","Captopril","DTXSID1037197","62571-86-2","EX000456","EPA, Synaptogenesis, rat",0.01,100,NA
+"1209","Captopril","DTXSID1037197","62571-86-2","EX000456","EPA, NOG, hN2",0.001,100,11
+"1210","Captopril","DTXSID1037197","62571-86-2","EX000456","EPA, Apoptosis, hNP1",0.001,100,11
+"1211","Captopril","DTXSID1037197","62571-86-2","EX000456","EPA, Proliferation, hNP1",0.001,100,11
+"1212","Diethylene glycol","DTXSID8020462","111-46-6","EX000457","EPA, MEA NFA",0.03,30,7
+"1213","Diethylene glycol","DTXSID8020462","111-46-6","EX000457","EPA, NOG, rat",0.001,100,11
+"1214","Diethylene glycol","DTXSID8020462","111-46-6","EX000457","EPA, Synaptogenesis, rat",0.01,100,NA
+"1215","Diethylene glycol","DTXSID8020462","111-46-6","EX000457","EPA, NOG, hN2",0.001,100,11
+"1216","Diethylene glycol","DTXSID8020462","111-46-6","EX000457","EPA, Apoptosis, hNP1",0.001,100,11
+"1217","Diethylene glycol","DTXSID8020462","111-46-6","EX000457","EPA, Proliferation, hNP1",0.001,100,11
+"1218","Sodium benzoate","DTXSID1020140","532-32-1","EX000458","EPA, MEA NFA",0.03,30,7
+"1219","Sodium benzoate","DTXSID1020140","532-32-1","EX000458","EPA, NOG, rat",0.001,100,11
+"1220","Sodium benzoate","DTXSID1020140","532-32-1","EX000458","EPA, Synaptogenesis, rat",0.01,100,NA
+"1221","Sodium benzoate","DTXSID1020140","532-32-1","EX000458","EPA, NOG, hN2",0.001,100,11
+"1222","Sodium benzoate","DTXSID1020140","532-32-1","EX000458","EPA, Apoptosis, hNP1",0.001,100,11
+"1223","Sodium benzoate","DTXSID1020140","532-32-1","EX000458","EPA, Proliferation, hNP1",0.001,100,11
+"1224","Cotinine","DTXSID1047576","486-56-6","EX000459","EPA, MEA NFA",0.03,30,7
+"1225","Cotinine","DTXSID1047576","486-56-6","EX000459","EPA, NOG, rat",0.001,100,11
+"1226","Cotinine","DTXSID1047576","486-56-6","EX000459","EPA, Synaptogenesis, rat",0.01,100,NA
+"1227","Cotinine","DTXSID1047576","486-56-6","EX000459","EPA, NOG, hN2",0.001,100,11
+"1228","Cotinine","DTXSID1047576","486-56-6","EX000459","EPA, Apoptosis, hNP1",0.001,100,11
+"1229","Cotinine","DTXSID1047576","486-56-6","EX000459","EPA, Proliferation, hNP1",0.001,100,11
+"1230","Chloramben","DTXSID2020262","133-90-4","EX000460","EPA, MEA NFA",0.03,30,7
+"1231","Chloramben","DTXSID2020262","133-90-4","EX000460","EPA, NOG, rat",0.001,100,11
+"1232","Chloramben","DTXSID2020262","133-90-4","EX000460","EPA, Synaptogenesis, rat",0.01,100,NA
+"1233","Chloramben","DTXSID2020262","133-90-4","EX000460","EPA, NOG, hN2",0.001,100,11
+"1234","Chloramben","DTXSID2020262","133-90-4","EX000460","EPA, Apoptosis, hNP1",0.001,100,11
+"1235","Chloramben","DTXSID2020262","133-90-4","EX000460","EPA, Proliferation, hNP1",0.001,100,11
+"1236","2,2',4,4'-Tetrabromodiphenyl ether","DTXSID3030056","5436-43-1","EX000461","EPA, MEA NFA",0.01,10,7
+"1237","2,2',4,4'-Tetrabromodiphenyl ether","DTXSID3030056","5436-43-1","EX000461","EPA, NOG, rat",0.001,30,10
+"1238","2,2',4,4'-Tetrabromodiphenyl ether","DTXSID3030056","5436-43-1","EX000461","EPA, Synaptogenesis, rat",0.01,30,NA
+"1239","2,2',4,4'-Tetrabromodiphenyl ether","DTXSID3030056","5436-43-1","EX000461","EPA, NOG, hN2",0.001,30,10
+"1240","2,2',4,4'-Tetrabromodiphenyl ether","DTXSID3030056","5436-43-1","EX000461","EPA, Apoptosis, hNP1",0.001,30,10
+"1241","2,2',4,4'-Tetrabromodiphenyl ether","DTXSID3030056","5436-43-1","EX000461","EPA, Proliferation, hNP1",0.001,30,10
+"1242","Paraquat dichloride","DTXSID7024243","1910-42-5","EX000464","EPA, MEA NFA",0.03,30,7
+"1243","Paraquat dichloride","DTXSID7024243","1910-42-5","EX000464","EPA, NOG, rat",0.001,100,11
+"1244","Paraquat dichloride","DTXSID7024243","1910-42-5","EX000464","EPA, Synaptogenesis, rat",0.01,100,NA
+"1245","Paraquat dichloride","DTXSID7024243","1910-42-5","EX000464","EPA, NOG, hN2",0.001,100,11
+"1246","Paraquat dichloride","DTXSID7024243","1910-42-5","EX000464","EPA, Apoptosis, hNP1",0.001,100,11
+"1247","Paraquat dichloride","DTXSID7024243","1910-42-5","EX000464","EPA, Proliferation, hNP1",0.001,100,11
+"1248","Sodium arsenite","DTXSID5020104","7784-46-5","EX000465","EPA, MEA NFA",0.03,30,7
+"1249","Sodium arsenite","DTXSID5020104","7784-46-5","EX000465","EPA, NOG, rat",0.001,100,11
+"1250","Sodium arsenite","DTXSID5020104","7784-46-5","EX000465","EPA, Synaptogenesis, rat",0.001,10,NA
+"1251","Sodium arsenite","DTXSID5020104","7784-46-5","EX000465","EPA, NOG, hN2",0.001,100,11
+"1252","Sodium arsenite","DTXSID5020104","7784-46-5","EX000465","EPA, Apoptosis, hNP1",0.001,100,11
+"1253","Sodium arsenite","DTXSID5020104","7784-46-5","EX000465","EPA, Proliferation, hNP1",0.001,100,11
+"1254","Sodium fluoride","DTXSID2020630","7681-49-4","EX000466","EPA, MEA NFA",0.03,30,7
+"1255","Sodium fluoride","DTXSID2020630","7681-49-4","EX000466","EPA, NOG, rat",0.001,100,11
+"1256","Sodium fluoride","DTXSID2020630","7681-49-4","EX000466","EPA, Synaptogenesis, rat",0.01,100,NA
+"1257","Sodium fluoride","DTXSID2020630","7681-49-4","EX000466","EPA, NOG, hN2",0.001,100,11
+"1258","Sodium fluoride","DTXSID2020630","7681-49-4","EX000466","EPA, Apoptosis, hNP1",0.001,100,11
+"1259","Sodium fluoride","DTXSID2020630","7681-49-4","EX000466","EPA, Proliferation, hNP1",0.001,100,11
+"1260","Manganese dichloride","DTXSID9040681","7773-01-5","EX000467","EPA, MEA NFA",0.03,30,7
+"1261","Manganese dichloride","DTXSID9040681","7773-01-5","EX000467","EPA, NOG, rat",0.001,100,11
+"1262","Manganese dichloride","DTXSID9040681","7773-01-5","EX000467","EPA, Synaptogenesis, rat",0.01,100,NA
+"1263","Manganese dichloride","DTXSID9040681","7773-01-5","EX000467","EPA, NOG, hN2",0.001,100,11
+"1264","Manganese dichloride","DTXSID9040681","7773-01-5","EX000467","EPA, Apoptosis, hNP1",0.001,100,11
+"1265","Manganese dichloride","DTXSID9040681","7773-01-5","EX000467","EPA, Proliferation, hNP1",0.001,100,11
+"1266","Fluoxetine hydrochloride","DTXSID7020635","56296-78-7","EX000468","EPA, MEA NFA",0.03,30,7
+"1267","Fluoxetine hydrochloride","DTXSID7020635","56296-78-7","EX000468","EPA, NOG, rat",0.001,100,11
+"1268","Fluoxetine hydrochloride","DTXSID7020635","56296-78-7","EX000468","EPA, Synaptogenesis, rat",0.01,100,NA
+"1269","Fluoxetine hydrochloride","DTXSID7020635","56296-78-7","EX000468","EPA, NOG, hN2",0.001,100,11
+"1270","Fluoxetine hydrochloride","DTXSID7020635","56296-78-7","EX000468","EPA, Apoptosis, hNP1",0.001,100,11
+"1271","Fluoxetine hydrochloride","DTXSID7020635","56296-78-7","EX000468","EPA, Proliferation, hNP1",0.001,100,11
+"1272","Chlorpromazine hydrochloride","DTXSID7024827","69-09-0","EX000469","EPA, MEA NFA",0.03,30,7
+"1273","Chlorpromazine hydrochloride","DTXSID7024827","69-09-0","EX000469","EPA, NOG, rat",0.001,100,11
+"1274","Chlorpromazine hydrochloride","DTXSID7024827","69-09-0","EX000469","EPA, Synaptogenesis, rat",0.01,100,NA
+"1275","Chlorpromazine hydrochloride","DTXSID7024827","69-09-0","EX000469","EPA, NOG, hN2",0.001,100,11
+"1276","Chlorpromazine hydrochloride","DTXSID7024827","69-09-0","EX000469","EPA, Apoptosis, hNP1",0.001,100,11
+"1277","Chlorpromazine hydrochloride","DTXSID7024827","69-09-0","EX000469","EPA, Proliferation, hNP1",0.001,100,11
+"1278","Carbamazepine","DTXSID4022731","298-46-4","EX000470","EPA, MEA NFA",0.03,30,7
+"1279","Carbamazepine","DTXSID4022731","298-46-4","EX000470","EPA, NOG, rat",0.001,100,11
+"1280","Carbamazepine","DTXSID4022731","298-46-4","EX000470","EPA, Synaptogenesis, rat",0.01,100,NA
+"1281","Carbamazepine","DTXSID4022731","298-46-4","EX000470","EPA, NOG, hN2",0.001,100,11
+"1282","Carbamazepine","DTXSID4022731","298-46-4","EX000470","EPA, Apoptosis, hNP1",0.001,100,11
+"1283","Carbamazepine","DTXSID4022731","298-46-4","EX000470","EPA, Proliferation, hNP1",0.001,100,11
+"1284","Cyclophosphamide monohydrate","DTXSID6024888","6055-19-2","EX000472","EPA, MEA NFA",0.03,30,7
+"1285","Cyclophosphamide monohydrate","DTXSID6024888","6055-19-2","EX000472","EPA, NOG, rat",0.001,100,11
+"1286","Cyclophosphamide monohydrate","DTXSID6024888","6055-19-2","EX000472","EPA, Synaptogenesis, rat",0.01,100,NA
+"1287","Cyclophosphamide monohydrate","DTXSID6024888","6055-19-2","EX000472","EPA, NOG, hN2",0.001,100,11
+"1288","Cyclophosphamide monohydrate","DTXSID6024888","6055-19-2","EX000472","EPA, Apoptosis, hNP1",0.001,100,11
+"1289","Cyclophosphamide monohydrate","DTXSID6024888","6055-19-2","EX000472","EPA, Proliferation, hNP1",0.001,100,11
+"1290","Triethyltin bromide","DTXSID9040712","2767-54-6","EX000473","EPA, MEA NFA",0.01,10,7
+"1291","Triethyltin bromide","DTXSID9040712","2767-54-6","EX000473","EPA, NOG, rat",0.001,10,9
+"1292","Triethyltin bromide","DTXSID9040712","2767-54-6","EX000473","EPA, Synaptogenesis, rat",0.001,10,NA
+"1293","Triethyltin bromide","DTXSID9040712","2767-54-6","EX000473","EPA, NOG, hN2",0.001,10,9
+"1294","Triethyltin bromide","DTXSID9040712","2767-54-6","EX000473","EPA, Apoptosis, hNP1",0.001,10,9
+"1295","Triethyltin bromide","DTXSID9040712","2767-54-6","EX000473","EPA, Proliferation, hNP1",0.001,10,9
+"1296","Acetamiprid","DTXSID0034300","135410-20-7","EX000521","EPA, MEA NFA",0.03,30,7
+"1297","Carbaryl","DTXSID9020247","63-25-2","EX000522","EPA, MEA NFA",0.03,30,7
+"1298","Cypermethrin","DTXSID1023998","52315-07-8","EX000523","EPA, MEA NFA",0.03,30,7
+"1299","Emamectin benzoate","DTXSID0034566","155569-91-8","EX000524","EPA, MEA NFA",1e-04,30,12
+"1300","Fipronil","DTXSID4034609","120068-37-3","EX000525","EPA, MEA NFA",0.03,30,7
+"1301","Imidacloprid","DTXSID5032442","138261-41-3","EX000526","EPA, MEA NFA",0.03,30,7
+"1302","Lindane","DTXSID2020686","58-89-9","EX000527","EPA, MEA NFA",0.03,30,7
+"1303","Acetaminophen","DTXSID2020006","103-90-2","EX000530","EPA, MEA NFA",0.03,30,7
+"1304","Bisphenol A","DTXSID7020182","80-05-7","EX000531","EPA, MEA NFA",0.03,30,7
+"1305","(-)-Nicotine","DTXSID1020930","54-11-5","EX000536","IUF, Proliferation, NPC1",0.02743,20,7
+"1306","(-)-Nicotine","DTXSID1020930","54-11-5","EX000536","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1307","(-)-Nicotine","DTXSID1020930","54-11-5","EX000536","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1308","(-)-Nicotine","DTXSID1020930","54-11-5","EX000536","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1309","(-)-Nicotine","DTXSID1020930","54-11-5","EX000536","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1310","(-)-Nicotine","DTXSID1020930","54-11-5","EX000536","IUF, NOG, NPC4",0.02743,20,7
+"1311","(-)-Nicotine","DTXSID1020930","54-11-5","EX000536","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1312","(-)-Nicotine","DTXSID1020930","54-11-5","EX000536","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1313","Ketamine hydrochloride","DTXSID4040137","1867-66-9","EX000537","IUF, Proliferation, NPC1",0.13717,100,7
+"1314","Ketamine hydrochloride","DTXSID4040137","1867-66-9","EX000537","IUF, Migration, radial glia, NPC2",0.13717,100,7
+"1315","Ketamine hydrochloride","DTXSID4040137","1867-66-9","EX000537","IUF, Migration, neuronal, NPC2",0.13717,100,7
+"1316","Ketamine hydrochloride","DTXSID4040137","1867-66-9","EX000537","IUF, Migration, oligodendrocyte, NPC2",0.13717,100,7
+"1317","Ketamine hydrochloride","DTXSID4040137","1867-66-9","EX000537","IUF, Neuron Differentiation, NPC3",0.13717,100,7
+"1318","Ketamine hydrochloride","DTXSID4040137","1867-66-9","EX000537","IUF, NOG, NPC4",0.13717,100,7
+"1319","Ketamine hydrochloride","DTXSID4040137","1867-66-9","EX000537","IUF, Oligodendrocyte Differentiation, NPC5",0.13717,100,7
+"1320","Ketamine hydrochloride","DTXSID4040137","1867-66-9","EX000537","IUF, Cytotoxicity Measures, NPC2-5",0.13717,100,7
+"1321","1-Methyl-4-phenylpyridinium iodide","DTXSID40880040","36913-39-0","EX000538","IUF, Proliferation, NPC1",0.02743,20,7
+"1322","1-Methyl-4-phenylpyridinium iodide","DTXSID40880040","36913-39-0","EX000538","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1323","1-Methyl-4-phenylpyridinium iodide","DTXSID40880040","36913-39-0","EX000538","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1324","1-Methyl-4-phenylpyridinium iodide","DTXSID40880040","36913-39-0","EX000538","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1325","1-Methyl-4-phenylpyridinium iodide","DTXSID40880040","36913-39-0","EX000538","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1326","1-Methyl-4-phenylpyridinium iodide","DTXSID40880040","36913-39-0","EX000538","IUF, NOG, NPC4",0.02743,20,7
+"1327","1-Methyl-4-phenylpyridinium iodide","DTXSID40880040","36913-39-0","EX000538","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1328","1-Methyl-4-phenylpyridinium iodide","DTXSID40880040","36913-39-0","EX000538","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1329","1-Naphthol","DTXSID6021793","90-15-3","EX000539","IUF, Proliferation, NPC1",0.02743,20,7
+"1330","1-Naphthol","DTXSID6021793","90-15-3","EX000539","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1331","1-Naphthol","DTXSID6021793","90-15-3","EX000539","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1332","1-Naphthol","DTXSID6021793","90-15-3","EX000539","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1333","1-Naphthol","DTXSID6021793","90-15-3","EX000539","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1334","1-Naphthol","DTXSID6021793","90-15-3","EX000539","IUF, NOG, NPC4",0.02743,20,7
+"1335","1-Naphthol","DTXSID6021793","90-15-3","EX000539","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1336","1-Naphthol","DTXSID6021793","90-15-3","EX000539","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1337","2,2',4,4'-Tetrabromodiphenyl ether","DTXSID3030056","5436-43-1","EX000540","IUF, Proliferation, NPC1",0.02743,20,7
+"1338","2,2',4,4'-Tetrabromodiphenyl ether","DTXSID3030056","5436-43-1","EX000540","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1339","2,2',4,4'-Tetrabromodiphenyl ether","DTXSID3030056","5436-43-1","EX000540","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1340","2,2',4,4'-Tetrabromodiphenyl ether","DTXSID3030056","5436-43-1","EX000540","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1341","2,2',4,4'-Tetrabromodiphenyl ether","DTXSID3030056","5436-43-1","EX000540","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1342","2,2',4,4'-Tetrabromodiphenyl ether","DTXSID3030056","5436-43-1","EX000540","IUF, NOG, NPC4",0.02743,20,7
+"1343","2,2',4,4'-Tetrabromodiphenyl ether","DTXSID3030056","5436-43-1","EX000540","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1344","2,2',4,4'-Tetrabromodiphenyl ether","DTXSID3030056","5436-43-1","EX000540","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1345","Acrylamide","DTXSID5020027","79-06-1","EX000542","IUF, Proliferation, NPC1",0.02743,20,7
+"1346","Acrylamide","DTXSID5020027","79-06-1","EX000542","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1347","Acrylamide","DTXSID5020027","79-06-1","EX000542","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1348","Acrylamide","DTXSID5020027","79-06-1","EX000542","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1349","Acrylamide","DTXSID5020027","79-06-1","EX000542","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1350","Acrylamide","DTXSID5020027","79-06-1","EX000542","IUF, NOG, NPC4",0.02743,20,7
+"1351","Acrylamide","DTXSID5020027","79-06-1","EX000542","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1352","Acrylamide","DTXSID5020027","79-06-1","EX000542","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1353","Aldicarb","DTXSID0039223","116-06-3","EX000543","IUF, Proliferation, NPC1",0.02743,20,7
+"1354","Aldicarb","DTXSID0039223","116-06-3","EX000543","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1355","Aldicarb","DTXSID0039223","116-06-3","EX000543","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1356","Aldicarb","DTXSID0039223","116-06-3","EX000543","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1357","Aldicarb","DTXSID0039223","116-06-3","EX000543","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1358","Aldicarb","DTXSID0039223","116-06-3","EX000543","IUF, NOG, NPC4",0.02743,20,7
+"1359","Aldicarb","DTXSID0039223","116-06-3","EX000543","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1360","Aldicarb","DTXSID0039223","116-06-3","EX000543","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1361","Endosulfan I","DTXSID9037539","959-98-8","EX000544","IUF, Proliferation, NPC1",0.02743,20,7
+"1362","Endosulfan I","DTXSID9037539","959-98-8","EX000544","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1363","Endosulfan I","DTXSID9037539","959-98-8","EX000544","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1364","Endosulfan I","DTXSID9037539","959-98-8","EX000544","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1365","Endosulfan I","DTXSID9037539","959-98-8","EX000544","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1366","Endosulfan I","DTXSID9037539","959-98-8","EX000544","IUF, NOG, NPC4",0.02743,20,7
+"1367","Endosulfan I","DTXSID9037539","959-98-8","EX000544","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1368","Endosulfan I","DTXSID9037539","959-98-8","EX000544","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1369","beta-Cyfluthrin","DTXSID8032330","1820573-27-0","EX000545","IUF, Proliferation, NPC1",0.02743,20,7
+"1370","beta-Cyfluthrin","DTXSID8032330","1820573-27-0","EX000545","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1371","beta-Cyfluthrin","DTXSID8032330","1820573-27-0","EX000545","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1372","beta-Cyfluthrin","DTXSID8032330","1820573-27-0","EX000545","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1373","beta-Cyfluthrin","DTXSID8032330","1820573-27-0","EX000545","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1374","beta-Cyfluthrin","DTXSID8032330","1820573-27-0","EX000545","IUF, NOG, NPC4",0.02743,20,7
+"1375","beta-Cyfluthrin","DTXSID8032330","1820573-27-0","EX000545","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1376","beta-Cyfluthrin","DTXSID8032330","1820573-27-0","EX000545","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1377","Bisindolylmaleimide I","DTXSID50157932","133052-90-1","EX000548","IUF, Proliferation, NPC1",0.02743,20,7
+"1378","Bisindolylmaleimide I","DTXSID50157932","133052-90-1","EX000548","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1379","Bisindolylmaleimide I","DTXSID50157932","133052-90-1","EX000548","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1380","Bisindolylmaleimide I","DTXSID50157932","133052-90-1","EX000548","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1381","Bisindolylmaleimide I","DTXSID50157932","133052-90-1","EX000548","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1382","Bisindolylmaleimide I","DTXSID50157932","133052-90-1","EX000548","IUF, NOG, NPC4",0.02743,20,7
+"1383","Bisindolylmaleimide I","DTXSID50157932","133052-90-1","EX000548","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1384","Bisindolylmaleimide I","DTXSID50157932","133052-90-1","EX000548","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1385","Carbaryl","DTXSID9020247","63-25-2","EX000549","IUF, Proliferation, NPC1",0.02743,20,7
+"1386","Carbaryl","DTXSID9020247","63-25-2","EX000549","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1387","Carbaryl","DTXSID9020247","63-25-2","EX000549","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1388","Carbaryl","DTXSID9020247","63-25-2","EX000549","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1389","Carbaryl","DTXSID9020247","63-25-2","EX000549","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1390","Carbaryl","DTXSID9020247","63-25-2","EX000549","IUF, NOG, NPC4",0.02743,20,7
+"1391","Carbaryl","DTXSID9020247","63-25-2","EX000549","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1392","Carbaryl","DTXSID9020247","63-25-2","EX000549","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1393","Chlorpyrifos-methyl","DTXSID6032352","5598-13-0","EX000550","IUF, Proliferation, NPC1",0.02743,20,7
+"1394","Chlorpyrifos-methyl","DTXSID6032352","5598-13-0","EX000550","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1395","Chlorpyrifos-methyl","DTXSID6032352","5598-13-0","EX000550","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1396","Chlorpyrifos-methyl","DTXSID6032352","5598-13-0","EX000550","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1397","Chlorpyrifos-methyl","DTXSID6032352","5598-13-0","EX000550","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1398","Chlorpyrifos-methyl","DTXSID6032352","5598-13-0","EX000550","IUF, NOG, NPC4",0.02743,20,7
+"1399","Chlorpyrifos-methyl","DTXSID6032352","5598-13-0","EX000550","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1400","Chlorpyrifos-methyl","DTXSID6032352","5598-13-0","EX000550","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1401","Chlorpyrifos oxon","DTXSID1038666","5598-15-2","EX000551","IUF, Proliferation, NPC1",0.02743,20,7
+"1402","Chlorpyrifos oxon","DTXSID1038666","5598-15-2","EX000551","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1403","Chlorpyrifos oxon","DTXSID1038666","5598-15-2","EX000551","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1404","Chlorpyrifos oxon","DTXSID1038666","5598-15-2","EX000551","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1405","Chlorpyrifos oxon","DTXSID1038666","5598-15-2","EX000551","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1406","Chlorpyrifos oxon","DTXSID1038666","5598-15-2","EX000551","IUF, NOG, NPC4",0.02743,20,7
+"1407","Chlorpyrifos oxon","DTXSID1038666","5598-15-2","EX000551","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1408","Chlorpyrifos oxon","DTXSID1038666","5598-15-2","EX000551","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1409","Clothianidin","DTXSID2034465","210880-92-5","EX000552","IUF, Proliferation, NPC1",0.02743,20,7
+"1410","Clothianidin","DTXSID2034465","210880-92-5","EX000552","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1411","Clothianidin","DTXSID2034465","210880-92-5","EX000552","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1412","Clothianidin","DTXSID2034465","210880-92-5","EX000552","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1413","Clothianidin","DTXSID2034465","210880-92-5","EX000552","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1414","Clothianidin","DTXSID2034465","210880-92-5","EX000552","IUF, NOG, NPC4",0.02743,20,7
+"1415","Clothianidin","DTXSID2034465","210880-92-5","EX000552","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1416","Clothianidin","DTXSID2034465","210880-92-5","EX000552","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1417","Deltamethrin","DTXSID8020381","52918-63-5","EX000553","IUF, Proliferation, NPC1",0.02743,20,7
+"1418","Deltamethrin","DTXSID8020381","52918-63-5","EX000553","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1419","Deltamethrin","DTXSID8020381","52918-63-5","EX000553","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1420","Deltamethrin","DTXSID8020381","52918-63-5","EX000553","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1421","Deltamethrin","DTXSID8020381","52918-63-5","EX000553","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1422","Deltamethrin","DTXSID8020381","52918-63-5","EX000553","IUF, NOG, NPC4",0.02743,20,7
+"1423","Deltamethrin","DTXSID8020381","52918-63-5","EX000553","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1424","Deltamethrin","DTXSID8020381","52918-63-5","EX000553","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1425","Diazinon","DTXSID9020407","333-41-5","EX000554","IUF, Proliferation, NPC1",0.02743,20,7
+"1426","Diazinon","DTXSID9020407","333-41-5","EX000554","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1427","Diazinon","DTXSID9020407","333-41-5","EX000554","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1428","Diazinon","DTXSID9020407","333-41-5","EX000554","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1429","Diazinon","DTXSID9020407","333-41-5","EX000554","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1430","Diazinon","DTXSID9020407","333-41-5","EX000554","IUF, NOG, NPC4",0.02743,20,7
+"1431","Diazinon","DTXSID9020407","333-41-5","EX000554","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1432","Diazinon","DTXSID9020407","333-41-5","EX000554","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1433","Dimethoate","DTXSID7020479","60-51-5","EX000555","IUF, Proliferation, NPC1",0.02743,20,7
+"1434","Dimethoate","DTXSID7020479","60-51-5","EX000555","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1435","Dimethoate","DTXSID7020479","60-51-5","EX000555","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1436","Dimethoate","DTXSID7020479","60-51-5","EX000555","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1437","Dimethoate","DTXSID7020479","60-51-5","EX000555","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1438","Dimethoate","DTXSID7020479","60-51-5","EX000555","IUF, NOG, NPC4",0.02743,20,7
+"1439","Dimethoate","DTXSID7020479","60-51-5","EX000555","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1440","Dimethoate","DTXSID7020479","60-51-5","EX000555","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1441","1-Methyl-2-nitro-3-((tetrahydrofuran-3-yl)methyl)guanidine","DTXSID7034549","165252-70-0","EX000556","IUF, Proliferation, NPC1",0.02743,20,7
+"1442","1-Methyl-2-nitro-3-((tetrahydrofuran-3-yl)methyl)guanidine","DTXSID7034549","165252-70-0","EX000556","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1443","1-Methyl-2-nitro-3-((tetrahydrofuran-3-yl)methyl)guanidine","DTXSID7034549","165252-70-0","EX000556","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1444","1-Methyl-2-nitro-3-((tetrahydrofuran-3-yl)methyl)guanidine","DTXSID7034549","165252-70-0","EX000556","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1445","1-Methyl-2-nitro-3-((tetrahydrofuran-3-yl)methyl)guanidine","DTXSID7034549","165252-70-0","EX000556","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1446","1-Methyl-2-nitro-3-((tetrahydrofuran-3-yl)methyl)guanidine","DTXSID7034549","165252-70-0","EX000556","IUF, NOG, NPC4",0.02743,20,7
+"1447","1-Methyl-2-nitro-3-((tetrahydrofuran-3-yl)methyl)guanidine","DTXSID7034549","165252-70-0","EX000556","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1448","1-Methyl-2-nitro-3-((tetrahydrofuran-3-yl)methyl)guanidine","DTXSID7034549","165252-70-0","EX000556","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1449","L-Domoic acid","DTXSID20274180","14277-97-5","EX000557","IUF, Proliferation, NPC1",0.02743,20,7
+"1450","L-Domoic acid","DTXSID20274180","14277-97-5","EX000557","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1451","L-Domoic acid","DTXSID20274180","14277-97-5","EX000557","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1452","L-Domoic acid","DTXSID20274180","14277-97-5","EX000557","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1453","L-Domoic acid","DTXSID20274180","14277-97-5","EX000557","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1454","L-Domoic acid","DTXSID20274180","14277-97-5","EX000557","IUF, NOG, NPC4",0.02743,20,7
+"1455","L-Domoic acid","DTXSID20274180","14277-97-5","EX000557","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1456","L-Domoic acid","DTXSID20274180","14277-97-5","EX000557","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1457","Endosulfan sulfate","DTXSID3037541","1031-07-8","EX000558","IUF, Proliferation, NPC1",0.02743,20,7
+"1458","Endosulfan sulfate","DTXSID3037541","1031-07-8","EX000558","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1459","Endosulfan sulfate","DTXSID3037541","1031-07-8","EX000558","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1460","Endosulfan sulfate","DTXSID3037541","1031-07-8","EX000558","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,6
+"1461","Endosulfan sulfate","DTXSID3037541","1031-07-8","EX000558","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1462","Endosulfan sulfate","DTXSID3037541","1031-07-8","EX000558","IUF, NOG, NPC4",0.02743,20,7
+"1463","Endosulfan sulfate","DTXSID3037541","1031-07-8","EX000558","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1464","Endosulfan sulfate","DTXSID3037541","1031-07-8","EX000558","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1465","4,5-Dihydro-2-mercaptoimidazole","DTXSID5020601","96-45-7","EX000559","IUF, Proliferation, NPC1",0.02743,20,7
+"1466","4,5-Dihydro-2-mercaptoimidazole","DTXSID5020601","96-45-7","EX000559","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1467","4,5-Dihydro-2-mercaptoimidazole","DTXSID5020601","96-45-7","EX000559","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1468","4,5-Dihydro-2-mercaptoimidazole","DTXSID5020601","96-45-7","EX000559","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1469","4,5-Dihydro-2-mercaptoimidazole","DTXSID5020601","96-45-7","EX000559","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1470","4,5-Dihydro-2-mercaptoimidazole","DTXSID5020601","96-45-7","EX000559","IUF, NOG, NPC4",0.02743,20,7
+"1471","4,5-Dihydro-2-mercaptoimidazole","DTXSID5020601","96-45-7","EX000559","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1472","4,5-Dihydro-2-mercaptoimidazole","DTXSID5020601","96-45-7","EX000559","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1473","Flufenacet","DTXSID2032552","142459-58-3","EX000560","IUF, Proliferation, NPC1",0.02743,20,7
+"1474","Flufenacet","DTXSID2032552","142459-58-3","EX000560","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1475","Flufenacet","DTXSID2032552","142459-58-3","EX000560","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1476","Flufenacet","DTXSID2032552","142459-58-3","EX000560","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1477","Flufenacet","DTXSID2032552","142459-58-3","EX000560","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1478","Flufenacet","DTXSID2032552","142459-58-3","EX000560","IUF, NOG, NPC4",0.02743,20,7
+"1479","Flufenacet","DTXSID2032552","142459-58-3","EX000560","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1480","Flufenacet","DTXSID2032552","142459-58-3","EX000560","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1481","Glufosinate-ammonium","DTXSID1024120","77182-82-2","EX000561","IUF, Proliferation, NPC1",0.02743,20,7
+"1482","Glufosinate-ammonium","DTXSID1024120","77182-82-2","EX000561","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1483","Glufosinate-ammonium","DTXSID1024120","77182-82-2","EX000561","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1484","Glufosinate-ammonium","DTXSID1024120","77182-82-2","EX000561","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1485","Glufosinate-ammonium","DTXSID1024120","77182-82-2","EX000561","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1486","Glufosinate-ammonium","DTXSID1024120","77182-82-2","EX000561","IUF, NOG, NPC4",0.02743,20,7
+"1487","Glufosinate-ammonium","DTXSID1024120","77182-82-2","EX000561","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1488","Glufosinate-ammonium","DTXSID1024120","77182-82-2","EX000561","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1489","Potassium perfluorooctanesulfonate","DTXSID8037706","2795-39-3","EX000562","IUF, Proliferation, NPC1",0.02743,20,7
+"1490","Potassium perfluorooctanesulfonate","DTXSID8037706","2795-39-3","EX000562","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1491","Potassium perfluorooctanesulfonate","DTXSID8037706","2795-39-3","EX000562","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1492","Potassium perfluorooctanesulfonate","DTXSID8037706","2795-39-3","EX000562","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1493","Potassium perfluorooctanesulfonate","DTXSID8037706","2795-39-3","EX000562","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1494","Potassium perfluorooctanesulfonate","DTXSID8037706","2795-39-3","EX000562","IUF, NOG, NPC4",0.02743,20,7
+"1495","Potassium perfluorooctanesulfonate","DTXSID8037706","2795-39-3","EX000562","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1496","Potassium perfluorooctanesulfonate","DTXSID8037706","2795-39-3","EX000562","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1497","Imidacloprid","DTXSID5032442","138261-41-3","EX000563","IUF, Proliferation, NPC1",0.02743,20,7
+"1498","Imidacloprid","DTXSID5032442","138261-41-3","EX000563","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1499","Imidacloprid","DTXSID5032442","138261-41-3","EX000563","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1500","Imidacloprid","DTXSID5032442","138261-41-3","EX000563","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1501","Imidacloprid","DTXSID5032442","138261-41-3","EX000563","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1502","Imidacloprid","DTXSID5032442","138261-41-3","EX000563","IUF, NOG, NPC4",0.02743,20,7
+"1503","Imidacloprid","DTXSID5032442","138261-41-3","EX000563","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1504","Imidacloprid","DTXSID5032442","138261-41-3","EX000563","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1505","Isodecyl diphenyl phosphate","DTXSID3025465","29761-21-5","EX000564","IUF, Proliferation, NPC1",0.02743,20,7
+"1506","Isodecyl diphenyl phosphate","DTXSID3025465","29761-21-5","EX000564","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1507","Isodecyl diphenyl phosphate","DTXSID3025465","29761-21-5","EX000564","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1508","Isodecyl diphenyl phosphate","DTXSID3025465","29761-21-5","EX000564","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1509","Isodecyl diphenyl phosphate","DTXSID3025465","29761-21-5","EX000564","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1510","Isodecyl diphenyl phosphate","DTXSID3025465","29761-21-5","EX000564","IUF, NOG, NPC4",0.02743,20,7
+"1511","Isodecyl diphenyl phosphate","DTXSID3025465","29761-21-5","EX000564","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1512","Isodecyl diphenyl phosphate","DTXSID3025465","29761-21-5","EX000564","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1513","Lead(II) acetate trihydrate","DTXSID3031521","6080-56-4","EX000565","IUF, Proliferation, NPC1",0.02743,20,7
+"1514","Lead(II) acetate trihydrate","DTXSID3031521","6080-56-4","EX000565","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1515","Lead(II) acetate trihydrate","DTXSID3031521","6080-56-4","EX000565","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1516","Lead(II) acetate trihydrate","DTXSID3031521","6080-56-4","EX000565","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1517","Lead(II) acetate trihydrate","DTXSID3031521","6080-56-4","EX000565","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1518","Lead(II) acetate trihydrate","DTXSID3031521","6080-56-4","EX000565","IUF, NOG, NPC4",0.02743,20,7
+"1519","Lead(II) acetate trihydrate","DTXSID3031521","6080-56-4","EX000565","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1520","Lead(II) acetate trihydrate","DTXSID3031521","6080-56-4","EX000565","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1521","Malaoxon","DTXSID9020790","1634-78-2","EX000566","IUF, Proliferation, NPC1",0.02743,20,7
+"1522","Malaoxon","DTXSID9020790","1634-78-2","EX000566","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1523","Malaoxon","DTXSID9020790","1634-78-2","EX000566","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1524","Malaoxon","DTXSID9020790","1634-78-2","EX000566","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1525","Malaoxon","DTXSID9020790","1634-78-2","EX000566","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1526","Malaoxon","DTXSID9020790","1634-78-2","EX000566","IUF, NOG, NPC4",0.02743,20,7
+"1527","Malaoxon","DTXSID9020790","1634-78-2","EX000566","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1528","Malaoxon","DTXSID9020790","1634-78-2","EX000566","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1529","Malathion","DTXSID4020791","121-75-5","EX000567","IUF, Proliferation, NPC1",0.02743,20,7
+"1530","Malathion","DTXSID4020791","121-75-5","EX000567","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1531","Malathion","DTXSID4020791","121-75-5","EX000567","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1532","Malathion","DTXSID4020791","121-75-5","EX000567","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1533","Malathion","DTXSID4020791","121-75-5","EX000567","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1534","Malathion","DTXSID4020791","121-75-5","EX000567","IUF, NOG, NPC4",0.02743,20,7
+"1535","Malathion","DTXSID4020791","121-75-5","EX000567","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1536","Malathion","DTXSID4020791","121-75-5","EX000567","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1537","Manganese dichloride","DTXSID9040681","7773-01-5","EX000568","IUF, Proliferation, NPC1",0.0823,60,7
+"1538","Manganese dichloride","DTXSID9040681","7773-01-5","EX000568","IUF, Migration, radial glia, NPC2",0.0823,60,7
+"1539","Manganese dichloride","DTXSID9040681","7773-01-5","EX000568","IUF, Migration, neuronal, NPC2",0.0823,60,7
+"1540","Manganese dichloride","DTXSID9040681","7773-01-5","EX000568","IUF, Migration, oligodendrocyte, NPC2",0.0823,60,7
+"1541","Manganese dichloride","DTXSID9040681","7773-01-5","EX000568","IUF, Neuron Differentiation, NPC3",0.0823,60,7
+"1542","Manganese dichloride","DTXSID9040681","7773-01-5","EX000568","IUF, NOG, NPC4",0.0823,60,7
+"1543","Manganese dichloride","DTXSID9040681","7773-01-5","EX000568","IUF, Oligodendrocyte Differentiation, NPC5",0.0823,60,7
+"1544","Manganese dichloride","DTXSID9040681","7773-01-5","EX000568","IUF, Cytotoxicity Measures, NPC2-5",0.0823,60,7
+"1545","Methimazole","DTXSID4020820","60-56-0","EX000569","IUF, Proliferation, NPC1",0.02743,20,7
+"1546","Methimazole","DTXSID4020820","60-56-0","EX000569","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1547","Methimazole","DTXSID4020820","60-56-0","EX000569","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1548","Methimazole","DTXSID4020820","60-56-0","EX000569","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1549","Methimazole","DTXSID4020820","60-56-0","EX000569","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1550","Methimazole","DTXSID4020820","60-56-0","EX000569","IUF, NOG, NPC4",0.02743,20,7
+"1551","Methimazole","DTXSID4020820","60-56-0","EX000569","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1552","Methimazole","DTXSID4020820","60-56-0","EX000569","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1553","Methylazoxymethanol acetate","DTXSID1025568","592-62-1","EX000570","IUF, Proliferation, NPC1",2.05761,1500,7
+"1554","Methylazoxymethanol acetate","DTXSID1025568","592-62-1","EX000570","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1555","Methylazoxymethanol acetate","DTXSID1025568","592-62-1","EX000570","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1556","Methylazoxymethanol acetate","DTXSID1025568","592-62-1","EX000570","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1557","Methylazoxymethanol acetate","DTXSID1025568","592-62-1","EX000570","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1558","Methylazoxymethanol acetate","DTXSID1025568","592-62-1","EX000570","IUF, NOG, NPC4",0.02743,20,7
+"1559","Methylazoxymethanol acetate","DTXSID1025568","592-62-1","EX000570","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1560","Methylazoxymethanol acetate","DTXSID1025568","592-62-1","EX000570","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1561","Narciclasine","DTXSID70183677","29477-83-6","EX000572","IUF, Proliferation, NPC1",0.00014,0.1,7
+"1562","Narciclasine","DTXSID70183677","29477-83-6","EX000572","IUF, Migration, radial glia, NPC2",0.00014,0.1,7
+"1563","Narciclasine","DTXSID70183677","29477-83-6","EX000572","IUF, Migration, neuronal, NPC2",0.00014,0.1,7
+"1564","Narciclasine","DTXSID70183677","29477-83-6","EX000572","IUF, Migration, oligodendrocyte, NPC2",0.00014,0.1,7
+"1565","Narciclasine","DTXSID70183677","29477-83-6","EX000572","IUF, Neuron Differentiation, NPC3",0.00014,0.1,7
+"1566","Narciclasine","DTXSID70183677","29477-83-6","EX000572","IUF, NOG, NPC4",0.00014,0.1,7
+"1567","Narciclasine","DTXSID70183677","29477-83-6","EX000572","IUF, Oligodendrocyte Differentiation, NPC5",0.00014,0.1,7
+"1568","Narciclasine","DTXSID70183677","29477-83-6","EX000572","IUF, Cytotoxicity Measures, NPC2-5",0.00014,0.1,7
+"1569","Omethoate","DTXSID4037580","1113-02-6","EX000573","IUF, Proliferation, NPC1",0.02743,20,7
+"1570","Omethoate","DTXSID4037580","1113-02-6","EX000573","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1571","Omethoate","DTXSID4037580","1113-02-6","EX000573","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1572","Omethoate","DTXSID4037580","1113-02-6","EX000573","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1573","Omethoate","DTXSID4037580","1113-02-6","EX000573","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1574","Omethoate","DTXSID4037580","1113-02-6","EX000573","IUF, NOG, NPC4",0.02743,20,7
+"1575","Omethoate","DTXSID4037580","1113-02-6","EX000573","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1576","Omethoate","DTXSID4037580","1113-02-6","EX000573","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1577","Paraquat dichloride","DTXSID7024243","1910-42-5","EX000574","IUF, Proliferation, NPC1",0.02743,20,7
+"1578","Paraquat dichloride","DTXSID7024243","1910-42-5","EX000574","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1579","Paraquat dichloride","DTXSID7024243","1910-42-5","EX000574","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1580","Paraquat dichloride","DTXSID7024243","1910-42-5","EX000574","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1581","Paraquat dichloride","DTXSID7024243","1910-42-5","EX000574","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1582","Paraquat dichloride","DTXSID7024243","1910-42-5","EX000574","IUF, NOG, NPC4",0.02743,20,7
+"1583","Paraquat dichloride","DTXSID7024243","1910-42-5","EX000574","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1584","Paraquat dichloride","DTXSID7024243","1910-42-5","EX000574","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1585","Methyl parathion","DTXSID1020855","298-00-0","EX000575","IUF, Proliferation, NPC1",0.02743,20,7
+"1586","Methyl parathion","DTXSID1020855","298-00-0","EX000575","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1587","Methyl parathion","DTXSID1020855","298-00-0","EX000575","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1588","Methyl parathion","DTXSID1020855","298-00-0","EX000575","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1589","Methyl parathion","DTXSID1020855","298-00-0","EX000575","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1590","Methyl parathion","DTXSID1020855","298-00-0","EX000575","IUF, NOG, NPC4",0.02743,20,7
+"1591","Methyl parathion","DTXSID1020855","298-00-0","EX000575","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1592","Methyl parathion","DTXSID1020855","298-00-0","EX000575","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1593","2,2',4,4',5-Pentabromodiphenyl ether","DTXSID9030048","60348-60-9","EX000576","IUF, Proliferation, NPC1",0.02743,20,7
+"1594","2,2',4,4',5-Pentabromodiphenyl ether","DTXSID9030048","60348-60-9","EX000576","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1595","2,2',4,4',5-Pentabromodiphenyl ether","DTXSID9030048","60348-60-9","EX000576","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1596","2,2',4,4',5-Pentabromodiphenyl ether","DTXSID9030048","60348-60-9","EX000576","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1597","2,2',4,4',5-Pentabromodiphenyl ether","DTXSID9030048","60348-60-9","EX000576","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1598","2,2',4,4',5-Pentabromodiphenyl ether","DTXSID9030048","60348-60-9","EX000576","IUF, NOG, NPC4",0.02743,20,7
+"1599","2,2',4,4',5-Pentabromodiphenyl ether","DTXSID9030048","60348-60-9","EX000576","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1600","2,2',4,4',5-Pentabromodiphenyl ether","DTXSID9030048","60348-60-9","EX000576","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1601","Penthiopyrad","DTXSID6058005","183675-82-3","EX000577","IUF, Proliferation, NPC1",0.02743,20,7
+"1602","Penthiopyrad","DTXSID6058005","183675-82-3","EX000577","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1603","Penthiopyrad","DTXSID6058005","183675-82-3","EX000577","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1604","Penthiopyrad","DTXSID6058005","183675-82-3","EX000577","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1605","Penthiopyrad","DTXSID6058005","183675-82-3","EX000577","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1606","Penthiopyrad","DTXSID6058005","183675-82-3","EX000577","IUF, NOG, NPC4",0.02743,20,7
+"1607","Penthiopyrad","DTXSID6058005","183675-82-3","EX000577","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1608","Penthiopyrad","DTXSID6058005","183675-82-3","EX000577","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1609","Pymetrozine","DTXSID2032637","123312-89-0","EX000579","IUF, Proliferation, NPC1",0.02743,20,7
+"1610","Pymetrozine","DTXSID2032637","123312-89-0","EX000579","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1611","Pymetrozine","DTXSID2032637","123312-89-0","EX000579","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1612","Pymetrozine","DTXSID2032637","123312-89-0","EX000579","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1613","Pymetrozine","DTXSID2032637","123312-89-0","EX000579","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1614","Pymetrozine","DTXSID2032637","123312-89-0","EX000579","IUF, NOG, NPC4",0.02743,20,7
+"1615","Pymetrozine","DTXSID2032637","123312-89-0","EX000579","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1616","Pymetrozine","DTXSID2032637","123312-89-0","EX000579","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1617","Sodium arsenite","DTXSID5020104","7784-46-5","EX000581","IUF, Proliferation, NPC1",0.01372,10,7
+"1618","Sodium arsenite","DTXSID5020104","7784-46-5","EX000581","IUF, Migration, radial glia, NPC2",0.00305,2.22,7
+"1619","Sodium arsenite","DTXSID5020104","7784-46-5","EX000581","IUF, Migration, neuronal, NPC2",0.00305,2.22,7
+"1620","Sodium arsenite","DTXSID5020104","7784-46-5","EX000581","IUF, Migration, oligodendrocyte, NPC2",0.00305,2.22,7
+"1621","Sodium arsenite","DTXSID5020104","7784-46-5","EX000581","IUF, Neuron Differentiation, NPC3",0.00305,2.22,7
+"1622","Sodium arsenite","DTXSID5020104","7784-46-5","EX000581","IUF, NOG, NPC4",0.00305,2.22,7
+"1623","Sodium arsenite","DTXSID5020104","7784-46-5","EX000581","IUF, Oligodendrocyte Differentiation, NPC5",0.00305,2.22,7
+"1624","Sodium arsenite","DTXSID5020104","7784-46-5","EX000581","IUF, Cytotoxicity Measures, NPC2-5",0.00305,2.22,7
+"1625","Sodium fluoride","DTXSID2020630","7681-49-4","EX000582","IUF, Proliferation, NPC1",9.6022,7000,7
+"1626","Sodium fluoride","DTXSID2020630","7681-49-4","EX000582","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1627","Sodium fluoride","DTXSID2020630","7681-49-4","EX000582","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1628","Sodium fluoride","DTXSID2020630","7681-49-4","EX000582","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1629","Sodium fluoride","DTXSID2020630","7681-49-4","EX000582","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1630","Sodium fluoride","DTXSID2020630","7681-49-4","EX000582","IUF, NOG, NPC4",0.02743,20,7
+"1631","Sodium fluoride","DTXSID2020630","7681-49-4","EX000582","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1632","Sodium fluoride","DTXSID2020630","7681-49-4","EX000582","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1633","Sodium perchlorate","DTXSID1034185","7601-89-0","EX000583","IUF, Proliferation, NPC1",0.02743,20,7
+"1634","Sodium perchlorate","DTXSID1034185","7601-89-0","EX000583","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1635","Sodium perchlorate","DTXSID1034185","7601-89-0","EX000583","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1636","Sodium perchlorate","DTXSID1034185","7601-89-0","EX000583","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1637","Sodium perchlorate","DTXSID1034185","7601-89-0","EX000583","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1638","Sodium perchlorate","DTXSID1034185","7601-89-0","EX000583","IUF, NOG, NPC4",0.02743,20,7
+"1639","Sodium perchlorate","DTXSID1034185","7601-89-0","EX000583","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1640","Sodium perchlorate","DTXSID1034185","7601-89-0","EX000583","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1641","Tembotrione","DTXSID5047037","335104-84-2","EX000584","IUF, Proliferation, NPC1",0.02743,20,7
+"1642","Tembotrione","DTXSID5047037","335104-84-2","EX000584","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1643","Tembotrione","DTXSID5047037","335104-84-2","EX000584","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1644","Tembotrione","DTXSID5047037","335104-84-2","EX000584","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1645","Tembotrione","DTXSID5047037","335104-84-2","EX000584","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1646","Tembotrione","DTXSID5047037","335104-84-2","EX000584","IUF, NOG, NPC4",0.02743,20,7
+"1647","Tembotrione","DTXSID5047037","335104-84-2","EX000584","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1648","Tembotrione","DTXSID5047037","335104-84-2","EX000584","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1649","Terbutaline hemisulfate","DTXSID3045437","23031-32-5","EX000585","IUF, Proliferation, NPC1",0.02743,20,7
+"1650","Terbutaline hemisulfate","DTXSID3045437","23031-32-5","EX000585","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1651","Terbutaline hemisulfate","DTXSID3045437","23031-32-5","EX000585","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1652","Terbutaline hemisulfate","DTXSID3045437","23031-32-5","EX000585","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1653","Terbutaline hemisulfate","DTXSID3045437","23031-32-5","EX000585","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1654","Terbutaline hemisulfate","DTXSID3045437","23031-32-5","EX000585","IUF, NOG, NPC4",0.02743,20,7
+"1655","Terbutaline hemisulfate","DTXSID3045437","23031-32-5","EX000585","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1656","Terbutaline hemisulfate","DTXSID3045437","23031-32-5","EX000585","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1657","Thiacloprid","DTXSID7034961","111988-49-9","EX000586","IUF, Proliferation, NPC1",0.02743,20,7
+"1658","Thiacloprid","DTXSID7034961","111988-49-9","EX000586","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1659","Thiacloprid","DTXSID7034961","111988-49-9","EX000586","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1660","Thiacloprid","DTXSID7034961","111988-49-9","EX000586","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1661","Thiacloprid","DTXSID7034961","111988-49-9","EX000586","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1662","Thiacloprid","DTXSID7034961","111988-49-9","EX000586","IUF, NOG, NPC4",0.02743,20,7
+"1663","Thiacloprid","DTXSID7034961","111988-49-9","EX000586","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1664","Thiacloprid","DTXSID7034961","111988-49-9","EX000586","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1665","Thiamethoxam","DTXSID2034962","153719-23-4","EX000587","IUF, Proliferation, NPC1",0.02743,20,7
+"1666","Thiamethoxam","DTXSID2034962","153719-23-4","EX000587","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1667","Thiamethoxam","DTXSID2034962","153719-23-4","EX000587","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1668","Thiamethoxam","DTXSID2034962","153719-23-4","EX000587","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1669","Thiamethoxam","DTXSID2034962","153719-23-4","EX000587","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1670","Thiamethoxam","DTXSID2034962","153719-23-4","EX000587","IUF, NOG, NPC4",0.02743,20,7
+"1671","Thiamethoxam","DTXSID2034962","153719-23-4","EX000587","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1672","Thiamethoxam","DTXSID2034962","153719-23-4","EX000587","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1673","Trichlorfon","DTXSID0021389","52-68-6","EX000588","IUF, Proliferation, NPC1",0.02743,20,7
+"1674","Trichlorfon","DTXSID0021389","52-68-6","EX000588","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1675","Trichlorfon","DTXSID0021389","52-68-6","EX000588","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1676","Trichlorfon","DTXSID0021389","52-68-6","EX000588","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1677","Trichlorfon","DTXSID0021389","52-68-6","EX000588","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1678","Trichlorfon","DTXSID0021389","52-68-6","EX000588","IUF, NOG, NPC4",0.02743,20,7
+"1679","Trichlorfon","DTXSID0021389","52-68-6","EX000588","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1680","Trichlorfon","DTXSID0021389","52-68-6","EX000588","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1681","Triethyltin bromide","DTXSID9040712","2767-54-6","EX000589","IUF, Proliferation, NPC1",0.02743,20,7
+"1682","Triethyltin bromide","DTXSID9040712","2767-54-6","EX000589","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1683","Triethyltin bromide","DTXSID9040712","2767-54-6","EX000589","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1684","Triethyltin bromide","DTXSID9040712","2767-54-6","EX000589","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1685","Triethyltin bromide","DTXSID9040712","2767-54-6","EX000589","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1686","Triethyltin bromide","DTXSID9040712","2767-54-6","EX000589","IUF, NOG, NPC4",0.02743,20,7
+"1687","Triethyltin bromide","DTXSID9040712","2767-54-6","EX000589","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1688","Triethyltin bromide","DTXSID9040712","2767-54-6","EX000589","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1689","Tri-o-cresyl phosphate","DTXSID6032192","78-30-8","EX000590","IUF, Proliferation, NPC1",0.02743,20,7
+"1690","Tri-o-cresyl phosphate","DTXSID6032192","78-30-8","EX000590","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1691","Tri-o-cresyl phosphate","DTXSID6032192","78-30-8","EX000590","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1692","Tri-o-cresyl phosphate","DTXSID6032192","78-30-8","EX000590","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1693","Tri-o-cresyl phosphate","DTXSID6032192","78-30-8","EX000590","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1694","Tri-o-cresyl phosphate","DTXSID6032192","78-30-8","EX000590","IUF, NOG, NPC4",0.02743,20,7
+"1695","Tri-o-cresyl phosphate","DTXSID6032192","78-30-8","EX000590","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1696","Tri-o-cresyl phosphate","DTXSID6032192","78-30-8","EX000590","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1697","Triphenyl phosphate","DTXSID1021952","115-86-6","EX000591","IUF, Proliferation, NPC1",0.02743,20,7
+"1698","Triphenyl phosphate","DTXSID1021952","115-86-6","EX000591","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1699","Triphenyl phosphate","DTXSID1021952","115-86-6","EX000591","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1700","Triphenyl phosphate","DTXSID1021952","115-86-6","EX000591","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1701","Triphenyl phosphate","DTXSID1021952","115-86-6","EX000591","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1702","Triphenyl phosphate","DTXSID1021952","115-86-6","EX000591","IUF, NOG, NPC4",0.02743,20,7
+"1703","Triphenyl phosphate","DTXSID1021952","115-86-6","EX000591","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1704","Triphenyl phosphate","DTXSID1021952","115-86-6","EX000591","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1705","Tris(1,3-dichloro-2-propyl) phosphate","DTXSID9026261","13674-87-8","EX000592","IUF, Proliferation, NPC1",0.02743,20,7
+"1706","Tris(1,3-dichloro-2-propyl) phosphate","DTXSID9026261","13674-87-8","EX000592","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1707","Tris(1,3-dichloro-2-propyl) phosphate","DTXSID9026261","13674-87-8","EX000592","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1708","Tris(1,3-dichloro-2-propyl) phosphate","DTXSID9026261","13674-87-8","EX000592","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1709","Tris(1,3-dichloro-2-propyl) phosphate","DTXSID9026261","13674-87-8","EX000592","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1710","Tris(1,3-dichloro-2-propyl) phosphate","DTXSID9026261","13674-87-8","EX000592","IUF, NOG, NPC4",0.02743,20,7
+"1711","Tris(1,3-dichloro-2-propyl) phosphate","DTXSID9026261","13674-87-8","EX000592","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1712","Tris(1,3-dichloro-2-propyl) phosphate","DTXSID9026261","13674-87-8","EX000592","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1713","Tris(2-butoxyethyl) phosphate","DTXSID5021758","78-51-3","EX000593","IUF, Proliferation, NPC1",0.02743,20,7
+"1714","Tris(2-butoxyethyl) phosphate","DTXSID5021758","78-51-3","EX000593","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1715","Tris(2-butoxyethyl) phosphate","DTXSID5021758","78-51-3","EX000593","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1716","Tris(2-butoxyethyl) phosphate","DTXSID5021758","78-51-3","EX000593","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1717","Tris(2-butoxyethyl) phosphate","DTXSID5021758","78-51-3","EX000593","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1718","Tris(2-butoxyethyl) phosphate","DTXSID5021758","78-51-3","EX000593","IUF, NOG, NPC4",0.02743,20,7
+"1719","Tris(2-butoxyethyl) phosphate","DTXSID5021758","78-51-3","EX000593","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1720","Tris(2-butoxyethyl) phosphate","DTXSID5021758","78-51-3","EX000593","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1721","Tris(2-chloroethyl) phosphate","DTXSID5021411","115-96-8","EX000594","IUF, Proliferation, NPC1",0.02743,20,7
+"1722","Tris(2-chloroethyl) phosphate","DTXSID5021411","115-96-8","EX000594","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1723","Tris(2-chloroethyl) phosphate","DTXSID5021411","115-96-8","EX000594","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1724","Tris(2-chloroethyl) phosphate","DTXSID5021411","115-96-8","EX000594","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1725","Tris(2-chloroethyl) phosphate","DTXSID5021411","115-96-8","EX000594","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1726","Tris(2-chloroethyl) phosphate","DTXSID5021411","115-96-8","EX000594","IUF, NOG, NPC4",0.02743,20,7
+"1727","Tris(2-chloroethyl) phosphate","DTXSID5021411","115-96-8","EX000594","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1728","Tris(2-chloroethyl) phosphate","DTXSID5021411","115-96-8","EX000594","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1729","Chlorpyrifos oxon","DTXSID1038666","5598-15-2","EX000595","EPA, MEA NFA",0.03,30,7
+"1730","Chlorpyrifos","DTXSID4020458","2921-88-2","EX000596","EPA, MEA NFA",0.03,30,7
+"1731","Saccharin","DTXSID5021251","81-07-2","EX000665","IUF, Proliferation, NPC1",0.13717,100,7
+"1732","Saccharin","DTXSID5021251","81-07-2","EX000665","IUF, Migration, radial glia, NPC2",0.02743,20,7
+"1733","Saccharin","DTXSID5021251","81-07-2","EX000665","IUF, Migration, neuronal, NPC2",0.02743,20,7
+"1734","Saccharin","DTXSID5021251","81-07-2","EX000665","IUF, Migration, oligodendrocyte, NPC2",0.02743,20,7
+"1735","Saccharin","DTXSID5021251","81-07-2","EX000665","IUF, Neuron Differentiation, NPC3",0.02743,20,7
+"1736","Saccharin","DTXSID5021251","81-07-2","EX000665","IUF, NOG, NPC4",0.02743,20,7
+"1737","Saccharin","DTXSID5021251","81-07-2","EX000665","IUF, Oligodendrocyte Differentiation, NPC5",0.02743,20,7
+"1738","Saccharin","DTXSID5021251","81-07-2","EX000665","IUF, Cytotoxicity Measures, NPC2-5",0.02743,20,7
+"1739","Bisindolylmaleimide I","DTXSID50157932","133052-90-1","MEA20201109A3","EPA, MEA NFA",0.01,10,7
+"1740","L-Domoic acid","DTXSID20274180","14277-97-5","MEA20201109A4","EPA, MEA NFA",0.01,10,7
+"1741","Acetaminophen","DTXSID2020006","103-90-2","MEA20201109A7","EPA, MEA NFA",0.03,30,7
+"1742","Acetaminophen","DTXSID2020006","103-90-2","MEA20201109A8","EPA, MEA NFA",0.03,30,7
+"1743","Bisphenol A","DTXSID7020182","80-05-7","MEA20201109A9","EPA, MEA NFA",0.03,30,7
+"1744","S-Bioallethrin","DTXSID2039336","28434-00-6","TP0001649B01","EPA, MEA NFA",0.03,20,7
+"1745","Mancozeb","DTXSID0034695","8018-01-7","TP0001649B02","EPA, MEA NFA",0.015,10,7
+"1746","D-Mannitol","DTXSID1023235","69-65-8","TP0001649B08","EPA, MEA NFA",0.03,20,7
+"1747","Boscalid","DTXSID6034392","188425-85-6","TP0001649B09","EPA, MEA NFA",0.03,20,7
+"1748","Glycerol","DTXSID9020663","56-81-5","TP0001649C06","EPA, MEA NFA",0.03,20,7
+"1749","Tributyltin chloride","DTXSID3027403","1461-22-9","TP0001649C09","EPA, MEA NFA",3e-04,20,11
+"1750","Methimazole","DTXSID4020820","60-56-0","TP0001649D01","EPA, MEA NFA",0.03,20,7
+"1751","Tributyltin methacrylate","DTXSID9035204","2155-70-6","TP0001649D04","EPA, MEA NFA",3e-04,20,11
+"1752","Erythromycin","DTXSID4022991","114-07-8","TP0001649D07","EPA, MEA NFA",0.0075,5,7
+"1753","Spirodiclofen","DTXSID6034928","148477-71-8","TP0001649D12","EPA, MEA NFA",0.03,20,7
+"1754","Tetracycline","DTXSID7023645","60-54-8","TP0001649E03","EPA, MEA NFA",0.03,20,7
+"1755","Thiacloprid","DTXSID7034961","111988-49-9","TP0001649E07","EPA, MEA NFA",0.03,20,7
+"1756","Thiamethoxam","DTXSID2034962","153719-23-4","TP0001649E10","EPA, MEA NFA",0.03,20,7
+"1757","Cyfluthrin","DTXSID5035957","68359-37-5","TP0001649F02","EPA, MEA NFA",0.03,20,7
+"1758","Flufenacet","DTXSID2032552","142459-58-3","TP0001649F04","EPA, MEA NFA",0.03,20,7
+"1759","Disulfoton","DTXSID0022018","298-04-4","TP0001649F06","EPA, MEA NFA",0.03,20,7
+"1760","Clothianidin","DTXSID2034465","210880-92-5","TP0001649F07","EPA, MEA NFA",0.03,20,7
+"1761","Allethrin","DTXSID8035180","584-79-2","TP0001649F12","EPA, MEA NFA",0.03,20,7
+"1762","Aspirin","DTXSID5020108","50-78-2","TP0001649G04","EPA, MEA NFA",0.03,20,7
+"1763","Endosulfan","DTXSID1020560","115-29-7","TP0001649G06","EPA, MEA NFA",0.03,20,7
+"1764","Kepone","DTXSID1020770","143-50-0","TP0001649G12","EPA, MEA NFA",0.03,20,7
+"1765","Rotenone","DTXSID6021248","83-79-4","TP0001649H01","EPA, MEA NFA",1e-04,20,12
+"1766","Cymoxanil","DTXSID6032358","57966-95-7","TP0001649H09","EPA, MEA NFA",0.03,20,7
+"1767","Etofenprox","DTXSID9032610","80844-07-1","TP0001649H10","EPA, MEA NFA",0.03,20,7
+"1768","Acephate","DTXSID8023846","30560-19-1","TT0000177A04","EPA, MEA NFA",0.1,100,7
+"1769","Acephate","DTXSID8023846","30560-19-1","TT0000177A04","EPA, NOG, rat",0.001,100,11
+"1770","Acephate","DTXSID8023846","30560-19-1","TT0000177A04","EPA, Synaptogenesis, rat",0.01,100,NA
+"1771","Acephate","DTXSID8023846","30560-19-1","TT0000177A04","EPA, NOG, hN2",0.001,100,11
+"1772","Acephate","DTXSID8023846","30560-19-1","TT0000177A04","EPA, Apoptosis, hNP1",0.001,100,11
+"1773","Acephate","DTXSID8023846","30560-19-1","TT0000177A04","EPA, Proliferation, hNP1",0.001,100,11
+"1774","Methamidophos","DTXSID6024177","10265-92-6","TT0000177B02","EPA, MEA NFA",0.1,100,7
+"1775","Methamidophos","DTXSID6024177","10265-92-6","TT0000177B02","EPA, NOG, rat",0.001,100,11
+"1776","Methamidophos","DTXSID6024177","10265-92-6","TT0000177B02","EPA, Synaptogenesis, rat",0.01,100,NA
+"1777","Methamidophos","DTXSID6024177","10265-92-6","TT0000177B02","EPA, NOG, hN2",0.001,100,11
+"1778","Methamidophos","DTXSID6024177","10265-92-6","TT0000177B02","EPA, Apoptosis, hNP1",0.001,100,11
+"1779","Methamidophos","DTXSID6024177","10265-92-6","TT0000177B02","EPA, Proliferation, hNP1",0.001,100,11
+"1780","Malaoxon","DTXSID9020790","1634-78-2","TT0000177B03","EPA, MEA NFA",0.1,100,7
+"1781","Malaoxon","DTXSID9020790","1634-78-2","TT0000177B03","EPA, NOG, rat",0.001,100,11
+"1782","Malaoxon","DTXSID9020790","1634-78-2","TT0000177B03","EPA, Synaptogenesis, rat",0.001,10,NA
+"1783","Malaoxon","DTXSID9020790","1634-78-2","TT0000177B03","EPA, NOG, hN2",0.001,100,11
+"1784","Malaoxon","DTXSID9020790","1634-78-2","TT0000177B03","EPA, Apoptosis, hNP1",0.001,100,11
+"1785","Malaoxon","DTXSID9020790","1634-78-2","TT0000177B03","EPA, Proliferation, hNP1",0.001,100,11
+"1786","Omethoate","DTXSID4037580","1113-02-6","TT0000177C04","EPA, MEA NFA",0.1,100,7
+"1787","Omethoate","DTXSID4037580","1113-02-6","TT0000177C04","EPA, NOG, rat",0.001,100,11
+"1788","Omethoate","DTXSID4037580","1113-02-6","TT0000177C04","EPA, Synaptogenesis, rat",0.01,100,NA
+"1789","Omethoate","DTXSID4037580","1113-02-6","TT0000177C04","EPA, NOG, hN2",0.001,100,11
+"1790","Omethoate","DTXSID4037580","1113-02-6","TT0000177C04","EPA, Apoptosis, hNP1",0.001,100,11
+"1791","Omethoate","DTXSID4037580","1113-02-6","TT0000177C04","EPA, Proliferation, hNP1",0.001,100,11
+"1792","Malathion","DTXSID4020791","121-75-5","TT0000177D02","EPA, MEA NFA",0.1,100,7
+"1793","Malathion","DTXSID4020791","121-75-5","TT0000177D02","EPA, NOG, rat",0.001,100,11
+"1794","Malathion","DTXSID4020791","121-75-5","TT0000177D02","EPA, Synaptogenesis, rat",0.01,100,NA
+"1795","Malathion","DTXSID4020791","121-75-5","TT0000177D02","EPA, NOG, hN2",0.001,100,11
+"1796","Malathion","DTXSID4020791","121-75-5","TT0000177D02","EPA, Apoptosis, hNP1",0.001,100,11
+"1797","Malathion","DTXSID4020791","121-75-5","TT0000177D02","EPA, Proliferation, hNP1",0.001,100,11
+"1798","Chlorpyrifos","DTXSID4020458","2921-88-2","TT0000177E02","EPA, MEA NFA",0.1,100,7
+"1799","Chlorpyrifos","DTXSID4020458","2921-88-2","TT0000177E02","EPA, NOG, rat",0.001,100,11
+"1800","Chlorpyrifos","DTXSID4020458","2921-88-2","TT0000177E02","EPA, Synaptogenesis, rat",0.01,100,NA
+"1801","Chlorpyrifos","DTXSID4020458","2921-88-2","TT0000177E02","EPA, Apoptosis, hNP1",0.001,100,11
+"1802","Chlorpyrifos","DTXSID4020458","2921-88-2","TT0000177E02","EPA, Proliferation, hNP1",0.001,100,11
+"1803","Trichlorfon","DTXSID0021389","52-68-6","TT0000177F01","EPA, MEA NFA",0.1,100,7
+"1804","Trichlorfon","DTXSID0021389","52-68-6","TT0000177F01","EPA, NOG, rat",0.001,100,11
+"1805","Trichlorfon","DTXSID0021389","52-68-6","TT0000177F01","EPA, Synaptogenesis, rat",0.01,100,NA
+"1806","Trichlorfon","DTXSID0021389","52-68-6","TT0000177F01","EPA, Apoptosis, hNP1",0.001,100,11
+"1807","Trichlorfon","DTXSID0021389","52-68-6","TT0000177F01","EPA, Proliferation, hNP1",0.001,100,11
+"1808","Chlorpyrifos oxon","DTXSID1038666","5598-15-2","TT0000177G02","EPA, MEA NFA",0.1,100,7
+"1809","Chlorpyrifos oxon","DTXSID1038666","5598-15-2","TT0000177G02","EPA, NOG, rat",0.001,100,11
+"1810","Chlorpyrifos oxon","DTXSID1038666","5598-15-2","TT0000177G02","EPA, Synaptogenesis, rat",0.01,100,NA
+"1811","Chlorpyrifos oxon","DTXSID1038666","5598-15-2","TT0000177G02","EPA, Apoptosis, hNP1",0.003,100,10
+"1812","Chlorpyrifos oxon","DTXSID1038666","5598-15-2","TT0000177G02","EPA, Proliferation, hNP1",0.003,100,10
+"1813","Diazinon","DTXSID9020407","333-41-5","TT0000177H01","EPA, MEA NFA",0.1,100,7
+"1814","Diazinon","DTXSID9020407","333-41-5","TT0000177H01","EPA, NOG, rat",0.001,100,11
+"1815","Diazinon","DTXSID9020407","333-41-5","TT0000177H01","EPA, Synaptogenesis, rat",0.01,100,NA
+"1816","Diazinon","DTXSID9020407","333-41-5","TT0000177H01","EPA, Apoptosis, hNP1",0.001,100,11
+"1817","Diazinon","DTXSID9020407","333-41-5","TT0000177H01","EPA, Proliferation, hNP1",0.001,100,11
+"1818","Dimethoate","DTXSID7020479","60-51-5","TT0000177H02","EPA, MEA NFA",0.1,100,7
+"1819","Dimethoate","DTXSID7020479","60-51-5","TT0000177H02","EPA, NOG, rat",0.001,100,11
+"1820","Dimethoate","DTXSID7020479","60-51-5","TT0000177H02","EPA, Synaptogenesis, rat",0.01,100,NA
+"1821","Dimethoate","DTXSID7020479","60-51-5","TT0000177H02","EPA, Apoptosis, hNP1",0.001,100,11
+"1822","Dimethoate","DTXSID7020479","60-51-5","TT0000177H02","EPA, Proliferation, hNP1",0.001,100,11

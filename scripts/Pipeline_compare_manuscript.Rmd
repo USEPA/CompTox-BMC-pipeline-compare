@@ -1,0 +1,2618 @@
+---
+title: "Pipeline Comparison manuscript; Carstens et al. 2025"
+author: "Kelly E. Carstens"
+date: "April 11, 2025"
+output: 
+  html_document:
+    code_folding: hide
+    collapsed: yes
+    df_print: paged
+    lightbox: no
+    number_sections: yes
+    self_contained: yes
+    thumbnails: no
+    toc: yes
+    toc_float: yes
+  pdf_document:
+    toc: yes
+editor_options: 
+  chunk_output_type: console
+  markdown: 
+    wrap: 72
+---
+
+```{r setup, warning=FALSE, message=FALSE, echo=FALSE}
+
+knitr::opts_chunk$set(echo=FALSE)
+
+library(data.table)
+library(tcpl)
+library(openxlsx)
+library(ggplot2)
+library(ggpmisc)
+library(ggpubr)
+library(cowplot)
+library(Metrics)
+library(dplyr)
+
+```
+
+# Load data {.tabset .tabset-fade .tabset-pills}
+
+## Save raw data
+Raw concentration-response data were saved from level 0 of ToxCast invitrodb v4.0 and sent to collaborators for analysis in the respective pipelines.
+
+```{r, warning=FALSE, echo=FALSE}
+
+# load("source/ToxCast_lvl0_sc_mc_invitrodb_v4_0_16Feb23.Rdata")
+
+```
+
+## Load data from each pipeline
+
+### ToxCast
+
+```{r, warning=FALSE, echo=FALSE}
+#-----------------------------------------------------------------------------------#
+# Load mc data from 'prod_internal_invitrodb_v4_2' database and add flags to mc5 data
+#-----------------------------------------------------------------------------------#
+
+tcplConf(user="_dataminer", pass="pass",
+         db="prod_internal_invitrodb_v4_2", drvr="MySQL", host="ccte-mysql-res.dmap-prod.aws.epa.gov")
+tcplConfList()
+
+# # Load mc data
+# neuro.asids <- c(20,31,30,27) #DNT assay asids
+# neuro.assays <- tcplLoadAeid(val=neuro.asids, fld='asid',add.fld='acid')
+# neuro.assays <- neuro.assays[!grep("acute",aenm),] # remove acute endpoints
+# 
+# mc1.neuro <- tcplPrepOtpt(tcplLoadData(lvl=1,type='mc', fld='acid',val=neuro.assays$acid))
+# mc3.neuro <- tcplPrepOtpt(tcplLoadData(lvl=3, type='mc',fld='aeid',val=neuro.assays$aeid))
+# mc5.neuro <- tcplPrepOtpt(tcplLoadData(lvl=5,type='mc', fld='aeid',val=neuro.assays$aeid, add.fld=T))
+# 
+# mc6 <- tcplPrepOtpt(tcplLoadData(lvl=6, fld='m4id', val=mc5.neuro$m4id, type='mc'))
+# setDT(mc6)
+# mc6_mthds <- mc6[ , .( mc6_mthd_id = paste(mc6_mthd_id, collapse=",")), by = m4id]
+# mc6_flags <- mc6[ , .( flag = paste(flag, collapse=";")), by = m4id]
+# mc5.neuro$mc6_flags <- mc6_mthds$mc6_mthd_id[match(mc5.neuro$m4id, mc6_mthds$m4id)]
+# mc5.neuro[, flag.length := ifelse(!is.na(mc6_flags), count.fields(textConnection(mc6_flags), sep =','), NA)]
+# 
+# save(mc1.neuro,
+#      mc3.neuro,
+#      mc5.neuro,
+#      neuro.assays,
+#      file="./source/mc_tcpl_neuro_21Oct24_invitrodb_v4_2.RData")
+
+load(file="./source/mc_tcpl_neuro_21Oct24_invitrodb_V4_2.RData")
+
+# Modify hitc to binary with criteria hitc >= 0.9 == 1
+mc5.neuro[, hitc := ifelse(hitcall>=0.9,1,0)] # replace hitc col with binary hitcall
+
+# add coarse filters to toxcast data
+mc5_filter <- function(df) {
+df[, use.me := 0]
+df[hitc==1 & flag.length < 4, use.me := 1]
+df[hitc==1 & is.na(flag.length), use.me := 1]
+df[hitc==1 & flag.length >= 4, use.me := 0]
+df[fitc %in% c(36), use.me := 0]
+df[hitc==-1, use.me := 0] # make hitc interpretable as a positive sum
+df[use.me==0, ac50 := as.numeric(NA)]
+df[use.me==0, hitc := 0]
+df[hitc==0, ac50 := as.numeric(NA)]
+}
+
+table(mc5.neuro[hitc==1, flag.length])
+mc5.neuro <- mc5_filter(mc5.neuro)
+table(mc5.neuro[hitc==1, flag.length])
+
+# Data cleaning
+mc5.neuro[hitc==0, bmd := NA]
+mc5.neuro[hitc==0, bmdl := NA]
+mc5.neuro[hitc==0, bmdu := NA]
+mc5.neuro[hitc==0, acc := NA]
+mc5.neuro[hitc==0, ac50 := NA]
+mc5.neuro[, max_conc := conc_max] # consistent naming
+
+# Update CDI cell naming so it's consistent with invitrodb v4.2
+mc5.neuro[aenm %in% "CCTE_Mundy_HCI_iCellGluta_NOG_BPCount", aenm := "CCTE_Mundy_HCI_CDI_NOG_BPCount"]
+mc5.neuro[aenm %in% "CCTE_Mundy_HCI_iCellGluta_NOG_NeuriteCount", aenm := "CCTE_Mundy_HCI_CDI_NOG_NeuriteCount"]
+mc5.neuro[aenm %in% "CCTE_Mundy_HCI_iCellGluta_NOG_NeuriteLength", aenm := "CCTE_Mundy_HCI_CDI_NOG_NeuriteLength"]
+mc5.neuro[aenm %in% "CCTE_Mundy_HCI_iCellGluta_NOG_NeuronCount", aenm := "CCTE_Mundy_HCI_CDI_NOG_NeuronCount"]
+
+# Update synap names to old string
+neuro.assays$aenm <- gsub("Synap_Neur","Synap&Neur",neuro.assays$aenm)
+mc5.neuro$aenm <- gsub("Synap_Neur","Synap&Neur",mc5.neuro$aenm)
+
+# mc3
+mc3.neuro[aenm %in% "CCTE_Mundy_HCI_iCellGluta_NOG_BPCount", aenm := "CCTE_Mundy_HCI_CDI_NOG_BPCount"]
+mc3.neuro[aenm %in% "CCTE_Mundy_HCI_iCellGluta_NOG_NeuriteCount", aenm := "CCTE_Mundy_HCI_CDI_NOG_NeuriteCount"]
+mc3.neuro[aenm %in% "CCTE_Mundy_HCI_iCellGluta_NOG_NeuriteLength", aenm := "CCTE_Mundy_HCI_CDI_NOG_NeuriteLength"]
+mc3.neuro[aenm %in% "CCTE_Mundy_HCI_iCellGluta_NOG_NeuronCount", aenm := "CCTE_Mundy_HCI_CDI_NOG_NeuronCount"]
+unique(mc3.neuro$aenm) 
+
+# update synap names to old string
+neuro.assays$aenm <- gsub("Synap_Neur","Synap&Neur",neuro.assays$aenm)
+mc3.neuro$aenm <- gsub("Synap_Neur","Synap&Neur",mc3.neuro$aenm)
+# also for acnm as a QC check
+mc3.neuro[acnm %in% "CCTE_Mundy_HCI_iCellGluta_NOG_BPCount", acnm := "CCTE_Mundy_HCI_CDI_NOG_BPCount"]
+mc3.neuro[acnm %in% "CCTE_Mundy_HCI_iCellGluta_NOG_NeuriteCount", acnm := "CCTE_Mundy_HCI_CDI_NOG_NeuriteCount"]
+mc3.neuro[acnm %in% "CCTE_Mundy_HCI_iCellGluta_NOG_NeuriteLength", acnm := "CCTE_Mundy_HCI_CDI_NOG_NeuriteLength"]
+mc3.neuro[acnm %in% "CCTE_Mundy_HCI_iCellGluta_NOG_NeuronCount", acnm := "CCTE_Mundy_HCI_CDI_NOG_NeuronCount"]
+unique(mc3.neuro$acnm) 
+# update synap names to old string
+mc3.neuro$acnm <- gsub("Synap_Neur","Synap&Neur",mc3.neuro$acnm)
+
+#mc1
+mc1.neuro[acnm %in% "CCTE_Mundy_HCI_iCellGluta_NOG_BPCount", acnm := "CCTE_Mundy_HCI_CDI_NOG_BPCount"]
+mc1.neuro[acnm %in% "CCTE_Mundy_HCI_iCellGluta_NOG_NeuriteCount", acnm := "CCTE_Mundy_HCI_CDI_NOG_NeuriteCount"]
+mc1.neuro[acnm %in% "CCTE_Mundy_HCI_iCellGluta_NOG_NeuriteLength", acnm := "CCTE_Mundy_HCI_CDI_NOG_NeuriteLength"]
+mc1.neuro[acnm %in% "CCTE_Mundy_HCI_iCellGluta_NOG_NeuronCount", acnm := "CCTE_Mundy_HCI_CDI_NOG_NeuronCount"]
+unique(mc1.neuro$acnm) 
+# update synap names to old string
+neuro.assays$acnm <- gsub("Synap_Neur","Synap&Neur",neuro.assays$acnm)
+mc1.neuro$acnm <- gsub("Synap_Neur","Synap&Neur",mc1.neuro$acnm)
+
+# remove solvent control data from mc5
+mc5.tox <- mc5.neuro[!is.na(chnm),] # remove solvent controls
+
+# load assay groups
+assay.tbl <- as.data.table(read.xlsx('input/aeid_tbl_dnt_add_cyto_July24.xlsx')) #  note that we are only going to use ldh as the cyto endpoint to match what arif did
+
+rm(mc6, mc6_flags, mc6_mthds)
+
+```
+
+#### Save tcpl methods
+
+```{r, echo=FALSE}
+
+# methods.mc <- function(aeids, type.in) {
+#   #acid
+#   mc2_mthds <- tcplMthdLoad(2,aeids$acid, type.in)
+#   mc2_mthds_agg <- aggregate(mthd_id ~ acid, mc2_mthds, toString)
+#   mc2_list <- tcplMthdList(lvl=2, type=type.in)
+#   mc2_mthds$mc2_desc <- mc2_list$mc2_mthd[match(mc2_mthds$mthd_id, mc2_list$mc2_mthd_id)]
+#   mc2_mthds_agg2 <- aggregate(mc2_desc ~ acid, mc2_mthds, toString)
+#   mc2_mthds_agg$mc2_desc <- mc2_mthds_agg2$mc2_desc[match(mc2_mthds_agg$acid, mc2_mthds_agg2$acid)]
+#   setnames(mc2_mthds_agg, "mthd_id", "mc2_mthd_id")
+# 
+#   #aeid
+#   mc3_mthds <- tcplMthdLoad(3,aeids$aeid, type.in)
+#   mc3_mthds_agg <- aggregate(mthd_id ~ aeid, mc3_mthds, toString)
+#   mc3_list <- tcplMthdList(lvl=3, type=type.in)
+#   mc3_mthds$mc3_desc <- mc3_list$mc3_mthd[match(mc3_mthds$mthd_id, mc3_list$mc3_mthd_id)]
+#   mc3_mthds_agg2 <- aggregate(mc3_desc ~ aeid, mc3_mthds, toString)
+#   mc3_mthds_agg$mc3_desc <- mc3_mthds_agg2$mc3_desc[match(mc3_mthds_agg$aeid, mc3_mthds_agg2$aeid)]
+#   setnames(mc3_mthds_agg, "mthd_id", "mc3_mthd_id")
+# 
+#   mc4_mthds <- tcplMthdLoad(4,aeids$aeid, type.in)
+#   mc4_mthds_agg <- aggregate(mthd_id ~ aeid, mc4_mthds, toString)
+#   mc4_list <- tcplMthdList(lvl=4, type=type.in)
+#   mc4_mthds$mc4_desc <- mc4_list$mc4_mthd[match(mc4_mthds$mthd_id, mc4_list$mc4_mthd_id)]
+#   mc4_mthds_agg2 <- aggregate(mc4_desc ~ aeid, mc4_mthds, toString)
+#   mc4_mthds_agg$mc4_desc <- mc4_mthds_agg2$mc4_desc[match(mc4_mthds_agg$aeid, mc4_mthds_agg2$aeid)]
+#   setnames(mc4_mthds_agg, "mthd_id", "mc4_mthd_id")
+# 
+#   mc5_mthds <- tcplMthdLoad(5,aeids$aeid, type.in)
+#   mc5_mthds_agg <- aggregate(mthd_id ~ aeid, mc5_mthds, toString)
+#   mc5_list <- tcplMthdList(lvl=5, type=type.in)
+#   mc5_mthds$mc5_desc <- mc5_list$mc5_mthd[match(mc5_mthds$mthd_id, mc5_list$mc5_mthd_id)]
+#   mc5_mthds_agg2 <- aggregate(mc5_desc ~ aeid, mc5_mthds, toString)
+#   mc5_mthds_agg$mc5_desc <- mc5_mthds_agg2$mc5_desc[match(mc5_mthds_agg$aeid, mc5_mthds_agg2$aeid)]
+#   setnames(mc5_mthds_agg, "mthd_id", "mc5_mthd_id")
+# 
+#   mc6_mthds <- tcplMthdLoad(6,aeids$aeid, type.in)
+#   mc6_mthds_agg <- aggregate(mthd_id ~ aeid, mc6_mthds, toString)
+#   mc6_list <- tcplMthdList(lvl=6, type=type.in)
+#   mc6_mthds$mc6_desc <- mc6_list$mc6_mthd[match(mc6_mthds$mthd_id, mc6_list$mc6_mthd_id)]
+#   mc6_mthds_agg2 <- aggregate(mc6_desc ~ aeid, mc6_mthds, toString)
+#   mc6_mthds_agg$mc6_desc <- mc6_mthds_agg2$mc6_desc[match(mc6_mthds_agg$aeid, mc6_mthds_agg2$aeid)]
+#   setnames(mc6_mthds_agg, "mthd_id", "mc6_mthd_id")
+# 
+#   acid.methods <- merge(aeids, mc2_mthds_agg,by.x = "acid", by.y = "acid")
+# 
+#   mthd36 <- merge (merge( merge(mc3_mthds_agg, mc4_mthds_agg, by = "aeid", all = TRUE ), mc5_mthds_agg, by = "aeid", all = TRUE ), mc6_mthds_agg, by = "aeid", all = TRUE )
+#   methods <- merge(acid.methods[,c('aeid','acid','mc2_mthd_id','mc2_desc')], mthd36,by.x = "aeid", by.y = "aeid")
+#   methods <- merge(aeids[, c('aenm','aeid')],  methods, by='aeid')
+# }
+# 
+# neuro.assays2 <- neuro.assays[aeid %in% mc5.neuro$aeid,]
+# 
+# methods.tbl <- methods.mc(aeids= neuro.assays2, type.in="mc")
+# 
+# write.csv(methods.tbl,'output/tcpl_methods_invitrodb_21oct24.csv')
+
+```
+
+### Load DNT DIVER Hill/ Curvep data from Jui-hua
+
+Note from Jui-hua: To find the BMC (or ACC) of active, use
+hit_confidence > 0.5 and then look for POD_med column. POD_cil is the
+lower-bound confidence interval. To convert the value to um, you can do
+10\^value\*1000000. She also consulted with Fred. He said that the BMCL
+using tcplfit2 is closer to lower-bound 90% confidence interval, not
+95% confidence interval, which is the default in the DNT-DIVER.
+
+#### Hill
+
+```{r, warning=FALSE, echo=FALSE}
+
+# Load results from Jui-Hua
+div1 <- as.data.table(readRDS("./source/DNT_DIVER/epa_v1_bmcrun_v1_CCTE_Shafer_MEA_down_hill_bmc_out.rds")) # EPA MEA endpoint in the down direction; HILL
+div1[, direction := "down"]
+div2 <- as.data.table(readRDS("./source/DNT_DIVER/epa_v1_bmcrun_v1_CCTE_Mundy_HCI_hill_bmc_out.rds")) # EPA HCI endpoints; HILL
+div3 <- as.data.table(readRDS("./source/DNT_DIVER/epa_v1_bmcrun_v1_CCTE_Shafer_MEA_up_hill_bmc_out.rds")) # EPA MEA endpoints in the up direction; HILL
+div3[, direction := "up"]
+div4 <- as.data.table(readRDS("./source/DNT_DIVER/epa_v1_bmcrun_v1_curvep_bmc_out.rds")) # EPA all endpoints; curvp
+div5 <- as.data.table(readRDS("./source/DNT_DIVER/iuf_v2_bmcrun_v2_curvep_bmc_out.rds")) # IUF endpoints; curvp
+div6 <- as.data.table(readRDS("./source/DNT_DIVER/iuf_v2_bmcrun_v2_hill_bmc_out.rds") )# IUF endpoints; HILL
+# need to modify the up/down MEA data so there is one line for each endpointxchemxsample
+
+# Need to address up/down fitting in hill (other pipelines are bidirectional so there is one readout per chemical x endpoint) i will apply a rule where if either were a hit, then the hit is used
+mea.hill <- rbind(div1,div3) # EPA MEA data
+# make chnm, spid, aeid column
+mea.hill[, chnm := sapply(strsplit(chemical,"@"),`[`, 1)]
+mea.hill[, spid := sapply(strsplit(chemical,"@"),`[`, 2)]
+mea.hill$aeid <- mc5.neuro$aeid[match(mea.hill$endpoint, mc5.neuro$aenm)]
+mea.hill$aenm <- mc5.neuro$aenm[match(mea.hill$endpoint, mc5.neuro$aenm)]
+
+# make key
+mea.hill[, key := paste0(spid,"_",aenm)]
+mea.hill[, hitc := ifelse(hit_confidence>0.5, 1, 0)]
+#table(duplicated(mea.hill$key))
+mea.hill[, hitc.sum.key := sum(hitc), by=c('key')]
+
+# find duplicates related to up/down direction (two endpoints per one tcpl endpoint) for MEA dev endpoints
+mea.hill[, N.key := .N, by=c('key')]
+mea.hill.dup <- mea.hill[N.key==2,]
+mea.hill.non.dup <- mea.hill[N.key==1,]
+
+# for dups pick one if both were zero
+table(mea.hill.dup$hitc.sum.key)
+mea.hill.dup0 <- mea.hill.dup[hitc.sum.key==0,]
+mea.hill.dup0 <- mea.hill.dup0[order(key),]
+length(unique(mea.hill.dup0$key))
+mea.hill.dup0 <- mea.hill.dup0[seq(1,nrow(mea.hill.dup0),2),]
+length(unique(mea.hill.dup0$key))
+
+mea.hill.dup1 <- mea.hill.dup[hitc.sum.key==1 & hitc==1,]
+mea.hill.dup2 <- mea.hill.dup[hitc.sum.key==2,]
+mea.hill.dup2[, min.POD := min(POD_med, na.rm=T), by=c('key')]
+mea.hill.dup2 <- mea.hill.dup2[min.POD == POD_med,]
+
+mea.hill.final <- rbind(mea.hill.dup0, mea.hill.dup1, mea.hill.dup2, mea.hill.non.dup, fill=T)
+length(unique(mea.hill$key))
+length(unique(mea.hill.final$key))
+table(duplicated(mea.hill.final$key)) # success
+
+# add key to div2
+# make chnm, spid, aeid column
+div2[, chnm := sapply(strsplit(chemical,"@"),`[`, 1)]
+div2[, spid := sapply(strsplit(chemical,"@"),`[`, 2)]
+div2$aeid <- mc5.neuro$aeid[match(div2$endpoint, mc5.neuro$aenm)]
+div2$aenm <- mc5.neuro$aenm[match(div2$endpoint, mc5.neuro$aenm)]
+
+# make key
+div2[, key := paste0(spid,"_",aenm)]
+div2[, hitc := ifelse(hit_confidence>0.5, 1, 0)]
+table(duplicated(div2$key))
+div2[, hitc.sum.key := sum(hitc), by=c('key')]
+
+# add key to div6
+# make chnm, spid, aeid column
+div6[endpoint %in% "IUF_NPC1a_proliferation_BrdU_72hr", endpoint := "IUF_NPC1b_proliferation_BrdU_72hr"]
+div6[endpoint %in% "IUF_NPC1b_proliferation_area_72hr", endpoint := "IUF_NPC1a_proliferation_area_72hr"]
+
+div6[, chnm := sapply(strsplit(chemical,"@"),`[`, 1)]
+div6[, spid := sapply(strsplit(chemical,"@"),`[`, 2)]
+div6$aeid <- mc5.neuro$aeid[match(div6$endpoint, mc5.neuro$aenm)]
+div6$aenm <- mc5.neuro$aenm[match(div6$endpoint, mc5.neuro$aenm)]
+
+# make key
+div6[, key := paste0(spid,"_",aenm)]
+div6[, hitc := ifelse(hit_confidence>0.5, 1, 0)]
+table(duplicated(div6$key))
+div6[, hitc.sum.key := sum(hitc), by=c('key')]
+
+##########################################################################
+
+hill <- rbind(mea.hill.final, div2, div6, fill=T)
+table(duplicated(hill$key))
+hill[hitc==0, POD_med := NA]
+hill[hitc==0, POD_cil := NA]
+hill[hitc==0, POD_ciu := NA]
+
+hill$max_conc <- mc5.neuro$max_conc[match(hill$spid, mc5.neuro$spid)]
+hill[POD_med>max_conc, POD_med := max_conc]
+
+```
+
+### Curvep
+
+```{r, warning=FALSE, echo=FALSE}
+
+div5[endpoint %in% "IUF_NPC1a_proliferation_BrdU_72hr", endpoint := "IUF_NPC1b_proliferation_BrdU_72hr"]
+div5[endpoint %in% "IUF_NPC1b_proliferation_area_72hr", endpoint := "IUF_NPC1a_proliferation_area_72hr"]
+
+setdiff(colnames(div4), colnames(div5))
+setdiff(colnames(div5), colnames(div4))
+
+curvp <- rbind(div4, div5)
+
+# exclude duplicates in curvp
+curvp[, chnm := sapply(strsplit(chemical,"@"),`[`, 1)]
+curvp[, spid := sapply(strsplit(chemical,"@"),`[`, 2)]
+curvp$aeid <- mc5.neuro$aeid[match(curvp$endpoint, mc5.neuro$aenm)]
+#unique(curvp[, c('aeid','endpoint')])
+curvp$aenm <- mc5.neuro$aenm[match(curvp$endpoint, mc5.neuro$aenm)]
+
+curvp[, key := paste0(spid,"_",endpoint)]
+curvp[, N.key := .N, by=c('key')]
+curvp[, hitc := ifelse(hit_confidence>0.5, 1, 0)]
+curvp[, hitc.sum.key := sum(hitc), by=c('key')]
+table(curvp$N.key)
+curvp.dup <- curvp[N.key==2,]
+curvp.non.dup <- curvp[N.key==1,]
+
+# for dups pick one if both were zero
+table(curvp.dup$hitc.sum.key)
+curvp.dup0 <- curvp.dup[hitc.sum.key==0,]
+curvp.dup0 <- curvp.dup0[order(key),]
+length(unique(curvp.dup0$key))
+curvp.dup0 <- curvp.dup0[seq(1,nrow(curvp.dup0),2),]
+length(unique(curvp.dup0$key))
+
+curvp.dup1 <- curvp.dup[hitc.sum.key==1 & hitc==1,]
+curvp.dup2 <- curvp.dup[hitc.sum.key==2,]
+curvp.dup2[, min.POD := min(POD_med, na.rm=T), by=c('key')]
+curvp.dup2 <- curvp.dup2[min.POD == POD_med,]
+
+curvp.final <- rbind(curvp.dup0, curvp.dup1, curvp.dup2, curvp.non.dup, fill=T)
+length(unique(curvp$key))
+length(unique(curvp.final$key))
+table(duplicated(curvp$key))
+table(duplicated(curvp.final$key)) # success
+
+curvp2 <- curvp.final
+curvp2[hitc==0, POD_med := NA]
+curvp2[hitc==0, POD_cil := NA]
+curvp2[hitc==0, POD_ciu := NA]
+
+curvp2$max_conc <- mc5.neuro$max_conc[match(curvp2$spid, mc5.neuro$spid)]
+curvp2[POD_med>max_conc, POD_med := max_conc]
+
+rm(div1,div2,div3,div4,div5,div6, mea.hill, mea.hill.dup, mea.hill.dup0, mea.hill.dup1, mea.hill.dup2, mea.hill.final,mea.hill.non.dup,curvp.dup,curvp.dup0,curvp.dup1,curvp.dup2,curvp.final,curvp.non.dup,curvp)
+
+```
+Final tables for hill and curvep data are 'hill' and 'curvp2'
+
+## Make chemical list I should expect from ellen's group
+
+```{r, warning=FALSE, echo=FALSE}
+
+chem.tbl <- unique(mc5.tox[, c('chnm','dsstox_substance_id','casn')])
+chem.tbl <- chem.tbl[chnm %in% hill$chnm,]
+#write.csv(chem.tbl, 'output/Chem_tbl_overlap_03Nov2023.csv')
+
+```
+
+### Load CRstats
+
+```{r, warning=FALSE, echo=FALSE}
+
+# load IUF data
+dir_path <- getwd()
+path_search <- paste0(dir_path, "/source/CRstats/July 2024/IUF")
+iuf1 <- as.data.table(read.csv(paste0(path_search, "/featuresForClassification1.csv"), sep=";"))
+iuf2 <- as.data.table(read.csv(paste0(path_search, "/featuresForClassification2.csv"), sep=";"))
+
+# fix naming
+iuf1[endpoint %in% "cytotoxicity (72h)", aenm := "IUF_NPC1_cytotoxicity_72hr"]
+iuf1[endpoint %in% "viability (72h)", aenm := "IUF_NPC1_viability_72hr"]
+iuf1[endpoint %in% "proliferation (brdu) (72h)", aenm := "IUF_NPC1b_proliferation_BrdU_72hr"]
+iuf1[endpoint %in% "proliferation area (72h)", aenm := "IUF_NPC1a_proliferation_area_72hr"]
+unique(iuf1[, c('endpoint','aenm')])
+
+# fix naming
+map.in <- as.data.table(read.csv("output/Map_NPC2_5_endpoints_26feb2024_edit.csv"))
+iuf2$aenm <- map.in$map.aenm[match(iuf2$endpoint, map.in$aenm2)]
+unique(iuf2[, c('aenm','endpoint')])
+rm(map.in)
+
+# load EPA data
+dir_path <- getwd()
+path_search <- paste0(dir_path, "/source/CRstats/July 2024/EPA")
+file_list <- list.files(path = path_search, full.names = TRUE, pattern = "\\.csv$")
+data_list <- list()
+for (file in file_list) {
+  # Read the data from the current file
+  data <- read.csv(file, sep=";")
+ 
+  # Append the data to the list
+  data_list[[length(data_list) + 1]] <- data
+}
+crstat <- do.call(rbind, data_list)
+rm(data_list)
+crstat <- as.data.table(crstat)
+unique(crstat$endpoint)
+crstat$aenm <- crstat$endpoint
+
+setdiff(crstat$aenm, mc5.neuro$aenm)
+# [1] "CCTE_Mundy_HCI_hNP1_Pro_ObjectCount" 
+# [2] "CCTE_Mundy_HCI_hNP1_Pro_MeanAvgInten"
+# these two endpoints were removed from toxcast, so they will not be included in the final data merge
+
+crstat <- rbind(crstat, iuf1, iuf2)
+rm(iuf1, iuf2)
+
+# chnm, spid
+crstat[, chnm := sapply(strsplit(compound,"#"),`[`, 1)]
+crstat[, spid := sapply(strsplit(compound,"#"),`[`, 2)]
+crstat$chnm2 <- mc5.neuro$chnm[match(crstat$spid, mc5.neuro$spid)]
+
+# check NA's
+test <- crstat[is.na(chnm2),] # 1937 rows
+unique(test$aenm) # iuf endpoints don't have the spid, so I'm to try to map just the compound name
+setdiff(crstat[grep("IUF",aenm),compound], mc5.neuro$chnm)
+wrong.chem <- setdiff(crstat[grep("IUF",aenm),compound], mc5.neuro$chnm)
+# 24 compounds not matching
+# map.out <- unique(crstat[compound %in% wrong.chem, c('chnm','compound')])
+# write.csv(map.out, 'output/Chemical_IUF_end_map_04dec24.csv')
+
+# corrected chnm
+chem.fix <- as.data.table(read.xlsx('output/Chemical_IUF_end_map_04dec24_edit.xlsx'))
+chem.fix$chnm2 <- mc5.neuro$chnm[match(chem.fix$dsstox_substance_id, mc5.neuro$dsstox_substance_id)]
+# looks like there was an issue with the corrected column, so going to use dsstox
+chem.fix$dsstox_substance_id <- mc5.neuro$dsstox_substance_id[match(chem.fix$corrected, mc5.neuro$chnm)] # worked
+
+crstat[compound %in% chem.fix$compound, chnm := NA]
+crstat$chnm3 <- chem.fix$chnm2[match(crstat$compound, chem.fix$compound)]
+crstat[compound %in% chem.fix$compound, chnm := chnm3]
+setdiff(crstat$chnm, mc5.neuro$chnm)
+# [1] "(S)-1-Anilino-4-methyl-2-methylthio-4-phenylimidazolin-5-one"
+# [2] "1-Naphthalenol, 1-(N-methylcarbamate)"                       
+# [3] "Dinotefuran" 
+rm(chem.fix)
+
+# manual fix
+crstat[chnm %in% '(S)-1-Anilino-4-methyl-2-methylthio-4-phenylimidazolin-5-one', dsstox_substance_id := "DTXSID7034549"]
+crstat[chnm %in% '1-Naphthalenol, 1-(N-methylcarbamate)', dsstox_substance_id := "DTXSID6021793"]
+crstat[chnm %in% 'Dinotefuran', dsstox_substance_id := "DTXSID7034549"]
+crstat$chnm4 <- mc5.neuro$chnm[match(crstat$dsstox_substance_id, mc5.neuro$dsstox_substance_id)]
+crstat[chnm %in% setdiff(crstat$chnm, mc5.neuro$chnm), chnm := chnm4]
+setdiff(crstat$chnm, mc5.neuro$chnm)
+
+# map spid
+iuf.spids <- unique(mc5.neuro[grep("IUF", aenm), c('chnm','spid','dsstox_substance_id')])
+crstat$spid2 <- iuf.spids$spid[match(crstat$chnm, iuf.spids$chnm)]
+crstat[grep("IUF",aenm), spid := spid2]
+check <- unique(crstat[, c('chnm','spid','dsstox_substance_id','aenm')])
+check <- check[is.na(spid)] # not seeing Acetamiprid IUF data in mc5.neuro
+crstat <- crstat[!is.na(spid)]
+
+# final checks
+crstat[, key2 := paste0(spid,"_",aenm)]
+table(duplicated(crstat$key2)) #0
+
+# 03 July 2024: Arif confirmed that anytime the lm.1 model won, the BMC should be NA
+crstat[curve_model %in% 'lm.1', bmc := NA]
+crstat[curve_model %in% 'lm.1', bmcl := NA]
+crstat[curve_model %in% 'lm.1', bmcu := NA]
+
+```
+
+## Merge data from each pipeline
+
+```{r, warning=FALSE, echo=FALSE}
+
+# make chemical and spid columns so can align with toxcast data
+hill[, chnm := sapply(strsplit(chemical,"@"),`[`, 1)]
+hill[, spid := sapply(strsplit(chemical,"@"),`[`, 2)]
+hill$aeid <- mc5.neuro$aeid[match(hill$endpoint, mc5.neuro$aenm)]
+
+# check that all these chems are in the mc5 data
+hill[, key := paste0(spid,"_",aenm)]
+mc5.tox[, key := paste0(spid,"_",aenm)]
+curvp2[, key := paste0(spid,"_",aenm)]
+crstat[, key := paste0(spid,"_",aenm)]
+
+setdiff(hill$key, mc5.tox$key) #137
+setdiff(crstat$key, mc5.tox$key) #270
+setdiff(curvp2$key, mc5.tox$key) #127
+
+#subset for intersecting data
+intersect.key <- intersect(hill$key, mc5.tox$key)
+length(intersect.key) #7896
+intersect.key2 <- intersect(crstat$key, mc5.tox$key)
+length(intersect.key) #7896
+length(setdiff(intersect.key, intersect.key2)) # dropping 150 that arif did not send
+setdiff(intersect.key, intersect.key2)
+intersect.key3 <- intersect(intersect.key, intersect.key2)
+
+# final subset
+mc5.tox2 <- mc5.tox[key %in% intersect.key3, ]
+length(unique(mc5.tox2$aenm)) # dropped from 68 to 58 endpoints
+end.miss <- setdiff(mc5.tox$aenm, mc5.tox2$aenm)
+end.miss # this is okay
+#  [1] "UKN2_HCS_IMR90_neural_migration"           
+#  [2] "UKN2_HCS_IMR90_cell_viability"             
+#  [3] "UKN4_HCS_LUHMES_neurite_outgrowth"         
+#  [4] "UKN4_HCS_LUHMES_cell_viability"            
+#  [5] "UKN5_HCS_SBAD2_neurite_outgrowth"          
+#  [6] "UKN5_HCS_SBAD2_cell_viability"             
+#  [7] "CCTE_Mundy_HCI_iCellGABA_NOG_BPCount"      
+#  [8] "CCTE_Mundy_HCI_iCellGABA_NOG_NeuriteCount" 
+#  [9] "CCTE_Mundy_HCI_iCellGABA_NOG_NeuriteLength"
+# [10] "CCTE_Mundy_HCI_iCellGABA_NOG_NeuronCount"  
+rm(end.miss)
+
+hill2 <- hill[key %in% intersect.key3, ]
+curvp3 <- curvp2[key %in% intersect.key3, ]
+crstat2 <- crstat[key %in% intersect.key3, ]
+rm(hill, crstat, curvp2,mc5.tox)
+
+#checks
+nrow(mc5.tox2) #7746
+nrow(hill2) #7746
+nrow(curvp3) #7746
+nrow(crstat2) #7746
+table(duplicated(crstat2$key)) # ALL FALSE
+crstat2[, count.key := .N, by=key]
+table(crstat2$count.key)
+
+# add binary hitc to hill and curvep data
+hill2[, hitc := ifelse(hit_confidence>0.5, 1, 0)]
+curvp3[, hitc := ifelse(hit_confidence>0.5,1,0)]
+crstat2[, hitc := ifelse(classification %in% "no hit", 0,1)]
+
+# merge to single data table
+dat <- mc5.tox2[, c('key','chnm','spid','aenm','aeid','modl','hitc','bmd','bmdu','bmdl','acc','ac50','bmr','coff','bmad','top','top_over_cutoff', 'rmse')]
+table(duplicated(dat$key))
+length(unique(dat$aenm))
+
+# add and rename hill model columns
+dat$hitc.hill <- hill2$hitc[match(dat$key, hill2$key)]
+dat$bmd.hill <- hill2$POD_med[match(dat$key, hill2$key)]
+dat[, bmd.hill := 10^bmd.hill*1000000]
+dat$bmdu.hill <- hill2$POD_ciu[match(dat$key, hill2$key)]
+dat[, bmdu.hill := 10^bmdu.hill*1000000]
+dat$bmdl.hill <- hill2$POD_cil[match(dat$key, hill2$key)]
+dat[, bmdl.hill := 10^bmdl.hill*1000000]
+dat$dir.hill <- hill2$direction[match(dat$key, hill2$key)]
+
+# add and rename curvp model columns
+dat$hitc.curvp <-curvp3$hitc[match(dat$key,curvp3$key)]
+dat$bmd.curvp <-curvp3$POD_med[match(dat$key,curvp3$key)]
+dat[, bmd.curvp := 10^bmd.curvp*1000000]
+dat$bmdu.curvp <-curvp3$POD_ciu[match(dat$key,curvp3$key)]
+dat[, bmdu.curvp := 10^bmdu.curvp*1000000]
+dat$bmdl.curvp <-curvp3$POD_cil[match(dat$key,curvp3$key)]
+dat[, bmdl.curvp := 10^bmdl.curvp*1000000]
+dat$trsh.curvp <-curvp3$TRSH[match(dat$key,curvp3$key)]
+
+dat$hitc.crstat <- crstat2$hitc[match(dat$key, crstat2$key)]
+dat$bmd.crstat <- crstat2$bmc[match(dat$key, crstat2$key)]
+dat$bmdu.crstat <- crstat2$bmcu[match(dat$key, crstat2$key)]
+dat$bmdl.crstat <- crstat2$bmcl[match(dat$key, crstat2$key)]
+dat$bmr.crstat <- crstat2$bmr[match(dat$key, crstat2$key)]
+dat$dir.crstat <- crstat2$curve_trend[match(dat$key, crstat2$key)]
+dat$mod.crstat <- crstat2$curve_model[match(dat$key, crstat2$key)]
+
+dat[, concor.tcpl.hill := ifelse(hitc== hitc.hill,1,0)]
+dat[, concor.tcpl.curvp := ifelse(hitc== hitc.curvp,1,0)]
+dat[, concor.curvp.hill := ifelse(hitc.curvp== hitc.hill,1,0)]
+dat[, concor.tcpl.crstat := ifelse(hitc== hitc.crstat,1,0)]
+
+table(dat$concor.curvp.hill)
+table(dat$concor.tcpl.hill)
+table(dat$concor.tcpl.curvp)
+table(dat$concor.tcpl.crstat)
+
+dat$assay <- assay.tbl$assay[match(dat$aeid, assay.tbl$aeid)]
+table(is.na(dat$assay))
+
+# dat.sum.assay <- unique(dat[, c('chnm','assay')])
+# dat.sum.assay[, n.chem.assay := .N, by=assay]
+# 
+# assay.out <- unique(assay.tbl[aeid %in% dat$aeid, c('global.activity',
+#                                                    'species',
+#                                                    'assay') ])
+# assay.out$n.chem.tested <- dat.sum.assay$n.chem.assay[match(assay.out$assay, dat.sum.assay$assay)]
+# #write.csv(assay.out,'output/Assay_summary_in_analysis_28may24.csv')
+# 
+# write.csv(dat, 'output/Merged_all_data_long_21oct24.csv')
+
+```
+
+# Hit call comparison
+
+## Upset plot
+
+```{r, warning=FALSE, echo=FALSE}
+
+dat2 <- dat[, c('hitc','hitc.hill','hitc.curvp','hitc.crstat')]
+
+# upset plot
+library(ComplexUpset)
+setnames(dat2, c('hitc', 'hitc.hill', 'hitc.curvp','hitc.crstat'),
+         c('tcpl','DIVER-Hill', 'DIVER-Curvep', 'CRStats'))
+pipes <- colnames(dat2)
+nrow(dat2)
+
+plot <- upset(data = dat2, intersect = pipes, 
+      name= paste0("Hitcall Concordance by Pipeline (",nrow(dat2)," curves)"), 
+      min_size = 0,
+      width_ratio = 0.125)
+    #labs(#title = "Concordance between pipelines",
+         #caption = "Data: invitrodb, CurveP, and Hill from DNT-DIVER, and CRStat")
+plot
+
+#save to file
+file.dir <- paste("./figures/", sep="")
+file.name <- paste("/fig1_upset_plot_", Sys.Date(), ".png", sep="")
+file.path <- paste(file.dir, file.name, sep="")
+dir.create(path=file.dir, showWarnings = FALSE, recursive = TRUE)
+png(file.path,
+    width = 11,
+    height = 4.8, #change from 8 to 20
+    units = "in",
+    res = 300)
+plot
+dev.off()
+
+# stats
+dat[, concor.all := ifelse(hitc== hitc.curvp &
+                           hitc.curvp== hitc.hill &
+                           hitc.hill == hitc.crstat,1,0)]
+sum(dat$concor.all)/nrow(dat)*100 # percent concordant
+nrow(dat)-sum(dat$concor.all) # n discordant
+
+inactive.all <- nrow(dat[hitc== 0 & hitc.curvp== 0 & hitc.hill == 0 & hitc.crstat==0])
+inactive.all
+
+active.all <- nrow(dat[hitc== 1 & hitc.curvp== 1 & hitc.hill == 1 & hitc.crstat==1])
+active.all
+
+# eval tables
+all.but.tcpl <- nrow(dat[ hitc==0 &
+                           hitc.curvp==1 &
+                           hitc.hill==1 &
+                           hitc.crstat==1, ])
+
+all.but.crstat <- nrow(dat[ hitc==1 &
+                           hitc.curvp==1 &
+                           hitc.hill==1 &
+                           hitc.crstat==0, ])
+
+only.diver <- nrow(dat[ hitc==0 &
+                           hitc.curvp==1 &
+                           hitc.hill==1 &
+                           hitc.crstat==0, ])
+
+
+```
+
+A concentration-response screening dataset comprised of `r nrow(dat)`curve-fits from `r length(unique(dat$spid)` chemical samples, representing `r length(unique(dat$chnm)` unique chemicals
+and `r length(unique(dat$aenm)` endpoints from `r length(unique(dat$assay)` DNT in vitro screening assays was pipelined in four different concentration-response modeling pipelines: tcpl, DIVER-Hill, DIVER-Curvep, and CRStats. The bioactivity results were compared across pipelines. The `r length(unique(dat$assay)` assays measure neurodevelopmental processes, including proliferation, differentiation, migration, neurite outgrowth, synaptogenesis, and neural network formation across different cell models. Bioactivity results from each pipeline were compared using a hit call metric for each concentration-response curve-fit. The definition of an ‘active’ versus ‘inactive’ hit call for each pipeline is defined in Figure 1A. In general, an active hit call indicated an effect that exceeded baseline variability and an inactive hit call indicated an effect that did not occur outside the threshold of baseline variability. Out of `r nrow(dat)` curves, `r inactive.all` curves (`r round(inactive.all/nrow(dat)*100,1)` of all curves) were inactive across all four pipelines and `r active.all` were active across all four pipelines (`r round(active.all/nrow(dat)*100,1)`of all curves), resulting in an overall hit call concordance of `r round((active.all+inactive.all)/nrow(dat)*100,1)` (Figure 1B). Of the remaining `r nrow(dat)-(active.all+inactive.all)` curves that were active in three or fewer pipelines, `r all.but.crstat` curves were only active in DIVER-Curvep and DIVER-Hill, `r all.but.tcpl` curves were active in all pipelines but tcpl, and `r only.diver` were only active in DIVER. 
+
+## Flags for curves that were active in \<=3 pipelines
+
+```{r, warning=FALSE}
+
+not.all <- dat[!concor.all==1,] # 1765
+graph <- mc5.tox2[key %in% not.all$key,]
+
+# what can we learn about these curves?
+table(graph$aenm)
+summary(graph$hitc) 
+summary(graph$hitcall)
+summary(graph$flag.length) #median 2
+tcplMthdList(lvl=6) # description of mc6 flags
+nrow(graph[grep('9', mc6_flags)]) #bmd.high, 996
+nrow(graph[grep('5', mc6_flags)]) #direction fail
+nrow(graph[grep('6', mc6_flags)]) #singlept.hit.high
+nrow(graph[grep('7', mc6_flags)]) #singlgept.hit.mid
+nrow(graph[grep('8', mc6_flags)]) #multipoint.neg
+nrow(graph[grep('10', mc6_flags)]) #noise
+nrow(graph[grep('10', mc6_flags)])/nrow(graph)*100 
+nrow(graph[grep('11', mc6_flags)]) #border
+nrow(graph[grep('11', mc6_flags)])/nrow(graph)*100
+
+nrow(graph[grepl("10|11", mc6_flags)]) #322
+nrow(graph[grepl("10|11", mc6_flags)])/nrow(graph)*100 #48.7% borderline
+rm(not.all)
+```
+
+Of the curves that did not agree, `r round(nrow(graph[grep('10', mc6_flags)])/nrow(graph)*100,1)` of curves were flagged for noise (high variability in concentration replicate data) and round(nrow(graph[grep('11', mc6_flags)])/nrow(graph)*100,1) for borderline activity (maximum response occurring near the activity threshold cutoff) based on tcpl level 6 curve-fitting flags.
+
+## Hits all four pipelines
+```{r, warning=FALSE}
+#---------------- compare to active curves that agreed across all
+dat[, active.all := ifelse(hitc== 1 &
+                           hitc.curvp== 1 &
+                           hitc.hill == 1 &
+                             hitc.crstat==1,1,0)]
+
+all <- dat[active.all==1,] # 1513
+graph <- mc5.tox2[key %in% all$key,]
+
+# what can we learn about these curves?
+summary(graph$hitc) 
+summary(graph$hitcall)
+summary(graph$flag.length) 
+tcplMthdList(lvl=6)
+nrow(graph[grep('9', mc6_flags)]) #bmd.high, 289
+nrow(graph[grep('5', mc6_flags)]) #direction fail
+nrow(graph[grep('6', mc6_flags)]) #singlept.hit.high
+nrow(graph[grep('7', mc6_flags)]) #singlgept.hit.mid
+nrow(graph[grep('8', mc6_flags)]) #multipoint.neg
+nrow(graph[grep('10', mc6_flags)]) #noise
+nrow(graph[grep('10', mc6_flags)])/nrow(graph)*100 
+nrow(graph[grep('11', mc6_flags)]) #border
+nrow(graph[grep('11', mc6_flags)])/nrow(graph)*100 
+nrow(graph[grepl("10|11", mc6_flags)]) #322
+nrow(graph[grepl("10|11", mc6_flags)])/nrow(graph)*100 
+rm(all)
+```
+
+In contrast, of the curves active across all four pipelines, `r round(nrow(graph[grep('10', mc6_flags)])/nrow(graph)*100,1)` of were flagged for noise and `r round(nrow(graph[grep('11', mc6_flags)])/nrow(graph)*100,1)` for borderline activity. 
+
+## Hits in all but tcpl
+
+```{r, warning=FALSE}
+
+dat[, not.toxcast := ifelse(hitc==0 &
+                              hitc.curvp==1 &
+                              hitc.hill==1 &
+                              hitc.crstat==1,1,0)]
+
+not.toxcast <- dat[not.toxcast==1,] # should be 133 to match upset plot
+nrow(not.toxcast)
+graph <- mc5.tox2[key %in% not.toxcast$key,]
+
+# what can we learn about these cases?
+summary(graph$hitc) 
+summary(graph$hitcall)
+summary(graph$flag.length) 
+tcplMthdList(lvl=6)
+nrow(graph[grep('9', mc6_flags)]) #431
+nrow(graph[grep('5', mc6_flags)]) #80
+nrow(graph[grep('6', mc6_flags)]) #1
+nrow(graph[grep('7', mc6_flags)]) #1
+nrow(graph[grep('8', mc6_flags)]) #102
+nrow(graph[grep('10', mc6_flags)]) #81
+nrow(graph[grep('10', mc6_flags)])/nrow(graph)*100 
+nrow(graph[grep('11', mc6_flags)]) #256
+nrow(graph[grep('11', mc6_flags)])/nrow(graph)*100 
+nrow(graph[grepl("10|11", mc6_flags)]) #322
+rm(not.toxcast)
+```
+
+Of the curves that were active in all pipelines but tcpl, `r round(nrow(graph[grep('10', mc6_flags)])/nrow(graph)*100,1)` of curves were flagged for noise and round(nrow(graph[grep('11', mc6_flags)])/nrow(graph)*100,1) for borderline activity. Additional factors explaining hit call discordance between pipelines were investigated below.
+
+## Hits in only crstat
+
+```{r, warning=FALSE}
+
+dat[, only.crstat := ifelse(hitc==0 &
+                              # hitc.curvp==0 &
+                              hitc.hill==0 &
+                              hitc.crstat==1,1,0)]
+
+crstat.only <- dat[only.crstat==1,] # should be 494 to match upset plot
+# look at table of endpoint activity
+crstat.only %>% count(hitc, aenm)
+table(crstat.only$aenm)
+table(crstat.only$mod.crstat)
+239/494
+crstat.only$mc6_flags <- mc5.tox$mc6_flags[match(crstat.only$key, mc5.tox$key)]
+crstat.only$flag.length <- mc5.tox$flag.length[match(crstat.only$key, mc5.tox$key)]
+
+table(crstat.only$flag.length)
+table(crstat.only$mc6_flags)
+
+graph <- crstat.only
+# something looks like it's going on with #20 flag, no med response exceed 3bmad
+nrow(graph[grep('9', mc6_flags)]) #306
+nrow(graph[grep('5', mc6_flags)]) #66
+nrow(graph[grep('6', mc6_flags)]) #0
+nrow(graph[grep('7', mc6_flags)]) #2
+nrow(graph[grep('8', mc6_flags)]) #68
+nrow(graph[grep('10', mc6_flags)]) #36
+nrow(graph[grep('11', mc6_flags)]) #90
+nrow(graph[grep('10', mc6_flags)])/nrow(graph)*100 #6.70% noise
+nrow(graph[grep('11', mc6_flags)])/nrow(graph)*100 #6.70% borderline
+
+
+nrow(graph[grep('13', mc6_flags)]) #0
+nrow(graph[grep('14', mc6_flags)]) #0
+nrow(graph[grep('15', mc6_flags)]) #13
+nrow(graph[grep('16', mc6_flags)]) #0
+nrow(graph[grep('17', mc6_flags)]) #2
+nrow(graph[grep('18', mc6_flags)]) #1
+nrow(graph[grep('19', mc6_flags)]) #1
+nrow(graph[grep('20', mc6_flags)]) #196
+rm(crstat.only)
+```
+
+## Hits in only curvep
+
+```{r, warning=FALSE}
+
+dat[, only.diver := ifelse(hitc==0 &
+                              hitc.curvp==1 &
+                              hitc.hill==0 &
+                              hitc.crstat==0,1,0)]
+
+diver.only <- dat[only.diver==1,] # should be 133 to match upset plot
+
+graph <- mc5.tox[key %in% diver.only$key,]
+
+# something looks like it's going on with #20 flag, no med response exceed 3bmad
+tcplMthdList(lvl=6)
+# noise= flag 10, borderline= flag 11
+nrow(graph[grep('9', mc6_flags)]) #bmd.high, 996
+nrow(graph[grep('5', mc6_flags)]) #direction fail
+nrow(graph[grep('6', mc6_flags)]) #singlept.hit.high
+nrow(graph[grep('7', mc6_flags)]) #singlgept.hit.mid
+nrow(graph[grep('8', mc6_flags)]) #multipoint.neg
+nrow(graph[grep('10', mc6_flags)]) #noise
+nrow(graph[grep('10', mc6_flags)])/nrow(graph)*100 
+nrow(graph[grep('11', mc6_flags)]) #border
+nrow(graph[grep('11', mc6_flags)])/nrow(graph)*100 
+nrow(graph[grepl("10|11", mc6_flags)]) #322
+nrow(graph[grepl("10|11", mc6_flags)])/nrow(graph)*100 
+
+# find m4id in toxcast data for tpcl plotting
+m4id.plot <- mc5.tox2[key %in% diver.only$key,]
+nrow(m4id.plot)
+
+graph <- m4id.plot[1:100,]
+# tcplPlot(fld = "m4id", val = graph$m4id,
+#          output = "pdf", multi = TRUE, verbose = TRUE, fileprefix = "figures/tcplPlots_diver_hit_only_28feb24.pdf")
+rm(diver.only)
+```
+
+## Hits in only toxcast
+
+```{r, warning=FALSE}
+
+dat[, only.tox := ifelse(hitc==1 &
+                              hitc.curvp==0 &
+                              hitc.hill==0 &
+                              hitc.crstat==0,1,0)]
+
+tox.only <- dat[only.tox==1,] # should be 133 to match upset plot
+nrow(tox.only)
+
+# find m4id in toxcast data for tpcl plotting
+m4id.plot <- mc5.tox2[key %in% tox.only$key,]
+graph <- m4id.plot
+# tcplPlot(fld = "m4id", val = graph$m4id,
+#          output = "pdf", multi = TRUE, verbose = TRUE, fileprefix = "figures/tcplPlots_tox_hit_only_228feb24.pdf")
+```
+
+## Bar plot: hit call concordance by endpoint
+
+```{r, warning=FALSE, fig.width=10, fig.height=8}
+
+setnames(dat, "hitc","hitc.tcpl")
+
+# subset the data for only positive hits (any pipeline)
+dat[, active.any.pipe := ifelse(hitc.hill==1|
+                                  hitc.curvp==1|
+                                  hitc.tcpl==1|
+                                  hitc.crstat==1, 1,  0)]
+dat3 <- dat[active.any.pipe==1]
+dat3[, concor.hits.all := ifelse(hitc.hill==hitc.curvp &
+                             hitc.curvp == hitc.tcpl &
+                               hitc.tcpl== hitc.curvp &
+                               hitc.tcpl== hitc.crstat, 1, 0)]
+dat3[, total.hits.any := sum(active.any.pipe), by=aenm]
+dat3[, total.conc.aenm := sum(concor.hits.all, na.rm=TRUE), by=aenm]
+dat3[, perc.conc := total.conc.aenm/total.hits.any*100]
+
+p <- ggplot(data=dat3, 
+            aes(x= reorder(aenm,total.hits.any), fill=as.factor(concor.hits.all)))+
+    geom_bar(alpha=0.6) +
+  scale_fill_manual(name="Concordant All Pipelines",
+                    labels=c("False","True"),
+                    values=c('gray60','gray20'))+
+  ylab("Frequency") +
+  xlab("") +
+  theme_classic(base_size=16) +
+  ggtitle("Active chemicals by endpoint") +
+  coord_flip()
+p
+
+#save to file
+file.dir <- paste("./figures/", sep="")
+file.name <- paste("/fig_supp2_hitcall_concor_by_endpoint_", Sys.Date(), ".png", sep="")
+file.path <- paste(file.dir, file.name, sep="")
+dir.create(path=file.dir, showWarnings = FALSE, recursive = TRUE)
+png(file.path,
+    width = 18,
+    height =14, #change from 8 to 20
+    units = "in",
+    res = 300)
+p
+dev.off()
+
+# hits not active in all table
+dat3.sum <- unique(dat3[,c('aenm','aeid','total.hits.any','total.conc.aenm','perc.conc')])
+nrow(dat3.sum[perc.conc>=50,])
+nrow(dat3.sum)
+mean(dat3.sum$perc.conc)
+sd(dat3.sum$perc.conc)
+dat3.sum[perc.conc==max(perc.conc), aenm]
+
+```
+
+Hit call concordance by endpoint was evaluated to determine whether a particular endpoint(s) or assay(s) may explain discordance (Supplemental Figure 1). Across the `r nrow(dat3.sum)` endpoints, no single endpoint demonstrated 100% agreement across all pipelines and, on average, `r round(mean(dat3.sum$perc.conc),1)` ± `r round(sd(dat3.sum$perc.conc),1)` (±SD) of the curves were concordant across all four pipelines per endpoint. The endpoint `r dat3.sum[perc.conc==max(perc.conc), aenm]` demonstrated the highest concordance with `r round(dat3.sum[perc.conc==max(perc.conc), perc.conc],1)` of curves agreeing across all four pipelines. The endpoint `r dat3.sum[perc.conc==min(perc.conc), aenm]` demonstrated the lowest concordance across pipelines with `r round(dat3.sum[perc.conc==min(perc.conc), perc.conc],1)` of hits agreeing across pipelines.
+
+### by assay
+```{r, warning=FALSE, fig.width=10, fig.height=8}
+
+mc5.neuro[, key2 := paste0(spid,"_",aenm)]
+
+# by assay
+dat3.sum$assay <- assay.tbl$assay[match(dat3.sum$aeid, assay.tbl$aeid)]
+dat3.sum[, mean.conc := mean(perc.conc), by=assay]
+dat3.sum[, sd.conc := sd(perc.conc), by=assay]
+dat3.sum[, total.hits.any.assay := sum(total.hits.any, na.rm=T), by=assay]
+dat3.sum[, total.conc.assay := sum(total.conc.aenm, na.rm=T), by=assay]
+dat3.sum[, conc.assay := total.conc.assay/total.hits.any.assay*100]
+dat3.sum[, n.end := .N, by=assay]
+
+dat3.sum2 <- unique(dat3.sum[, c('assay','total.hits.any.assay','total.conc.assay','conc.assay','mean.conc','sd.conc','n.end')])
+write.csv(dat3.sum2, 'output/Table2_assay_level_concordance.csv')
+
+dat3.sum3 <- dat3.sum[grep("IUF",aenm),]
+dat3.sum3 <- dat3.sum3[!grep("NPC1",aenm)]
+mean(dat3.sum3$perc.conc)
+sd(dat3.sum3$perc.conc)
+
+# questions: synapse count cutoff is the same for crstats and tcpl, are they more concordant than others
+dat[, agree.tcpl.crstat := ifelse(hitc.tcpl==hitc.crstat, 1,  0)]
+dat[, concor.tcpl.crstat := sum(agree.tcpl.crstat), by=aenm]
+dat[, count.curve := .N, by=aenm]
+dat[, concor.perc := concor.tcpl.crstat/count.curve]
+check <- unique(dat[, c('aenm','concor.tcpl.crstat','count.curve','concor.perc')])
+check2 <- unique(dat[, c('chnm','aenm','hitc.tcpl','hitc.crstat','agree.tcpl.crstat')])
+# it doesn't looks like the synapse count endpoint, was more concordant compared to other endpoints
+
+```
+
+No single assay appeared to demonstrate markedly higher concordance (averaging concordance across endpoints in one assay), with the `r dat3.sum2[mean.conc==max(mean.conc), assay]` assay (one endpoint total) demonstrating the highest concordance of `r round(dat3.sum2[mean.conc==max(mean.conc), mean.conc],1)` ± `r round(dat3.sum2[mean.conc==max(mean.conc), sd.conc],1)` (±SD) and the `r dat3.sum2[mean.conc==min(mean.conc), aenm]` assay (two endpoints total) demonstrating the least concordance (`r round(dat3.sum2[mean.conc==min(mean.conc), mean.conc],1)`). Given that that were no clear trends were observed by assay, we next explored whether properties such as baseline variability by endpoint may explain hit call concordance between pipelines.
+
+## Bar plot: hit call concordance by model in tcpl
+
+```{r, warning=FALSE}
+
+dat3[, hits.by.modl := sum(hitc.tcpl), by=modl]
+dat3[concor.hits.all==1, hitc.dir := "Active in all Pipelines"]
+dat3[concor.hits.all==0, hitc.dir := "Active in >1 pipeline"]
+dat3[hitc.tcpl == 0, modl := "constant"]
+
+dat3[hitc.tcpl==1 &
+       hitc.hill==0 &
+       hitc.curvp==0 &
+       hitc.crstat==0, hitc.dir := "Active in only tcpl"]
+
+dat3[hitc.tcpl==0 &
+       hitc.hill==0 &
+       hitc.curvp==0 &
+       hitc.crstat==1, hitc.dir := "Active in only CRstats"]
+
+dat3[hitc.tcpl==0 &
+       hitc.hill==1 &
+       hitc.curvp==0 &
+       hitc.crstat==0, hitc.dir := "Active in only Hill"]
+
+dat3[hitc.tcpl==0 &
+       hitc.hill==0 &
+       hitc.curvp==1 &
+       hitc.crstat==0, hitc.dir := "Active in only CurveP"]
+
+
+dat3$hitc.dir <- as.factor(dat3$hitc.dir)
+
+# hitcall discordance by model
+dat3[, sum.order := .N, by=modl]
+table(dat3[, c('hitc.dir','modl')])
+
+p <- ggplot(dat3[hitc.tcpl==1], 
+            aes(x=reorder(modl,sum.order), fill=hitc.dir)) +
+  geom_bar(alpha=0.5) +
+  scale_fill_manual(values=c("gray20", "gray67","red"))+
+  theme_minimal() +
+  coord_flip() +
+  theme(legend.position="bottom")+
+  theme(text= element_text(size=14))+
+  labs(y="Frequency",
+       x="",
+       title= "Tcpl hits by model")
+p
+
+#save to file
+file.dir <- paste("./figures/", sep="")
+file.name <- paste("/fig3a_hitcall_concordance_by_model", Sys.Date(), ".png", sep="")
+file.path <- paste(file.dir, file.name, sep="")
+dir.create(path=file.dir, showWarnings = FALSE, recursive = TRUE)
+png(file.path,
+    width = 10,
+    height =4, 
+    units = "in",
+    res = 300)
+p
+dev.off()
+
+tbl.concor <- as.data.table(table(dat3[, c('modl','hitc.dir')]))
+tbl.concor[, key.modl := paste0(modl,"_",hitc.dir)]
+sum.hits.modl <- unique(dat3[, c('modl','sum.order')])
+tbl.concor$sum.order <- sum.hits.modl$sum.order[match(tbl.concor$modl, sum.hits.modl$modl)]
+tbl.concor[, perc.concor.modl := N/sum.order*100]
+
+test <- tbl.concor[hitc.dir %in% 'Active in all Pipelines',]
+mean(test$perc.concor.modl)
+sd(test$perc.concor.modl)
+round(tbl.concor[hitc.dir %in% 'Active in all Pipelines' & modl %in% 'gnls', perc.concor.modl],1)
+
+```
+
+We next investigated whether the fitting models may explain discordance between pipelines. Tcpl included nine parametric models, seven of which fit monotonic concentration-response behavior and two, the gain-loss and poly2 models, of which fit nonmonotonic behavior, noting that poly2 can fit both nonmonotonic and monotonic curves. CRStats included 13 parametric regression models, including two Brain-Cousens models (Brain and Cousens 1989), which fit nonmonotonic behavior (BC.4, BC.5). DIVER-Hill fit monotonic concentration-response behavior based on Hill model, and DIVER-Curvep fit monotonic concentration-response activity,  but could recognize certain degree of nonmonotonic response behavior, which is controlled by user-defined USHP parameter (default = 4). We hypothesized that non-monotonic fitting models would be least concordant across all four pipelines, considering DIVER-Hill only fits monotonic behavior. We found that the gain-loss model in tcpl was indeed the least concordant across all four pipelines (`r round(tbl.concor[hitc.dir %in% 'Active in all Pipelines' & modl %in% 'gnls', perc.concor.modl],1)`% of gain-loss curves were active across all four pipelines), while `r round(tbl.concor[hitc.dir %in% 'Active in all Pipelines' & modl %in% 'poly2', perc.concor.modl],1)`% of poly2 curves were concordant across all four pipelines. Poly2 demonstrated similar concordance as the remaining seven monotonic models in tcpl, which all demonstrated at least 90% of curves concordant across all four pipelines (Figure 3A). The gain-loss and poly2 models detected 9 and 6 curves, respectively, that were active in only tcpl. These findings support the hypothesis that the gain-loss model (but not poly2 model) was the least concordant across all four pipelines; however, these results also suggest that putative nonmonotonic activity was detected by monotonic models in other pipelines. 
+
+
+## Bar plot: hit call concordance by model in crstat
+
+```{r, warning=FALSE}
+
+sum(dat3$hitc.crstat)-sum(dat3$hitc.tcpl)
+dat3[hitc.crstat==0, mod.crstat := "none"]
+dat3[, sum.order2 := .N, by=mod.crstat]
+table(dat3[, c('hitc.dir','mod.crstat')])
+
+p <- ggplot(dat3[hitc.crstat ==1], 
+            aes(x=reorder(mod.crstat,sum.order2), fill=hitc.dir)) +
+  geom_bar(alpha=0.5) +
+  scale_fill_manual(values=c("gray20", "gray67","red"))+
+  theme_minimal() +
+  coord_flip() +
+  theme(legend.position="bottom")+
+  theme(text= element_text(size=14))+
+  labs(y="Frequency",
+       x="",
+       title= "CRstats hits by model")
+p
+
+#save to file
+file.dir <- paste("./figures/", sep="")
+file.name <- paste("/fig3b_hitcall_concordance_by_model_crstat_", Sys.Date(), ".png", sep="")
+file.path <- paste(file.dir, file.name, sep="")
+dir.create(path=file.dir, showWarnings = FALSE, recursive = TRUE)
+png(file.path,
+    width = 10,
+    height =4, 
+    units = "in",
+    res = 300)
+p
+dev.off()
+
+tbl.concor <- as.data.table(table(dat3[, c('mod.crstat','hitc.dir')]))
+tbl.concor[, key.modl := paste0(mod.crstat,"_",hitc.dir)]
+sum.hits.modl <- unique(dat3[, c('mod.crstat','sum.order2')])
+tbl.concor$sum.order2 <- sum.hits.modl$sum.order2[match(tbl.concor$mod.crstat, sum.hits.modl$mod.crstat)]
+tbl.concor[, perc.concor.modl := N/sum.order2*100]
+
+test <- tbl.concor[hitc.dir %in% 'Active in all Pipelines' & !mod.crstat %in% 'none',]
+mean(test$perc.concor.modl)
+sd(test$perc.concor.modl)
+
+test <- tbl.concor[hitc.dir %in% 'Active in only CRstats' & !mod.crstat %in% 'none',]
+mean(test$perc.concor.modl)
+sd(test$perc.concor.modl)
+
+test <- tbl.concor[hitc.dir %in% 'Active in >1 pipeline' & !mod.crstat %in% 'none',]
+mean(test$perc.concor.modl)
+sd(test$perc.concor.modl)
+
+# look at curves that were only active in the ln model and not tcpl
+graph <- dat3[hitc.dir %in% 'Active in only CRstats' & hitc.tcpl==0 & mod.crstat %in% 'lm']
+# did these cases appear to be explained by a particular endpoint?
+table(graph$aenm)
+
+graph <- mc5.tox2[key %in% graph$key]
+# tcplPlot( fld = "m4id", val = graph$m4id,
+#          output = "pdf", multi = TRUE, verbose = TRUE, flags=T, fileprefix = "figures/Supp_pdf3_tcplPlots_hit_lm_crstat_only_10dec24")
+
+nrow(dat3[mod.crstat %in% 'lm'])
+round(tbl.concor[hitc.dir %in% 'Active in all Pipelines' & mod.crstat %in% 'lm', perc.concor.modl], 1)
+round(tbl.concor[hitc.dir %in% 'Active in only CRstats' & mod.crstat %in% 'lm', perc.concor.modl], 1)
+round(tbl.concor[hitc.dir %in% 'Active in all Pipelines' & mod.crstat %in% 'EXD.2()', perc.concor.modl], 1)
+sum(tbl.concor[hitc.dir %in% 'Active in only CRstats', N])
+
+```
+
+Next, we evaluated hit call concordance by winning models in CRStats (Figure 3B). The lm model was the most frequent winning model in CRStats with `r nrow(dat3[mod.crstat %in% 'lm'])` active curves, of which `r round(tbl.concor[hitc.dir %in% 'Active in all Pipelines' & mod.crstat %in% 'lm', perc.concor.modl], 1)`% were active in all four pipelines and `r round(tbl.concor[hitc.dir %in% 'Active in only CRstats' & mod.crstat %in% 'lm', perc.concor.modl], 1)`% were active in only CRStats, identifying `r tbl.concor[hitc.dir %in% 'Active in only CRstats' & mod.crstat %in% 'lm', N]` curves that were not detected as active by other pipelines. The EXD.2 model was the second most frequent winning model in CRstats with `r round(tbl.concor[hitc.dir %in% 'Active in all Pipelines' & mod.crstat %in% 'EXD.2()', perc.concor.modl], 1)`% of the curves agreeing across all four pipelines and `r round(tbl.concor[hitc.dir %in% 'Active in only CRstats' & mod.crstat %in% 'EXD.2()', perc.concor.modl], 1)`% active in only CRStats. The Weibell models (W2.3, W1.3, W2.4, W1.4) demonstrated strong concordance of hits across all four pipelines (>90%). These findings suggest that the linear regression model (lm) and EXD.2 models may be more sensitive in detecting changes in activity compared to other models in CRStats and models in other pipelines, identifying `r sum(tbl.concor[hitc.dir %in% 'Active in only CRstats', N])` curves that were not identified as active in other pipelines. After inspecting curves that were active only in the CRstats lm model, discordance appeared to be explained in part by curves with a single concentration replicate outlier response at the maximum concentration tested (Supplemental PDF 1 for curves). 
+
+## Non-monotonic curves
+
+Does gain-loss in tcpl agree with weibell models in CRstat?
+
+```{r, warning=FALSE}
+
+# arif said the bc.5 and bc.4 is the comparable model to gainloss/poly
+tbl.concor <- dat3[modl %in% c('gnls','poly2') | mod.crstat %in%  c("BC.5()","BC.4()"), c('chnm','aenm','modl','mod.crstat','hitc.tcpl','hitc.crstat','key')]
+
+# gnls in tcpl and what in crstat
+tbl.concor3 <- tbl.concor[modl %in% c('gnls'),]
+nrow(tbl.concor3)
+table(tbl.concor3[, mod.crstat])
+table(tbl.concor3[, hitc.crstat])
+
+tbl.concor3 <- tbl.concor[mod.crstat %in% c("BC.5()","BC.4()"),]
+nrow(tbl.concor3)
+table(tbl.concor$aenm)
+table(tbl.concor3[, modl])
+
+# are there endpoints that seem to be explaining the hits in crstats and not tcpl
+tbl.concor4 <- tbl.concor3[hitc.tcpl==0,]
+table(tbl.concor4$aenm)
+# graph <- mc5.neuro[key2 %in% tbl.concor4$key,]
+# tcplPlot( fld = "m4id", val = graph$m4id,
+#          output = "pdf", multi = TRUE, verbose = TRUE, flags=T, fileprefix = "figures/tcplPlots_hit_BC_Crstat_inactive_tcpl_25oct24")
+# I did note that many of these are epa endpoints, rather than iuf. Not sure if this might be further explained by differences in cutoff tresholds.
+
+nrow(tbl.concor3)
+table(tbl.concor3[, mod.crstat])
+
+# example curves where it was a fit in tcpl but not BC.5 or bc.4
+tbl.concor2 <- tbl.concor[!mod.crstat %in% c("BC.5()","BC.4()"),]
+table(tbl.concor2$mod.crstat) # most of the hits were lm.1
+
+# print plots for gainloss  
+key.poly <- dat3[modl %in% c('gnls') & hitc.tcpl==1, key]
+mc5.neuro[, key := paste0(spid, "_", aenm)]
+graph <- mc5.neuro[key %in% key.poly]
+table(graph$aenm)
+# tcplPlot( type='mc', fld = "m4id", val = graph$m4id, flags=TRUE,
+#          output = "pdf", multi = TRUE, verbose = TRUE, fileprefix = "figures/figure_supp1_tcplPlots_tcpl_hits_gainloss_09dec24")
+
+# how many caspase hits were gain-loss
+check <- dat[aenm %in% 'CCTE_Mundy_HCI_hNP1_Casp3_7' & hitc.tcpl==1]
+table(check$modl)
+graph <- mc5.tox2[key %in% check$key]
+# tcplPlot( type='mc', fld = "m4id", val = graph$m4id, flags=TRUE,
+#          output = "pdf", multi = TRUE, verbose = TRUE, fileprefix = "figures/tcplPlots_tcpl_hits_casp3_endpoint_09dec24")
+
+check <- dat[aenm %in% 'CCTE_Mundy_HCI_hNP1_Casp3_7' & hitc.crstat==1]
+table(check$mod.crstat)
+
+# stat1
+table(tbl.concor[modl %in% 'gnls' & hitc.tcpl==1,mod.crstat])
+nrow(tbl.concor[hitc.crstat==1,])
+table(tbl.concor[hitc.crstat==1 & hitc.tcpl==1,modl])
+```
+
+# Chemical table, is.tested
+
+```{r, warning=FALSE, fig.width=10, fig.height=8}
+chem.tbl.assay <- unique(dat[, c('chnm','spid','aeid')])
+chem.tbl.assay$assay <- assay.tbl$assay[match(chem.tbl.assay$aeid, assay.tbl$aeid)]
+unique(chem.tbl.assay$assay)
+chem.tbl.assay[, is.tested := 1]
+chem.tbl.assay <- unique(chem.tbl.assay[, c('chnm','assay','is.tested')])
+chem.tbl.assay2 <- dcast.data.table(chem.tbl.assay, 
+                           chnm ~ assay, 
+                           value.var = 'is.tested')
+write.csv(chem.tbl.assay2, 'output/Chem_tbl_tested_by_assay_13Setp24.csv')
+rm(chem.tbl.assay)
+```
+
+# Chemical table with concentration range
+
+```{r, warning=FALSE, fig.width=10, fig.height=8}
+
+# how many concs tested for each conc/endpoint
+mc3.neuro[, key := paste0(spid,"_",aenm)]
+n.concs <- unique(mc3.neuro[, c('key','conc')])
+n.concs[, n.concs := .N, by=key]
+mc5.neuro$n.concs <- n.concs$n.concs[match(mc5.neuro$key, n.concs$key)]
+rm(n.concs)
+
+tox.concs <- unique(mc5.neuro[key %in% dat$key, c('chnm','dsstox_substance_id','casn','spid','aeid','conc_min','conc_max','n.concs','key')])
+tox.concs$assay <- assay.tbl$assay[match(tox.concs$aeid, assay.tbl$aeid)]
+
+tox.concs <- unique(tox.concs[, c('chnm','dsstox_substance_id','casn','spid','assay','conc_min','conc_max','n.concs')])
+tox.concs[, conc_min := round(conc_min, digits= 5)]
+tox.concs[, conc_max := round(conc_max, digits= 5)]
+write.csv(tox.concs, 'output/Chem_tbl_concs_tested_13Setp24.csv')
+
+```
+
+# Endpoint summary table (coff, bmad, bmr)
+
+```{r, warning=FALSE, fig.width=10, fig.height=8}
+
+# make table of endpoints with metrics
+dat[, active.by.end := sum(active.any.pipe), by=aeid]
+dat[hitc.tcpl==0, top_over_cutoff := NA]
+dat[, mean.toc := mean(top_over_cutoff, na.rm=T), by=aeid]
+hist(dat[top_over_cutoff<5,top_over_cutoff])
+dat[, mean.rmse := mean(rmse, na.rm=T), by=aeid]
+hist(dat$mean.rmse)
+dat[hitc.tcpl==0, top := NA]
+dat[, mean.top := mean(top, na.rm=T), by=aeid]
+
+endpoint.sum <- unique(dat[, c('aenm','aeid','coff','bmr','trsh.curvp','bmr.crstat')])
+endpoint.sum2 <- endpoint.sum[ , .( trsh.curvp = paste(trsh.curvp, collapse=",")), by = aenm] # two cutoffs per endpoints for trsh 
+endpoint.sum$trsh.curvp <- endpoint.sum2$trsh.curvp[match(endpoint.sum$aenm, endpoint.sum2$aenm)]
+endpoint.out <- endpoint.sum
+endpoint.out[, c('coff','bmr') := round(.SD, 2), .SDcols= c('coff','bmr') ]
+setnames(endpoint.out, c('coff','bmr','trsh.curvp','bmr.crstat'),
+         c('tcpl.cutoff','tcpl.bmr','DIVER.bmr','CRStat.bmr'))
+endpoint.out <- unique(endpoint.out)
+write.csv(endpoint.out, 'output/Endpoint_cutoffs_08Nov2024.csv')
+```
+
+# Linear regression to explain hit call concordance
+
+## Assay reproducibility metrics: mc0 only
+```{r, warning=FALSE}
+
+#-----------------------------------------------------------------------------------#
+# Calculate the CV at the mc0 for the DMSO by plate median 
+#-----------------------------------------------------------------------------------#
+
+# need to calculate cv separately for IUF2-5 bc it was pre-normalized and median/mad is 0
+# pre-normalization, as outlined in Masjothusmann 2022, was on a percent scale
+# bc we are calculating CVs, that cannot be interpreted if mean is near zero, I'm going to transform data so controls are 100 and effects are near 0
+
+# subset to data in study
+mc0.cv <- mc1.neuro[acnm %in% dat$aenm] # mc0 is the same as mc1 but without wllq=0
+
+# IUF2-5 will use the two lowest test concs instead
+mc0.1 <- mc0.cv[grep("NPC",acnm)]
+mc0.1 <- mc0.1[!grep("NPC1",acnm)]
+unique(mc0.1$acnm)
+
+mc0.1 <- mc0.1[!wllt %in% 'n']
+check <- mc0.1[, c('chnm','acnm','conc','cndx','rval','wllt')]
+mc0.1[wllt %in% 't' & cndx %in% c(1,2), wllt := 'n']
+mc0.1[, rval := (rval-100)*-1] # flip % scale
+
+mc0.2 <- mc0.cv[!acnm %in% mc0.1$acnm]
+mc0.2 <- rbind(mc0.2, mc0.1) # bind the updated IUF2-5 control wells
+rm(mc0.1)
+rm(mc0.cv)
+cv.res <- mc0.2[, list(nmed = median(rval[wllt=="n"], na.rm=TRUE),
+                     nmad = mad(rval[wllt=="n"], na.rm=TRUE)), by=c('acid','acnm')]
+cv.res[, nmed := abs(nmed)]
+cv.res[, cv := (nmad / nmed)*100]
+
+#-----------------------------------------------------------------------------------#
+# Identify reference chemicals for all endpoints for Z-prime/ssmd/sn calculation
+#-----------------------------------------------------------------------------------#
+
+p.well.spid <- unique(mc0.2[wllt %in% 'p', c('acnm','chnm','dsstox_substance_id','spid','wllt')])
+# are any endpoints missing
+setdiff(dat$aenm, p.well.spid$acnm)
+# [1] "IUF_NPC2a_radial_glia_migration_72hr"          
+# [2] "IUF_NPC2a_radial_glia_migration_120hr"         
+# [3] "IUF_NPC2b_neuronal_migration_120hr"            
+# [4] "IUF_NPC2c_oligodendrocyte_migration_120hr"     
+# [5] "IUF_NPC3_neuronal_differentiation_120hr"       
+# [6] "IUF_NPC4_neurite_length_120hr"                 
+# [7] "IUF_NPC4_neurite_area_120hr"                   
+# [8] "IUF_NPC5_oligodendrocyte_differentiation_120hr"
+# [9] "IUF_NPC2-5_cell_number_120hr"  
+
+# add pos controls for these endpoints based on oecd initial recommendation
+need.pos.ctrl <- setdiff(dat$aenm, p.well.spid$acnm)
+mc0.2[acnm %in% need.pos.ctrl & chnm %in% 'Cadmium chloride'& conc>=10, wllt := 'p' ]
+mc0.2[acnm %in% need.pos.ctrl & chnm %in% 'Hexachlorophene'& conc>=10, wllt := 'p' ]
+mc0.2[acnm %in% need.pos.ctrl & chnm %in% 'Haloperidol'& conc>=10, wllt := 'p' ]
+mc0.2[acnm %in% need.pos.ctrl & chnm %in% 'Paraquat dichloride'& conc>=10, wllt := 'p' ]
+mc0.2[acnm %in% need.pos.ctrl & chnm %in% 'Trichlorfon'& conc>=10, wllt := 'p' ]
+
+p.well.spid <- unique(mc0.2[wllt %in% 'p', c('acnm','chnm','dsstox_substance_id','spid','wllt')])
+# are any endpoints missing
+setdiff(dat$aenm, p.well.spid$acnm) # all endpoints have a pwell
+
+# add lowest conc as n wells to introduce variability for endpoints that were pre-normlaized (IUF2-5)
+mc0.2[wllt %in% 't' & cndx<3, wllt := 'n']
+
+# Assay reproducibility metrics for MEA NFA
+#-----------------------------------------------------------------------------------#
+mc0.2$aenm <- mc3.neuro$aenm[match(mc0.2$acnm, mc3.neuro$aenm)]
+mc0.2$aeid <- mc3.neuro$aeid[match(mc0.2$acnm, mc3.neuro$aenm)]
+
+# aq <- function(ac){
+#   dat <- mc0.2[wllt %in% c('p','n') & aenm %in% unique(dat$aenm)]
+#   agg <- dat[ , list(
+#     spid = spid,
+#     chnm = chnm,
+#     dsstox_substance_id = dsstox_substance_id,
+#     nmed = median(rval[wllt=="n"], na.rm=TRUE),
+#     nmad = mad(rval[wllt=="n"], na.rm=TRUE),
+#     pos.med = median(rval[wllt %in% 'p'], na.rm=TRUE),
+#     pos.mad = mad(rval[wllt %in% 'p'], na.rm=TRUE)
+#   ), by = list(aeid, apid)] 
+#   
+#   agg[ , zprm.pos := 1 - ((3 * (pos.mad + nmad)) / abs(pos.med - nmed))]
+#   
+#   agg[ , ssmd.pos := (pos.med - nmed) / sqrt(pos.mad^2 + nmad^2 )]
+#   
+#   agg[ , sn.pos :=  (pos.med - nmed) / nmad]
+#   
+#   agg[ , cv := (nmad / nmed)*100]
+#   
+#   acqu <- agg[ ,       list(nmed   = round(median(nmed, na.rm = TRUE),2),
+#                        nmad   = round(median(nmad, na.rm = TRUE), 2),
+#                        pos.med = round(median(pos.med, na.rm = TRUE),2),
+#                        pos.mad = round(median(pos.mad, na.rm = TRUE),2),
+#                   
+#                        zprm.pos = round(median(zprm.pos, na.rm = TRUE),2),
+#                       
+#                        ssmd.pos = round(median(ssmd.pos, na.rm = TRUE),0),
+#                     
+#                        sn.pos = round(median(sn.pos, na.rm = TRUE),2),
+#                       
+#                        cv = round(median(cv, na.rm = TRUE),2)
+#                        ), by=list(aeid)]
+#   
+#   return(acqu)
+# } #per acid
+# 
+# aeids <- unique(dat$aeid)
+# aqList <- lapply(aeids, aq)
+# 
+# aqd <- rbindlist(aqList)
+# zprm.mc0 <-unique(aqd)
+# rm(aqd)
+# rm(aqList)
+# 
+# zprm.mc0 <- as.data.table(zprm.mc0)
+# zprm.mc0$aenm <- dat$aenm[match(zprm.mc0$aeid, dat$aeid)]
+# 
+# zprm.mc0$cv.not.by.plate <- cv.res$cv[match(zprm.mc0$aenm, cv.res$acnm)]
+# #zprm.mc3[zprm.pos<0, zprm.pos := 0] # the degree of negative z-prime values is not relevant
+# write.csv(zprm.mc0, 'output/Metrics_CV_Zprime_mc0_by_plate_03feb2025.csv')
+
+zprm.mc0 <- as.data.table(read.csv('output/Metrics_CV_Zprime_mc0_by_plate_03feb2025.csv'))
+rm(mc0.2, mc3.neuro)
+
+```
+
+## Multiple linear regression by endpoint
+
+```{r, warning=FALSE}
+
+# add metrics to endpoint.sum
+endpoint.out <- merge(endpoint.out, zprm.mc0, by='aenm')
+
+# look at percent concordance across all (active and inactive)
+dat[, total.curves := .N, by=aenm]
+dat[, all.concor := ifelse(hitc.tcpl==hitc.crstat&
+                             hitc.hill==hitc.curvp&
+                             hitc.curvp==hitc.tcpl,1,0)]
+dat[, all.concor.sum := sum(all.concor), by=aenm]
+dat[, perc.conc.all := all.concor.sum/total.curves*100, by=aenm]
+
+endpoint.out$perc.conc.all <- dat$perc.conc.all[match(endpoint.out$aenm, dat$aenm)]
+
+# compare with cv2 only
+model <- lm(perc.conc.all ~ zprm.pos + ssmd.pos + cv , data = endpoint.out)
+summary(model)
+
+```
+
+# Table of tcpl model parameters
+
+```{r, warning=FALSE}
+
+modls <- as.data.table(unique(mc5.tox2[, modl]))
+
+# make long format with parameters
+params.long <- melt(mc5.tox2, id.vars= c('modl'),
+             measure.vars=c('tp','ga','p','b','q','la','a'),
+             variable.name="params")
+modl.con <- as.data.table("cnst")
+setnames(modl.con,"V1","modl")
+params.long <- rbind(params.long, modl.con, fill=T)
+params.long[modl %in% "cnst", value := 0]
+params.long <- params.long[!is.na(value),]
+params.sum <- unique(params.long[, c('modl','params')])
+params.sum[, N.params := .N, by=modl]
+params.sum[, list.params := toString(params), by=modl]
+params.sum2 <- unique(params.sum[, c('modl','N.params','list.params')])
+params.sum2[modl %in% "cnst", N.params := 0]
+params.sum2
+
+```
+
+# Comparing all BMR's
+
+## Compare BMRs to percent concordance
+
+```{r}
+
+dat4 <- unique(dat[, c('aenm','bmr','coff','trsh.curvp','bmr.crstat','perc.conc.all')])
+dat4[, max.trsh := max(trsh.curvp), by=aenm]
+dat4 <- dat4[max.trsh == trsh.curvp]
+
+plot1 <- ggplot(data=dat4, aes(x=bmr, y=perc.conc.all)) +
+  geom_point(size=2, alpha=.4)+ 
+  ylim(30,110)+
+    xlab(expression(paste("tcpl-BMR1"))) +
+  ylab(expression(paste("Percent concordant"))) +
+  stat_poly_line() +
+  stat_poly_eq(use_label(c("R2","p"))) +
+  #stat_cor(method = "pearson")+
+  theme_classic() 
+
+plot1
+
+plot2 <- ggplot(data=dat4, aes(x=bmr.crstat, y=perc.conc.all)) +
+  geom_point(size=2, alpha=.4)+ 
+    ylim(30,110)+
+    xlab(expression(paste("CRStats (BMR)"))) +
+  ylab(expression(paste("Percent concordant"))) +
+  stat_poly_line() +
+  stat_poly_eq(use_label(c("R2","p"))) +
+  # stat_cor(method = "pearson")+
+  theme_classic() 
+
+plot2
+
+plot3 <- ggplot(data=dat4, aes(x=trsh.curvp, y=perc.conc.all)) +
+  geom_point(size=2, alpha=.4)+ 
+    ylim(30,110)+
+    xlab(expression(paste("DIVER (TRSH)"))) +
+  ylab(expression(paste("Percent concordant"))) +
+  stat_poly_line() +
+  stat_poly_eq(use_label(c("R2","p"))) +
+  # stat_cor(method = "pearson")+
+  theme_classic() 
+
+plot3
+
+plot4 <- ggplot(data=dat4, aes(x=coff, y=perc.conc.all)) +
+  geom_point(size=2, alpha=.4)+ 
+    ylim(30,110)+
+    xlab(expression(paste("tcpl-BMR2"))) +
+  ylab(expression(paste("Percent concordant"))) +
+  stat_poly_line() +
+  stat_poly_eq(use_label(c("R2","p"))) +
+  # stat_cor(method = "pearson")+
+  theme_classic() 
+
+plot4
+
+figure <- ggarrange( plot1, plot2, plot3, plot4, 
+                    labels = c("A", "B", "C", "D"),
+                    ncol = 2, nrow = 2)
+figure
+
+#save to file
+file.dir <- paste("./figures/", sep="")
+file.name <- paste("/fig2_bmr_perc_concor_", Sys.Date(), ".png", sep="")
+file.path <- paste(file.dir, file.name, sep="")
+dir.create(path=file.dir, showWarnings = FALSE, recursive = TRUE)
+png(file.path,
+    width = 12,
+    height = 7, #change from 8 to 20
+    units = "in",
+    res = 300)
+figure
+dev.off()
+```
+
+## Compare BMRs between pipelines
+
+```{r}
+
+dat4$assay <- dat$assay[match(dat4$aenm, dat$aenm)]
+
+# no legend
+plot1 <- ggplot(data=dat4, aes(x=bmr, y=coff, color=assay)) +
+  geom_point(size=2)+ 
+  xlab(expression(paste("tcpl-BMR1"))) +
+  ylab(expression(paste("tcpl-BMR2"))) +
+  ylim(0,100)+
+  xlim(0,100)+
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=10, linetype="dashed") +
+  geom_abline(slope=1, intercept=-10, linetype="dashed") +
+  theme_bw()+
+  theme(legend.position="None")
+plot1 
+
+plot2 <- ggplot(data=dat4, aes(x=bmr, y=trsh.curvp, color=assay)) +
+  geom_point(size=2)+ 
+  xlab(expression(paste("tcpl-BMR1"))) +
+  ylab(expression(paste("DNT-DIVER (trsh)"))) +
+  ylim(0,100)+
+  xlim(0,100)+
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=10, linetype="dashed") +
+  geom_abline(slope=1, intercept=-10, linetype="dashed") +
+  theme_bw()+
+  theme(legend.position="None")
+plot2
+
+plot3 <- ggplot(data=dat, aes(x=coff, y=trsh.curvp, color=assay)) +
+  geom_point(size=2)+ 
+  xlab(expression(paste("tcpl-BMR2"))) +
+  ylab(expression(paste("DNT-DIVER (trsh)"))) +
+  ylim(0,100)+
+  xlim(0,100)+
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=10, linetype="dashed") +
+  geom_abline(slope=1, intercept=-10, linetype="dashed") +
+  theme_bw()+
+  theme(legend.position="None")
+plot3
+
+plot4 <- ggplot(data=dat, aes(x=coff, y=bmr.crstat, color=assay)) +
+  geom_point(size=2)+ 
+  xlab(expression(paste("tcpl-BMR2"))) +
+  ylab(expression(paste("CRStat (bmr)"))) +
+  ylim(0,100)+
+  xlim(0,100)+
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=10, linetype="dashed") +
+  geom_abline(slope=1, intercept=-10, linetype="dashed") +
+  theme_bw()+
+  theme(legend.position="None")
+plot4
+
+plot5 <- ggplot(data=dat, aes(x=trsh.curvp, y=bmr.crstat, color=assay)) +
+  geom_point(size=2)+ 
+  ylab(expression(paste("CRStat (bmr)"))) +
+  xlab(expression(paste("DNT-DIVER (trsh)"))) +
+  ylim(0,100)+
+  xlim(0,100)+
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=10, linetype="dashed") +
+  geom_abline(slope=1, intercept=-10, linetype="dashed") +
+  theme_bw()+
+  theme(legend.position="None")
+plot5
+
+plot6 <- ggplot(data=dat, aes(x=bmr, y=bmr.crstat, color=assay)) +
+  geom_point(size=2)+ 
+  xlab(expression(paste("tcpl-BMR1"))) +
+  ylab(expression(paste("CRStat (bmr)"))) +
+  ylim(0,100)+
+  xlim(0,100)+
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=10, linetype="dashed") +
+  geom_abline(slope=1, intercept=-10, linetype="dashed") +
+  theme_bw()+
+  theme(legend.position="None")
+plot6
+
+my_legend <- get_legend(plot.leg)
+library(ggpubr)
+leg.fig <- as_ggplot(my_legend)
+
+figure <- ggarrange(plot1, plot2, plot3, plot4, plot5,plot6, leg.fig,
+                    labels = c("A", "B", "C", "D", "E", "F"),
+                    ncol = 3, nrow = 3)
+figure
+
+#save to file'
+file.dir <- paste("./figures/", sep="")
+file.name <- paste("/fig_supp3_compare_treshold_cutoffs_axes_free_", Sys.Date(), ".png", sep="")
+file.path <- paste(file.dir, file.name, sep="")
+dir.create(path=file.dir, showWarnings = FALSE, recursive = TRUE)
+png(file.path,
+    width = 10,
+    height = 10, #change from 8 to 20
+    units = "in",
+    res = 300)
+figure
+dev.off()
+
+```
+
+
+# Comparing BMC's by curve-fit
+
+## Make table of BMD ranges
+
+```{r}
+
+bmc.range <- dat[, c('chnm','spid','aenm','bmd','bmd.hill','bmd.curvp','bmd.crstat')]
+
+cols.change <- c('bmd','bmd.hill','bmd.curvp','bmd.crstat')
+
+bmc.range[, na.count := apply(.SD, 1, function(x) sum(is.na(x))), .SDcols = cols.change]
+
+bmc.range[, min.bmc := apply(.SD, 1, min, na.rm=T), .SDcols = cols.change]
+bmc.range[, max.bmc := apply(.SD, 1, max, na.rm=T), .SDcols = cols.change]
+bmc.range[, bmc.range := max.bmc - min.bmc]
+bmc.range[na.count>=3, bmc.range := NA]
+
+bmc.range <- bmc.range[, c('chnm','spid','aenm','bmd','bmd.hill','bmd.curvp','bmd.crstat', 'bmc.range')]
+
+median(bmc.range$bmc.range, na.rm=T)
+
+```
+
+## Endpoints with the same cutoff (crstats vs diver curvp)
+
+```{r}
+
+dat.end <- dat[aenm %in% 'CCTE_Shafer_MEA_dev_firing_rate_mean',]
+
+unique(dat.end$trsh.curvp) # 50/ 55
+unique(dat.end$bmr.crstat) # 50
+unique(dat.end$bmr) # 53.3
+unique(dat.end$coff) # 70
+
+plot1a <- ggplot(data=dat.end, aes(x=log10(bmd.curvp), y=log10(bmd.crstat)))+
+  geom_point(size=2, alpha=.4)+ 
+  xlab(expression(paste("DIVER-Curvep BMC (log10 ",mu,"M)"))) +
+  ylab(expression(paste("CRStats BMD (log10 ",mu,"M)"))) +
+  xlim(-3, 2.3 ) +
+  ylim(-3, 2.3) +
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=0.5, linetype="dashed") +
+  geom_abline(slope=1, intercept=-0.5, linetype="dashed") +
+  stat_cor(method = "pearson", label.x = -3, label.y = 2.2)+
+  theme_bw() +
+  ggtitle('CCTE_Shafer_MEA_dev_\nfiring_rate_mean\nCRStats BMR: 50\nDIVER-Curvep BMR: 50')
+
+plot1a
+
+dat.end <- dat[aenm %in% 'CCTE_Shafer_MEA_dev_interburst_interval_mean',]
+
+unique(dat.end$trsh.curvp) # 45
+unique(dat.end$bmr.crstat) # 45
+unique(dat.end$bmr) # 44.9
+unique(dat.end$coff) # 67
+
+plot1b <- ggplot(data=dat.end, aes(x=log10(bmd.curvp), y=log10(bmd.crstat)))+
+  geom_point(size=2, alpha=.4)+ 
+  xlab(expression(paste("DIVER-Curvep BMC (log10 ",mu,"M)"))) +
+  ylab(expression(paste("CRStats BMC (log10 ",mu,"M)"))) +
+  xlim(-3, 2.3 ) +
+  ylim(-3, 2.3) +
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=0.5, linetype="dashed") +
+  geom_abline(slope=1, intercept=-0.5, linetype="dashed") +
+  stat_cor(method = "pearson", label.x = -3, label.y = 2.2)+
+  theme_bw() +
+  ggtitle('CCTE_Shafer_MEA_dev_\ninterburst_interval_mean\nCRStats BMR: 45\nDIVER-Curvep BMR: 45')
+
+plot1b
+
+dat.end <- dat[aenm %in% 'CCTE_Mundy_HCI_Cortical_Synap&Neur_Matur_NeuronCount',]
+
+unique(dat.end$trsh.curvp) # 25
+unique(dat.end$bmr.crstat) # 25
+unique(dat.end$bmr) # 17.8
+unique(dat.end$coff) # 30
+
+plot1c <- ggplot(data=dat.end, aes(x=log10(bmd.curvp), y=log10(bmd.crstat)))+
+  geom_point(size=2, alpha=.4)+ 
+  xlab(expression(paste("DIVER-Curvep BMC (log10 ",mu,"M)"))) +
+  ylab(expression(paste("CRStats BMC (log10 ",mu,"M)"))) +
+  xlim(-3, 2.3 ) +
+  ylim(-3, 2.3) +
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=0.5, linetype="dashed") +
+  geom_abline(slope=1, intercept=-0.5, linetype="dashed") +
+  stat_cor(method = "pearson", label.x = -3, label.y = 2.2)+
+  theme_bw() +
+  ggtitle('CCTE_Mundy_HCI_Cortical_\nSynap&Neur_Matur_NeuronCount\nCRStats BMR: 25\nDIVER-Curvep BMR: 25')
+
+plot1c
+
+```
+
+## Endpoints with different cutoffs (crstats vs diver curvp)
+
+```{r}
+
+dat.end <- dat[aenm %in% 'CCTE_Shafer_MEA_dev_bursting_electrodes_number',]
+
+unique(dat.end$trsh.curvp) # 35
+unique(dat.end$bmr.crstat) # 40
+unique(dat.end$bmr) # 37.2
+unique(dat.end$coff) # 30
+
+plot2a <- ggplot(data=dat.end, aes(x=log10(bmd.curvp), y=log10(bmd.crstat)))+
+  geom_point(size=2, alpha=.4)+ 
+  xlab(expression(paste("DIVER-Curvep BMC (log10 ",mu,"M)"))) +
+  ylab(expression(paste("CRStats BMC (log10 ",mu,"M)"))) +
+  xlim(-3, 2.3 ) +
+  ylim(-3, 2.3) +
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=0.5, linetype="dashed") +
+  geom_abline(slope=1, intercept=-0.5, linetype="dashed") +
+  stat_cor(method = "pearson", label.x = -3, label.y = 2.2)+
+  theme_bw() +
+  ggtitle('CCTE_Shafer_MEA_dev_\nbursting_electrodes_number\nCRStats BMR: 35\nDIVER-Curvep BMR: 40')
+plot2a
+
+dat.end <- dat[aenm %in% 'CCTE_Shafer_MEA_dev_mutual_information_norm',]
+
+unique(dat.end$trsh.curvp) # 40
+unique(dat.end$bmr.crstat) # 55
+unique(dat.end$bmr) # 125
+unique(dat.end$coff) # 69.9
+
+plot2b <- ggplot(data=dat.end, aes(x=log10(bmd.curvp), y=log10(bmd.crstat)))+
+  geom_point(size=2, alpha=.4)+ 
+  xlab(expression(paste("DIVER-Curvep BMC (log10 ",mu,"M)"))) +
+  ylab(expression(paste("CRStats BMC (log10 ",mu,"M)"))) +
+  xlim(-3, 2.3 ) +
+  ylim(-3, 2.3) +
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=0.5, linetype="dashed") +
+  geom_abline(slope=1, intercept=-0.5, linetype="dashed") +
+  stat_cor(method = "pearson", label.x = -3, label.y = 2.2)+
+  theme_bw() +
+  ggtitle('CCTE_Shafer_MEA_dev_\nmutual_information_norm\nCRStats BMR: 40\nDIVER-Curvep BMR: 55')
+plot2b
+
+dat.end <- dat[aenm %in% 'CCTE_Mundy_HCI_Cortical_Synap&Neur_Matur_NeuriteLength',]
+
+unique(dat.end$trsh.curvp) # 30
+unique(dat.end$bmr.crstat) # 20
+unique(dat.end$bmr) # 14.6
+unique(dat.end$coff) # 30
+
+plot2c <- ggplot(data=dat.end, aes(x=log10(bmd.curvp), y=log10(bmd.crstat)))+
+  geom_point(size=2, alpha=.4)+ 
+  xlab(expression(paste("DIVER-Curvep BMC (log10 ",mu,"M)"))) +
+  ylab(expression(paste("CRStats BMC (log10 ",mu,"M)"))) +
+  xlim(-3, 2.3 ) +
+  ylim(-3, 2.3) +
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=0.5, linetype="dashed") +
+  geom_abline(slope=1, intercept=-0.5, linetype="dashed") +
+  stat_cor(method = "pearson", label.x = -3, label.y = 2.2)+
+  theme_bw() +
+  ggtitle('CCTE_Mundy_HCI_Cortical_\nSynap&Neur_Matur_NeuriteLength\nCRStats BMR: 30\nDIVER-Curvep BMR: 20')
+plot2c
+
+```
+
+
+### Supp figure compare BMR to BMC analysis
+
+```{r}
+#save to file
+figure <- ggarrange(plot1a, plot1b, plot1c, plot2a,
+                    plot2b, plot2c, 
+                    labels = c("A", "B", "C", "D", "E", "F"),
+                    ncol = 3, nrow = 2)
+figure
+
+#save to file
+file.dir <- paste("./figures/", sep="")
+file.name <- paste("/fig_supp4_compare_bmr_to_bmc_acc_", Sys.Date(), ".png", sep="")
+file.path <- paste(file.dir, file.name, sep="")
+dir.create(path=file.dir, showWarnings = FALSE, recursive = TRUE)
+png(file.path,
+    width = 11,
+    height = 8.5, #change from 8 to 20
+    units = "in",
+    res = 300)
+figure
+dev.off()
+
+```
+
+## Stats for plots
+
+```{r}
+
+cor.tbl <- dat[, c('chnm','spid','bmd','acc','bmd.crstat','bmd.hill','bmd.curvp')]
+cor.tbl[, bmd.log := log10(bmd)]
+cor.tbl[, acc.log := log10(acc)]
+cor.tbl[, bmd.log.hill := log10(bmd.hill)]
+cor.tbl[, bmd.log.crstat := log10(bmd.crstat)]
+cor.tbl[, bmd.log.curvp := log10(bmd.curvp)]
+
+cor1 <- cor(cor.tbl$bmd.log, cor.tbl$bmd.log.crstat, method = c("pearson"), use = "pairwise.complete.obs")
+cor2 <- cor(cor.tbl$bmd.log, cor.tbl$bmd.log.hill, method = c("pearson"),use = "pairwise.complete.obs")
+cor3 <- cor(cor.tbl$bmd.log, cor.tbl$bmd.log.curvp, method = c("pearson"),use = "pairwise.complete.obs")
+cor4 <- cor(cor.tbl$bmd.log.hill, cor.tbl$bmd.log.curvp, method = c("pearson"),use = "pairwise.complete.obs")
+cor5 <- cor(cor.tbl$bmd.log.hill, cor.tbl$bmd.log.crstat, method = c("pearson"),use = "pairwise.complete.obs")
+cor6 <- cor(cor.tbl$bmd.log.curvp, cor.tbl$bmd.log.crstat, method = c("pearson"),use = "pairwise.complete.obs")
+
+cor7 <- cor(cor.tbl$bmd.log.curvp, cor.tbl$acc.log, method = c("pearson"),use = "pairwise.complete.obs")
+cor8 <- cor(cor.tbl$acc.log, cor.tbl$bmd.log.crstat, method = c("pearson"),use = "pairwise.complete.obs")
+cor9 <- cor(cor.tbl$acc.log, cor.tbl$bmd.log.curvp, method = c("pearson"),use = "pairwise.complete.obs")
+cor10 <- cor(cor.tbl$acc.log, cor.tbl$bmd.log.hill, method = c("pearson"),use = "pairwise.complete.obs")
+
+cors <- c(cor1, cor2, cor3, cor4, cor5, cor6, cor7, cor8, cor9, cor10)
+mean(cors, na.rm=T)
+sd(cors, na.rm=T)
+
+# rmse
+rmse.acc.hill <- cor.tbl[complete.cases(acc.log, bmd.log.hill), rmse(acc.log, bmd.log.hill)]
+rmse.acc.crstat <- cor.tbl[complete.cases(acc.log, bmd.log.crstat), rmse(acc.log, bmd.log.crstat)]
+rmse.acc.curvp <- cor.tbl[complete.cases(acc.log, bmd.log.curvp), rmse(acc.log, bmd.log.curvp)]
+rmse.acc.tcpl <- cor.tbl[complete.cases(bmd.log, acc.log), rmse(bmd.log, acc.log)]
+
+rmse.tcpl.hill <- cor.tbl[complete.cases(bmd.log, bmd.log.hill), rmse(bmd.log, bmd.log.hill)]
+rmse.tcpl.crstat <- cor.tbl[complete.cases(bmd.log, bmd.log.crstat), rmse(bmd.log, bmd.log.crstat)]
+rmse.tcpl.curvp <- cor.tbl[complete.cases(bmd.log, bmd.log.curvp), rmse(bmd.log, bmd.log.curvp)]
+rmse.curvp.hill <- cor.tbl[complete.cases(bmd.log.curvp, bmd.log.hill),  rmse(bmd.log.curvp, bmd.log.hill)]
+rmse.curvp.crstat <- cor.tbl[complete.cases(bmd.log.curvp, bmd.log.crstat), rmse(bmd.log.curvp, bmd.log.crstat)]
+rmse.crstat.hill <- cor.tbl[complete.cases(bmd.log.crstat, bmd.log.hill), rmse(bmd.log.crstat, bmd.log.hill)]
+
+```
+
+Find extreme cases between DIVER-curvep and DIVER-hill. How many DIVER-Hill were more potent than DIVER-curvep by 0.5
+```{r}
+cor.tbl[, diver.diff := bmd.log.curvp - bmd.log.hill]
+cor.tbl[, diver.diff.bin := ifelse(diver.diff>=0.5,1,0)]
+
+sum(cor.tbl$diver.diff.bin, na.rm=T)/nrow(cor.tbl[!is.na(diver.diff.bin)])*100
+
+cor.tbl[, diver.diff := bmd.log.hill - bmd.log.curvp]
+cor.tbl[, diver.diff.bin := ifelse(diver.diff>=0.5,1,0)]
+
+sum(cor.tbl$diver.diff.bin, na.rm=T)/nrow(cor.tbl[!is.na(diver.diff.bin)])*100
+
+```
+
+
+## Correlation Plots
+
+```{r}
+
+plot1a <- ggplot(data=dat[bmd<100 & acc< 100 & hitc.tcpl==1,], aes(x=log10(acc), y=log10(bmd))) +
+  geom_point(size=2, alpha=.4)+ 
+  xlab(expression(paste("tcpl (acc) "))) +
+  ylab(expression(paste("tcpl (bmc) "))) +
+  xlim(-3, 2.3 ) +
+  ylim(-3, 2.3) +
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=0.5, linetype="dashed") +
+  geom_abline(slope=1, intercept=-0.5, linetype="dashed") +
+  stat_cor(method = "pearson", label.x = -3, label.y = 2.2)+
+    annotate("text", hjust=0, x=-3, y=1.9, label= paste0("RMSE=",round(rmse.acc.tcpl,2))) +
+  theme_bw() 
+plot1a
+
+plot1b <- ggplot(data=dat[acc< 100 & hitc.tcpl==1,], aes(x=log10(acc), y=log10(bmd.hill))) +
+  geom_point(size=2, alpha=.4)+ 
+  xlab(expression(paste("tcpl (acc) "))) +
+  ylab(expression(paste("DIVER-Hill (bmc) "))) +
+  xlim(-3, 2.3) +
+  ylim(-3, 2.3) +
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=0.5, linetype="dashed") +
+  geom_abline(slope=1, intercept=-0.5, linetype="dashed") +
+  stat_cor(method = "pearson", label.x = -3, label.y = 2.2)+
+    annotate("text", hjust=0, x=-3, y=1.9, label= paste0("RMSE=",round(rmse.acc.hill,2))) +
+  theme_bw() 
+plot1b
+
+plot1c <- ggplot(data=dat[acc< 100 & hitc.tcpl==1,], aes(x=log10(acc), y=log10(bmd.curvp))) +
+  geom_point(size=2, alpha=.4)+ 
+  xlab(expression(paste("tcpl (acc) "))) +
+  ylab(expression(paste("DIVER-Curvep (bmc) "))) +
+  xlim(-3, 2.3) +
+  ylim(-3, 2.3) +
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=0.5, linetype="dashed") +
+  geom_abline(slope=1, intercept=-0.5, linetype="dashed") +
+  stat_cor(method = "pearson", label.x = -3, label.y = 2.2)+
+    annotate("text", hjust=0, x=-3, y=1.9, label= paste0("RMSE=",round(rmse.acc.curvp,2))) +
+  theme_bw() 
+plot1c
+
+plot1d <- ggplot(data=dat[acc< 100 & hitc.tcpl==1,], aes(x=log10(acc), y=log10(bmd.crstat))) +
+  geom_point(size=2, alpha=.4)+ 
+  xlab(expression(paste("tcpl (acc) "))) +
+  ylab(expression(paste("CRStats (bmc) "))) +
+  xlim(-3, 2.3) +
+  ylim(-3, 2.3) +
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=0.5, linetype="dashed") +
+  geom_abline(slope=1, intercept=-0.5, linetype="dashed") +
+  stat_cor(method = "pearson", label.x = -3, label.y = 2.2)+
+    annotate("text", hjust=0, x=-3, y=1.9, label= paste0("RMSE=",round(rmse.acc.crstat,2))) +
+  theme_bw() 
+plot1d
+
+
+plot2 <- ggplot(data=dat[bmd<100 & bmd.hill<100,], aes(x=log10(bmd.hill), y=log10(bmd))) +
+  geom_point(size=2, alpha=.4)+ 
+  xlab(expression(paste("DIVER-Hill (bmc)"))) +
+  ylab(expression(paste("tcpl (bmc)"))) +
+  xlim(-3, 2.3) +
+  ylim(-3, 2.3) +
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=0.5, linetype="dashed") +
+  geom_abline(slope=1, intercept=-0.5, linetype="dashed") +
+  stat_cor(method = "pearson", label.x = -3, label.y = 2.2)+
+  annotate("text", hjust=0, x=-3, y=1.9, label= paste0("RMSE=",round(rmse.tcpl.hill,2))) +
+  theme_bw() 
+plot2 
+
+plot3 <- ggplot(data=dat[bmd<100 & bmd.curvp<100,], aes(x=log10(bmd.curvp), y=log10(bmd))) +
+  geom_point(size=2, alpha=.4)+ 
+  xlab(expression(paste("DIVER-Curvep (bmc)"))) +
+  ylab(expression(paste("tcpl (bmc)"))) +
+  xlim(-3, 2.3) +
+  ylim(-3, 2.3) +
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=0.5, linetype="dashed") +
+  geom_abline(slope=1, intercept=-0.5, linetype="dashed") +
+  stat_cor(method = "pearson", label.x = -3, label.y = 2.2)+
+  annotate("text", hjust=0, x=-3, y=1.9, label= paste0("RMSE=",round(rmse.tcpl.curvp,2))) +
+  theme_bw() 
+plot3
+
+plot4 <- ggplot(data=dat[bmd.hill<100 & bmd.curvp<100,], aes(x=log10(bmd.curvp), y=log10(bmd.hill))) +
+  geom_point(size=2, alpha=.4)+ 
+  xlab(expression(paste("DIVER-Curvep (bmc)"))) +
+  ylab(expression(paste("DIVER-Hill (bmc)"))) +
+  xlim(-3, 2.3) +
+  ylim(-3, 2.3) +
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=0.5, linetype="dashed") +
+  geom_abline(slope=1, intercept=-0.5, linetype="dashed") +
+  stat_cor(method = "pearson", label.x = -3, label.y = 2.2)+
+  annotate("text", hjust=0, x=-3, y=1.9, label= paste0("RMSE=",round(rmse.curvp.hill,2))) +
+  theme_bw() 
+plot4
+
+plot5 <- ggplot(data=dat[bmd<100 & bmd.crstat<100,], aes(x=log10(bmd.crstat), y=log10(bmd))) +
+  geom_point(size=2, alpha=.4)+ 
+  xlab(expression(paste("CRStats (bmc)"))) +
+  ylab(expression(paste("tcpl (bmc)"))) +
+  xlim(-3, 2.3) +
+  ylim(-3, 2.3) +
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=0.5, linetype="dashed") +
+  geom_abline(slope=1, intercept=-0.5, linetype="dashed") +
+  stat_cor(method = "pearson", label.x = -3, label.y = 2.2)+
+  annotate("text", hjust=0, x=-3, y=1.9, label= paste0("RMSE=",round(rmse.tcpl.crstat,2))) +
+  theme_bw() 
+plot5
+
+plot6 <- ggplot(data=dat[bmd.curvp<100 & bmd.crstat<100,], aes(x=log10(bmd.curvp), y=log10(bmd.crstat))) +
+  geom_point(size=2, alpha=.4)+ 
+  xlab(expression(paste("DIVER Curvep (bmc)"))) +
+  ylab(expression(paste("CRStat (bmc)"))) +
+  xlim(-3, 2.3) +
+  ylim(-3, 2.3) +
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=0.5, linetype="dashed") +
+  geom_abline(slope=1, intercept=-0.5, linetype="dashed") +
+  stat_cor(method = "pearson", label.x = -3, label.y = 2.2)+
+  annotate("text", hjust=0, x=-3, y=1.9, label= paste0("RMSE=",round(rmse.curvp.crstat,2))) +
+  theme_bw() 
+plot6
+
+plot7 <- ggplot(data=dat[bmd.curvp<100 & bmd.crstat<100,], aes(x=log10(bmd.crstat), y=log10(bmd.hill))) +
+  geom_point(size=2, alpha=.4)+ 
+  xlab(expression(paste("CRStats (bmc)"))) +
+  ylab(expression(paste("DIVER Hill (bmc)"))) +
+  xlim(-3, 2.3) +
+  ylim(-3, 2.3) +
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=0.5, linetype="dashed") +
+  geom_abline(slope=1, intercept=-0.5, linetype="dashed") +
+  stat_cor(method = "pearson", label.x = -3, label.y = 2.2)+
+  annotate("text", hjust=0, x=-3, y=1.9, label= paste0("RMSE=",round(rmse.crstat.hill,2))) +
+  theme_bw() 
+plot7
+
+#save to file
+figure <- ggarrange(plot1a, plot1b, plot1c, plot1d,
+                    plot2, plot3, plot5, plot4,plot7, plot6, 
+                    labels = c("A", "B", "C", "D", "E", "F"),
+                    ncol = 5, nrow = 2)
+figure
+
+#save to file
+file.dir <- paste("./figures/", sep="")
+file.name <- paste("/fig4_compare_bmds_acc_", Sys.Date(), ".png", sep="")
+file.path <- paste(file.dir, file.name, sep="")
+dir.create(path=file.dir, showWarnings = FALSE, recursive = TRUE)
+png(file.path,
+    width = 16,
+    height = 7, #change from 8 to 20
+    units = "in",
+    res = 300)
+figure
+dev.off()
+```
+
+## Distribution stats and plots
+
+```{r}
+
+dat.long <- melt(dat, id.vars=c('key','chnm','spid','aenm'),
+                 measure.vars=c(
+                                'bmd',
+                                'acc',
+                                'bmd.hill',
+                                'bmd.curvp',
+                                'bmd.crstat'))
+dat.long <- dat.long[, value := log10(value)]
+
+df.summary <- dat.long %>%
+  group_by(variable) %>% #grouping by pipeline
+  summarise(
+    mean = round(mean(value, na.rm=T),2),
+    sd = round(sd(value, na.rm = TRUE),2),
+    median= round(median(value,na.rm=T),2)
+  )
+
+df.sum.out <- as.data.table(df.summary)
+setnames(df.sum.out, c('variable',
+                       'mean',
+                       'sd',
+                       'median'),
+         c('Pipeline',
+           'Mean',
+           'SD',
+           'Median'))
+df.sum.out <- df.sum.out[, c('Pipeline','Mean','SD','Median')][order(Mean)]
+df.sum.out
+
+df.sum.out[Pipeline %in% "acc", Pipeline := 'tcpl acc']
+df.sum.out[Pipeline %in% "bmd", Pipeline :='tcpl BMC']
+df.sum.out[Pipeline %in% "bmd.hill", Pipeline := 'DIVER-Hill']
+df.sum.out[Pipeline %in% "bmd.curvp", Pipeline := 'DIVER-Curvep']
+df.sum.out[Pipeline %in% "bmd.crstat", Pipeline := 'CRStats']
+
+df.sum.out %>%
+  kbl(caption = "Table of PODs") %>%
+  kable_classic(full_width = F, html_font = "Cambria")
+
+write.csv(df.sum.out,'output/POD_sum_by_pipeline.csv')
+
+# for plots
+dat.long[variable %in% "acc", variable := 'tcpl acc']
+dat.long[variable %in% "bmd", variable :='tcpl BMC']
+dat.long[variable %in% "bmd.hill", variable := 'DIVER-Hill']
+dat.long[variable %in% "bmd.curvp", variable := 'DIVER-Curvep']
+dat.long[variable %in% "bmd.crstat", variable := 'CRStats']
+
+# Combine with jitter points
+plot <- ggplot(dat.long[value<100,], aes(x=as.factor(variable), y=value, fill=variable)) +
+  geom_jitter(alpha=0.2, width=0.2, color='lightgray')+
+  geom_boxplot(notch=T, width=0.4, notchwidth=0.3)+
+  xlab("")+
+  ylab("BMC (log10-uM)")+
+  scale_fill_brewer(labels=c('tcpl',
+                               'acc',
+                               'DIVER-Hill',
+                               'DIVER-Curvep',
+                               'CRStats'),
+                      palette="Blues")+
+  theme_classic()+
+  theme(text= element_text(size=14))
+plot
+
+#save to file
+file.dir <- paste("./figures/", sep="")
+file.name <- paste("/fig_supp5_BMD_boxplot_all_pipes_", Sys.Date(), ".png", sep="")
+file.path <- paste(file.dir, file.name, sep="")
+dir.create(path=file.dir, showWarnings = FALSE, recursive = TRUE)
+png(file.path,
+    width = 8,
+    height = 4, #change from 8 to 20
+    units = "in",
+    res = 300)
+plot
+dev.off()
+
+# stats
+res_aov <- aov(value ~ variable,
+  data = dat.long
+)
+summary(res_aov)
+
+library(multcomp)
+# Tukey HSD test:
+post_test <- glht(res_aov,
+  linfct = mcp(variable = "Tukey")
+)
+test <- data.table(post_test)
+
+summary(post_test)
+par(mar = c(3, 8, 3, 3))
+plot(post_test)
+
+```
+
+
+# Comparing BMCL's by curve-fit
+
+## Stats for plots
+
+```{r}
+
+cor.tbl <- dat[, c('chnm','spid','bmdl','bmdl.crstat','bmdl.hill','bmdl.curvp')]
+cor.tbl[, bmdl.log := log10(bmdl)]
+cor.tbl[, bmdl.log.hill := log10(bmdl.hill)]
+cor.tbl[, bmdl.log.crstat := log10(bmdl.crstat)]
+cor.tbl[, bmdl.log.curvp := log10(bmdl.curvp)]
+
+cor1 <- cor(cor.tbl$bmdl.log, cor.tbl$bmdl.log.crstat, method = c("pearson"), use = "pairwise.complete.obs")
+cor2 <- cor(cor.tbl$bmdl.log, cor.tbl$bmdl.log.hill, method = c("pearson"),use = "pairwise.complete.obs")
+cor3 <- cor(cor.tbl$bmdl.log, cor.tbl$bmdl.log.curvp, method = c("pearson"),use = "pairwise.complete.obs")
+cor4 <- cor(cor.tbl$bmdl.log.hill, cor.tbl$bmdl.log.curvp, method = c("pearson"),use = "pairwise.complete.obs")
+cor5 <- cor(cor.tbl$bmdl.log.hill, cor.tbl$bmdl.log.crstat, method = c("pearson"),use = "pairwise.complete.obs")
+cor6 <- cor(cor.tbl$bmdl.log.curvp, cor.tbl$bmdl.log.crstat, method = c("pearson"),use = "pairwise.complete.obs")
+
+cors <- c(cor1, cor2, cor3, cor4, cor5, cor6)
+mean(cors, na.rm=T)
+sd(cors, na.rm=T)
+
+# rmse
+rmse.tcpl.hill <- cor.tbl[complete.cases(bmdl.log, bmdl.log.hill), rmse(bmdl.log, bmdl.log.hill)]
+rmse.tcpl.crstat <- cor.tbl[complete.cases(bmdl.log, bmdl.log.crstat), rmse(bmdl.log, bmdl.log.crstat)]
+rmse.tcpl.curvp <- cor.tbl[complete.cases(bmdl.log, bmdl.log.curvp), rmse(bmdl.log, bmdl.log.curvp)]
+rmse.curvp.hill <- cor.tbl[complete.cases(bmdl.log.curvp, bmdl.log.hill),  rmse(bmdl.log.curvp, bmdl.log.hill)]
+rmse.curvp.crstat <- cor.tbl[complete.cases(bmdl.log.curvp, bmdl.log.crstat), rmse(bmdl.log.curvp, bmdl.log.crstat)]
+rmse.crstat.hill <- cor.tbl[complete.cases(bmdl.log.crstat, bmdl.log.hill), rmse(bmdl.log.crstat, bmdl.log.hill)]
+
+```
+
+## Correlation Plots
+
+```{r}
+
+plot2 <- ggplot(data=dat[bmdl<100 & bmdl.hill<100,], aes(x=log10(bmdl.hill), y=log10(bmdl))) +
+  geom_point(size=2, alpha=.4)+ 
+  xlab(expression(paste("DIVER-Hill (bmcl)"))) +
+  ylab(expression(paste("tcpl (bmcl)"))) +
+  xlim(-3, 2.3) +
+  ylim(-3, 2.3) +
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=0.5, linetype="dashed") +
+  geom_abline(slope=1, intercept=-0.5, linetype="dashed") +
+  stat_cor(method = "pearson", label.x = -3, label.y = 2.2)+
+  annotate("text", hjust=0, x=-3, y=1.9, label= paste0("RMSE=",round(rmse.tcpl.hill,2))) +
+  theme_bw() 
+plot2 
+
+plot3 <- ggplot(data=dat[bmdl<100 & bmdl.curvp<100,], aes(x=log10(bmdl.curvp), y=log10(bmdl))) +
+  geom_point(size=2, alpha=.4)+ 
+  xlab(expression(paste("DIVER-Curvep (bmcl)"))) +
+  ylab(expression(paste("tcpl (bmcl)"))) +
+  xlim(-3, 2.3) +
+  ylim(-3, 2.3) +
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=0.5, linetype="dashed") +
+  geom_abline(slope=1, intercept=-0.5, linetype="dashed") +
+  stat_cor(method = "pearson", label.x = -3, label.y = 2.2)+
+  annotate("text", hjust=0, x=-3, y=1.9, label= paste0("RMSE=",round(rmse.tcpl.curvp,2))) +
+  theme_bw() 
+plot3
+
+plot4 <- ggplot(data=dat[bmdl.hill<100 & bmdl.curvp<100,], aes(x=log10(bmdl.curvp), y=log10(bmdl.hill))) +
+  geom_point(size=2, alpha=.4)+ 
+  xlab(expression(paste("DIVER-Curvep (bmcl)"))) +
+  ylab(expression(paste("DIVER-Hill (bmcl)"))) +
+  xlim(-3, 2.3) +
+  ylim(-3, 2.3) +
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=0.5, linetype="dashed") +
+  geom_abline(slope=1, intercept=-0.5, linetype="dashed") +
+  stat_cor(method = "pearson", label.x = -3, label.y = 2.2)+
+  annotate("text", hjust=0, x=-3, y=1.9, label= paste0("RMSE=",round(rmse.curvp.hill,2))) +
+  theme_bw() 
+plot4
+
+plot5 <- ggplot(data=dat[bmdl<100 & bmdl.crstat<100,], aes(x=log10(bmdl.crstat), y=log10(bmdl))) +
+  geom_point(size=2, alpha=.4)+ 
+  xlab(expression(paste("CRStats (bmcl)"))) +
+  ylab(expression(paste("tcpl (bmcl)"))) +
+  xlim(-3, 2.3) +
+  ylim(-3, 2.3) +
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=0.5, linetype="dashed") +
+  geom_abline(slope=1, intercept=-0.5, linetype="dashed") +
+  stat_cor(method = "pearson", label.x = -3, label.y = 2.2)+
+  annotate("text", hjust=0, x=-3, y=1.9, label= paste0("RMSE=",round(rmse.tcpl.crstat,2))) +
+  theme_bw() 
+plot5
+
+plot6 <- ggplot(data=dat[bmdl.curvp<100 & bmdl.crstat<100,], aes(x=log10(bmdl.curvp), y=log10(bmdl.crstat))) +
+  geom_point(size=2, alpha=.4)+ 
+  xlab(expression(paste("DIVER Curvep (bmcl)"))) +
+  ylab(expression(paste("CRStat (bmcl)"))) +
+  xlim(-3, 2.3) +
+  ylim(-3, 2.3) +
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=0.5, linetype="dashed") +
+  geom_abline(slope=1, intercept=-0.5, linetype="dashed") +
+  stat_cor(method = "pearson", label.x = -3, label.y = 2.2)+
+  annotate("text", hjust=0, x=-3, y=1.9, label= paste0("RMSE=",round(rmse.curvp.crstat,2))) +
+  theme_bw() 
+plot6
+
+plot7 <- ggplot(data=dat[bmdl.curvp<100 & bmdl.crstat<100,], aes(x=log10(bmdl.crstat), y=log10(bmdl.hill))) +
+  geom_point(size=2, alpha=.4)+ 
+  xlab(expression(paste("CRStats (bmcl)"))) +
+  ylab(expression(paste("DIVER Hill (bmcl)"))) +
+  xlim(-3, 2.3) +
+  ylim(-3, 2.3) +
+  geom_abline(slope=1, intercept=0) +
+  geom_abline(slope=1, intercept=0.5, linetype="dashed") +
+  geom_abline(slope=1, intercept=-0.5, linetype="dashed") +
+  stat_cor(method = "pearson", label.x = -3, label.y = 2.2)+
+  annotate("text", hjust=0, x=-3, y=1.9, label= paste0("RMSE=",round(rmse.crstat.hill,2))) +
+  theme_bw() 
+plot7
+
+#save to file
+figure <- ggarrange(
+                    plot2, plot3, plot5, plot4,plot7, plot6,
+                    labels = c("A", "B", "C", "D", "E", "F"),
+                    ncol = 3, nrow = 2)
+figure
+
+#save to file
+file.dir <- paste("./figures/", sep="")
+file.name <- paste("/fig_supp6_compare_bmdls_", Sys.Date(), ".png", sep="")
+file.path <- paste(file.dir, file.name, sep="")
+dir.create(path=file.dir, showWarnings = FALSE, recursive = TRUE)
+png(file.path,
+    width = 11,
+    height = 7, 
+    units = "in",
+    res = 300)
+figure
+dev.off()
+```
+
+## Distribution stats and plots
+
+```{r}
+
+dat.long <- melt(dat, id.vars=c('key','chnm','spid','aenm'),
+                 measure.vars=c(
+                                'bmdl',
+      
+                                'bmdl.hill',
+                                'bmdl.curvp',
+                                'bmdl.crstat'))
+dat.long <- dat.long[, value := log10(value)]
+
+df.summary <- dat.long %>%
+  group_by(variable) %>% #grouping by pipeline
+  summarise(
+    mean = round(mean(value, na.rm=T),2),
+    sd = round(sd(value, na.rm = TRUE),2),
+    median= round(median(value,na.rm=T),2)
+  )
+
+df.sum.out <- as.data.table(df.summary)
+setnames(df.sum.out, c('variable',
+                       'mean',
+                       'sd',
+                       'median'),
+         c('Pipeline',
+           'Mean',
+           'SD',
+           'Median'))
+df.sum.out <- df.sum.out[, c('Pipeline','Mean','SD','Median')][order(Mean)]
+df.sum.out
+
+df.sum.out[Pipeline %in% "bmdl", Pipeline :='tcpl BMCL']
+df.sum.out[Pipeline %in% "bmdl.hill", Pipeline := 'DIVER-Hill']
+df.sum.out[Pipeline %in% "bmdl.curvp", Pipeline := 'DIVER-Curvep']
+df.sum.out[Pipeline %in% "bmdl.crstat", Pipeline := 'CRStats']
+
+df.sum.out %>%
+  kbl(caption = "Table of PODs") %>%
+  kable_classic(full_width = F, html_font = "Cambria")
+
+write.csv(df.sum.out,'output/BMDL_sum_by_pipeline.csv')
+
+# for plots
+dat.long[variable %in% "bmdl", variable :='tcpl BMCL']
+dat.long[variable %in% "bmdl.hill", variable := 'DIVER-Hill']
+dat.long[variable %in% "bmdl.curvp", variable := 'DIVER-Curvep']
+dat.long[variable %in% "bmdl.crstat", variable := 'CRStats']
+
+# stats
+res_aov <- aov(value ~ variable,
+  data = dat.long
+)
+summary(res_aov)
+
+library(multcomp)
+# Tukey HSD test:
+post_test <- glht(res_aov,
+  linfct = mcp(variable = "Tukey")
+)
+summary(post_test)
+par(mar = c(3, 8, 3, 3))
+
+plot(post_test)
+
+```
+
+
+# Comparison of confidence intervals
+
+## CI width compute
+
+```{r, warning=FALSE, fig.width=10, fig.height=8}
+
+# compute width of bmdu- bmdl in uM
+dat.ci <- dat[, c('chnm','spid','aenm','bmdu','bmdl','bmdu.crstat','bmdl.crstat',
+                  'bmdu.curvp','bmdl.curvp','bmdu.hill','bmdl.hill','key')]
+
+dat.ci[, CI.diff.tcpl := bmdu-bmdl]
+dat.ci[, log.CI.diff.tcpl := log10(CI.diff.tcpl)]
+
+dat.ci[, CI.diff.crstat := bmdu.crstat - bmdl.crstat]
+dat.ci[, log.CI.diff.crstat := log10(CI.diff.crstat)]
+
+dat.ci[, CI.diff.curvp := bmdu.curvp - bmdl.curvp]
+dat.ci[, log.CI.diff.curvp := log10(CI.diff.curvp)]
+
+dat.ci[, CI.diff.hill := bmdu.hill - bmdl.hill]
+dat.ci[, log.CI.diff.hill := log10(CI.diff.hill)]
+
+```
+
+## Distribution stat and plots
+
+```{r, warning=FALSE, fig.width=10, fig.height=8}
+
+df.long <- melt.data.table(dat.ci, id.vars = c('chnm','spid','aenm'),
+                                measure.vars = c('log.CI.diff.tcpl',
+                                                 'log.CI.diff.curvp',
+                                                 'log.CI.diff.crstat',
+                                                 'log.CI.diff.hill'))
+
+df.long[is.infinite(value), value := NA]
+
+#library(dplyr)
+df.summary <- df.long %>%
+  group_by(variable) %>% #grouping by pipeline
+  summarise(
+    mean = round(mean(value, na.rm=T),2),
+    sd = round(sd(value, na.rm = TRUE),2),
+    median= round(median(value,na.rm=T),2)
+  )
+
+df.sum.out <- as.data.table(df.summary)
+setnames(df.sum.out, c('variable',
+                       'mean',
+                       'sd',
+                       'median'),
+         c('Pipeline',
+           'Mean',
+           'SD',
+           'Median'))
+df.sum.out <- df.sum.out[, c('Pipeline','Mean','SD','Median')][order(Mean)]
+df.sum.out
+
+df.sum.out[Pipeline %in% "log.CI.diff.tcpl", Pipeline :='tcpl']
+df.sum.out[Pipeline %in% "log.CI.diff.hill", Pipeline := 'DIVER-Hill']
+df.sum.out[Pipeline %in% "log.CI.diff.curvp", Pipeline := 'DIVER-Curvep']
+df.sum.out[Pipeline %in% "log.CI.diff.crstat", Pipeline := 'CRStats']
+
+write.csv(df.sum.out,'output/Min_CI_sum_stats_by_chemical.csv')
+
+# update pipeline names for tbl
+df.long[variable %in% "log.CI.diff.tcpl", variable :='tcpl']
+df.long[variable %in% "log.CI.diff.hill", variable := 'DIVER-Hill']
+df.long[variable %in% "log.CI.diff.curvp", variable := 'DIVER-Curvep']
+df.long[variable %in% "log.CI.diff.crstat", variable := 'CRStats']
+
+# density plot
+p <- ggplot()+
+  geom_density(data=df.long, aes(x=value, fill=variable), alpha=0.25)+
+  theme_bw()+
+  theme(text=element_text(size=14))+
+  xlab(expression(paste("CI width log10-",mu,"M")))+
+  theme(legend.title=element_blank())+
+  theme(legend.position=c(0.15,0.8))
+p
+
+file.dir <- paste("./figures/", sep="")
+file.name <- paste("/fig5_CI_width_compare_", Sys.Date(), ".png", sep="")
+file.path <- paste(file.dir, file.name, sep="")
+dir.create(path=file.dir, showWarnings = FALSE, recursive = TRUE)
+png(file.path, width = 8, height = 4, unit='in',res = 600)
+p
+dev.off()
+
+#ANOVA
+res_aov <- aov(value ~ variable,
+  data = df.long
+)
+summary(res_aov)
+
+library(multcomp)
+# Tukey HSD test:
+post_test <- glht(res_aov,
+  linfct = mcp(variable = "Tukey")
+)
+summary(post_test)
+par(mar = c(3, 8, 3, 3))
+
+plot(post_test)
+```
+
+# DNT sensitivity/ specificity (ToxCast data)
+
+## Results from CRStats classification, endpoint level
+
+```{r}
+dat$class.crstat <- crstat2$classification[match(dat$key, crstat2$key)]
+```
+
+## Results from Sel score 0.3 classification
+
+Here we are calculating the selectivity score using the CRStats hit
+calls and BMCs (instead of AC50s)
+
+```{r}
+dat$is.cyto <- assay.tbl$is.cyto[match(dat$aeid, assay.tbl$aeid)]
+dat$cyto.groups <- assay.tbl$cyto.groups[match(dat$aeid, assay.tbl$aeid)]
+
+dat[is.na(is.cyto), is.cyto := 0]
+unique(dat[is.cyto==1, c('aenm','is.cyto')])
+dat.sel <- dat
+table(dat.sel[is.na(bmd.crstat), hitc.crstat]) # 2 cases where it's a hit call of 1
+dat.sel[is.na(bmd.crstat), hitc.crstat := 0]
+
+cyto.dat.hits <- dat.sel[is.cyto==1 & hitc.crstat==1,]
+
+# add cyto key
+dat.sel[, cyto.key := paste0(spid,"_",cyto.groups)]
+cyto.dat.hits[, cyto.key := paste0(spid,"_",cyto.groups)]
+
+# i'm going to remove the hnp1 proliferation endpoint because Arif mapped it to an endpoint that has now been excluded from the analysis (CCTE_Mundy_HCI_hNP1_Pro_ObjectCount)
+dat.sel <- dat.sel[!aenm %in% 'CCTE_Mundy_HCI_hNP1_Pro_ResponderAvgInten']
+table(duplicated(cyto.dat.hits$cyto.key))
+cyto.dat.hits[, min.cyto.bmd := min(bmd.crstat, na.rm=T), by=cyto.key]
+cyto.dat.hits <- unique(cyto.dat.hits[, c('cyto.key','min.cyto.bmd')])
+dat.sel$cyto.bmd <- cyto.dat.hits$min.cyto.bmd[match(dat.sel$cyto.key, cyto.dat.hits$cyto.key)]
+dat.sel[, log10.bmd := log10(bmd.crstat)]
+dat.sel[, log10.cyto.bmd := log10(cyto.bmd)]
+dat.sel[, sel.score := log10.cyto.bmd-log10.bmd]
+dat.sel[, hitc.sel := ifelse(sel.score>=0.3,1,0)]
+dat.sel[is.cyto==1, hitc.sel := 0]
+
+# remove cyto endpoints from the analysis
+dat.sel <- dat.sel[!is.cyto==1]
+unique(dat.sel$aenm)
+# exclude other cyto-relevant endpoints 
+dat.sel <- dat.sel[!aenm %in% 'CCTE_Shafer_MEA_dev_AB']
+
+# apply classification logic to method 2
+dat.sel$class.method2 <- "specific hit"
+dat.sel[hitc.sel==0, class.method2 := "unspecific hit"]
+dat.sel[hitc.crstat==0, class.method2 := "no hit"]
+
+dat.class.sum <- table(dat.sel[, c('class.crstat','class.method2')])
+dat.class.sum
+write.table(dat.class.sum,'output/Table_specific_classification_res_18Aug23.txt')
+
+# agree all
+nrow(dat.sel[class.crstat == class.method2,])
+nrow(dat.sel[class.crstat == class.method2,])/nrow(dat.sel)
+nrow(dat.sel[class.crstat %in% "specific hit",])
+nrow(dat.sel[class.method2 %in% "specific hit",])
+
+```
+
+## Evaluate the selectivity score for discordant curves
+
+```{r}
+dat.sel[, discor.class := ifelse(class.crstat == "borderline" |
+                               (class.crstat == "specific hit" & class.method2 == "unspecific hit") |
+                               (class.crstat == "unspecific hit" & class.method2 == "specific hit"),1,0)]
+
+dat.discor <- dat.sel[discor.class==1,]
+dat.discor$discor.group <- "Borderline Mth1"
+dat.discor[class.crstat == "specific hit" & class.method2 == "unspecific hit", discor.group := "Specific Mth1/ Non-specific Mth2"]
+dat.discor[class.crstat == "unspecific hit" & class.method2 == "specific hit", discor.group := "Non-specific Mth1/ Specific Mth2"]
+table(dat.discor$discor.group)
+
+# if the sel.score is NA, set to 0, indicates there was no cytotoxicity hit
+dat.discor[is.na(sel.score), sel.score := 0]
+
+plot1 <- ggplot(dat.discor, aes(y=as.factor(discor.group), x=sel.score, color=discor.group))+
+  geom_jitter(height=0.2, width=0.02, alpha=0.3)+
+  geom_vline(xintercept = 0.3, linetype="dashed")+
+  xlab("Method 2 Selectivity score")+
+  ylab("")+
+  #geom_vline(xintercept = -0.3, linetype="dashed")+
+  # annotate(geom="text", x=1.35, y=0.6, label="Method 2\n 'specificty' threshold",
+  #             color="black")+
+
+  theme_bw()+
+    theme(legend.position = "none")
+plot1
+
+#save to file
+file.dir <- paste("./figures/", sep="")
+file.name <- paste("/fig_supp7_compare_sel_score_discor_", Sys.Date(), ".png", sep="")
+file.path <- paste(file.dir, file.name, sep="")
+dir.create(path=file.dir, showWarnings = FALSE, recursive = TRUE)
+png(file.path,
+    width = 6,
+    height = 3, #change from 8 to 20
+    units = "in",
+    res = 300)
+plot1
+dev.off()
+
+# analysis
+# how many cases  specific/ unspecific classification occurred near the 0.3 threshold
+eval <- dat.discor[discor.group %in% c('Specific Mth1/ Non-specific Mth2','Non-specific Mth1/ Specific Mth2'), ]
+nrow(eval[sel.score>=0.1 & sel.score<= 0.5])/nrow(eval) # plus or minus 0.2 from the threshold
+
+# eval 2
+eval <- dat.discor[discor.group %in% c('Non-specific Mth1/ Specific Mth2'), ]
+nrow(eval)
+nrow(eval[sel.score<=0.3])
+nrow(eval[sel.score<=0.8])
+nrow(eval[sel.score<=0.8])/nrow(eval)
+dat.discor[, sel.close := ifelse(sel.score> -0.5 & sel.score< 0.5,1,0)]
+table(dat.discor[, c('discor.group','sel.close')])
+
+# how many sel.score were between 0.5 and -0.5 for specific in method 1 and unspecific in method 2
+table(dat.discor[class.crstat == "unspecific hit" & class.method2 == "specific hit", sel.close])
+
+# how many specific in method 2 and unspecific in method 1 were < 0.5
+test <- dat[class.crstat == "unspecific hit" & class.method2 == "specific hit",]
+test2 <- dat[class.crstat == "unspecific hit" & class.method2 == "specific hit" & sel.score < 0.5,]
+
+nrow(dat[class.crstat == "unspecific hit" & class.method2 == "specific hit" & sel.score <0.5,])/nrow(dat[class.crstat == "unspecific hit" & class.method2 == "specific hit",])
+
+# look at extreme cases where sel score is 'big' and it was classified as unspecific in crstat decision tree
+dat.sel$ci.width.crstat <- dat.ci$CI.diff.crstat[match(dat.sel$key, dat.ci$key)]
+
+evaluate1 <- dat.sel[class.crstat == "unspecific hit" & class.method2 == "specific hit" & sel.score >0.5, c('chnm','aenm','bmd.crstat','sel.score','is.cyto','hitc.crstat','class.method2','class.crstat', 'hitc.tcpl',                                                                                                       'bmdu.crstat','bmdl.crstat','mod.crstat','key')]
+
+table(evaluate1$aenm)
+graph <- mc5.neuro[key %in% evaluate1$key]
+table(graph$mc6_flags)
+tcplMthdList(lvl=6)
+
+# tcplPlot( fld = "m4id", val = graph[,m4id],
+#          output = "pdf", multi = TRUE, verbose = TRUE, flags=T, fileprefix = "figures/tcplPlot_high_sel_score_method2")
+
+```
+
+
+# Create Final Supp Table File
+
+```{r  results= "hide", warning=FALSE, message=FALSE}
+
+methods.tbl <- read.csv('output/tcpl_methods_invitrodb_21oct24.csv')
+read.me <- read.xlsx('input/README_draft1.xlsx')
+
+list.supp <- list('README'= read.me,
+                  'SuppTb1'=chem.tbl.assay2,
+                   'SuppTb2'=tox.concs,
+                   'SuppTb3'=params.sum2,
+                   'SuppTb4'=methods.tbl,
+                   'SuppTb5'=endpoint.out,
+                  'SuppTb6'=mc5.tox2,
+                  'SuppTb7'=crstat2,
+                  'SuppTb8'=hill2,
+                  'SuppTb9'=curvp3,
+                  'SuppTb10'=bmc.range
+)
+
+write.xlsx(list.supp, file='./output/Supp_tbls_manuscript_05Feb2025.xlsx', overwrite=TRUE)
+
+```
