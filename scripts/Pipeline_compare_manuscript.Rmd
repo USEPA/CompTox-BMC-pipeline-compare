@@ -1220,7 +1220,7 @@ n.concs[, n.concs := .N, by=key]
 mc5.neuro$n.concs <- n.concs$n.concs[match(mc5.neuro$key, n.concs$key)]
 rm(n.concs)
 
-tox.concs <- unique(mc5.neuro[key %in% dat$key, c('chnm','dsstox_substance_id','casn','spid','aeid','conc_min','conc_max','n.concs','key')])
+tox.concs <- unique(mc5.neuro[key2 %in% dat$key, c('chnm','dsstox_substance_id','casn','spid','aeid','conc_min','conc_max','n.concs','key2')])
 tox.concs$assay <- assay.tbl$assay[match(tox.concs$aeid, assay.tbl$aeid)]
 
 tox.concs <- unique(tox.concs[, c('chnm','dsstox_substance_id','casn','spid','assay','conc_min','conc_max','n.concs')])
@@ -1288,7 +1288,7 @@ rm(mc0.cv)
 cv.res <- mc0.2[, list(nmed = median(rval[wllt=="n"], na.rm=TRUE),
                      nmad = mad(rval[wllt=="n"], na.rm=TRUE)), by=c('acid','acnm')]
 cv.res[, nmed := abs(nmed)]
-cv.res[, cv := (nmad / nmed)*100]
+cv.res[, cv := (nmad / nmed)*100] # global CV, not by plate
 
 #-----------------------------------------------------------------------------------#
 # Identify reference chemicals for all endpoints for Z-prime/ssmd/sn calculation
@@ -1319,13 +1319,15 @@ p.well.spid <- unique(mc0.2[wllt %in% 'p', c('acnm','chnm','dsstox_substance_id'
 # are any endpoints missing
 setdiff(dat$aenm, p.well.spid$acnm) # all endpoints have a pwell
 
-# add lowest conc as n wells to introduce variability for endpoints that were pre-normlaized (IUF2-5)
+# add lowest conc as n wells to introduce variability for endpoints that were pre-normalized (IUF2-5)
 mc0.2[wllt %in% 't' & cndx<3, wllt := 'n']
 
 # Assay reproducibility metrics for MEA NFA
 #-----------------------------------------------------------------------------------#
 mc0.2$aenm <- mc3.neuro$aenm[match(mc0.2$acnm, mc3.neuro$aenm)]
 mc0.2$aeid <- mc3.neuro$aeid[match(mc0.2$acnm, mc3.neuro$aenm)]
+
+# function to calculate zprm and cv by plate
 
 # aq <- function(ac){
 #   dat <- mc0.2[wllt %in% c('p','n') & aenm %in% unique(dat$aenm)]
@@ -2592,6 +2594,26 @@ tcplMthdList(lvl=6)
 
 ```
 
+# Add a chemical sumary table with DNT reference chemicals
+
+```{r}
+
+dat[, hitsum.hill := sum(hitc.hill, na.rm=T), by=spid]
+dat[, hitsum.curvp := sum(hitc.curvp, na.rm=T), by=spid]
+dat[, hitsum.crstat := sum(hitc.crstat, na.rm=T), by=spid]
+dat[, hitsum.tcpl := sum(hitc.tcpl, na.rm=T), by=spid]
+dat[, n.tested := .N, by=spid]
+
+chems.dnt <- unique(dat[, c('chnm','spid','n.tested','hitsum.hill','hitsum.curvp','hitsum.crstat','hitsum.tcpl')])
+
+# load OECD DNT chemicals (curated from Appendix A and Megan Culbreth mapped DTXSIDs)
+dnt.chems <- as.data.table(read.xlsx('input/OECD_initial_recommendation_AppendixA_20May2025.xlsx', sheet=2))
+
+chems.dnt$DTXSID <- mc5.neuro$dsstox_substance_id[match(chems.dnt$spid, mc5.neuro$spid)]
+chems.dnt$dnt_ref_OECD <- dnt.chems$Appendix.A[match(chems.dnt$DTXSID, dnt.chems$DTXSID)]
+write.xlsx(chems.dnt, 'output/Chem_hitsum_dnt_ref_oecd_20May2025.xlsx')
+```
+
 
 # Create Final Supp Table File
 
@@ -2610,7 +2632,8 @@ list.supp <- list('README'= read.me,
                   'SuppTb7'=crstat2,
                   'SuppTb8'=hill2,
                   'SuppTb9'=curvp3,
-                  'SuppTb10'=bmc.range
+                  'SuppTb10'=bmc.range,
+                  'SuppTb11'=chems.dnt
 )
 
 write.xlsx(list.supp, file='./output/Supp_tbls_manuscript_05Feb2025.xlsx', overwrite=TRUE)
